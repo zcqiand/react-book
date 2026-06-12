@@ -1,0 +1,28 @@
+server {
+    listen 80;
+    server_name your-domain.com;
+    root /var/www/react-app;
+    index index.html;
+
+    # gzip 压缩，减少传输体积
+    gzip on;
+    gzip_types text/plain text/css application/json application/javascript text/xml;
+    gzip_min_length 1024;
+
+    # SPA 路由回退：所有非静态文件请求返回 index.html
+    location / {
+        try_files $uri $uri/ /index.html;
+    }
+
+    # 静态资源长期缓存（Vite 产物文件名含内容哈希）
+    location /assets/ {
+        expires 1y;
+        add_header Cache-Control "public, immutable";
+    }
+
+    # index.html 不缓存，确保用户总是拿到最新版本
+    location = /index.html {
+        expires -1;
+        add_header Cache-Control "no-cache";
+    }
+}

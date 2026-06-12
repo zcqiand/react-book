@@ -1,0 +1,37 @@
+// src/utils/flowValidator.ts
+
+import type { FlowStatus, FlowActionType } from '../types/flow';
+import { FLOW_TRANSITIONS, ACTION_TARGET_STATUS } from '../types/flow';
+
+/**
+ * 验证状态转换是否合法
+ * @returns { valid: boolean; message: string }
+ */
+export function validateTransition(
+  currentStatus: FlowStatus,
+  action: FlowActionType
+): { valid: boolean; message: string } {
+  const targetStatus = ACTION_TARGET_STATUS[action];
+  const allowedTargets = FLOW_TRANSITIONS[currentStatus];
+
+  if (!allowedTargets.includes(targetStatus)) {
+    return {
+      valid: false,
+      message: `不允许从 "${currentStatus}" 通过 "${action}" 转换到 "${targetStatus}"。`
+        + `当前状态允许的转换目标为：${allowedTargets.join('、')}`,
+    };
+  }
+
+  return { valid: true, message: '' };
+}
+
+/** 获取当前状态允许执行的动作列表 */
+export function getAvailableActions(
+  currentStatus: FlowStatus
+): FlowActionType[] {
+  const allowedTargets = FLOW_TRANSITIONS[currentStatus];
+
+  return (Object.entries(ACTION_TARGET_STATUS) as [FlowActionType, FlowStatus][])
+    .filter(([, target]) => allowedTargets.includes(target))
+    .map(([action]) => action);
+}

@@ -1,0 +1,2 @@
+// 在项目的 types 目录中定义工具类型
+type PropsWithChildren<P = object> = P & { children?: React.ReactNode };

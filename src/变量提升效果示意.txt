@@ -1,0 +1,4 @@
+你写的代码：              引擎实际执行的：
+console.log(x);          var x;            // 声明被提升到顶部，值为 undefined
+var x = 1;               console.log(x);   // 输出 undefined（赋值还在原位）
+                         x = 1;

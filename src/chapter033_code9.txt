@@ -1,0 +1,5 @@
+// ❌ React 19 中 children 不再隐式可用
+function Layout({ children }: { children: React.ReactNode }) {
+  // 这行本身没问题，但如果之前省略了 children 的类型声明，现在会报错
+  return <div>{children}</div>;
+}

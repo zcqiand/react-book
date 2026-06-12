@@ -1,0 +1,6 @@
+Effect 执行了，当前 count: 0
+Effect 执行了，当前 count: 1
+Effect 执行了，当前 count: 2
+Effect 执行了，当前 count: 3
+Effect 执行了，当前 count: 4
+Effect 执行了，当前 count: 5

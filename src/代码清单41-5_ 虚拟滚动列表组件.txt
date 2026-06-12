@@ -1,0 +1,70 @@
+// src/components/common/VirtualList.tsx
+
+import { FixedSizeList as List, type ListChildComponentProps } from 'react-window';
+import { useMemo, type ReactNode } from 'react';
+
+interface VirtualListProps<T> {
+  /** 列表数据 */
+  items: T[];
+  /** 每行高度（像素） */
+  itemHeight: number;
+  /** 列表可见高度（像素） */
+  height: number;
+  /** 列表宽度，默认 100% */
+  width?: number | string;
+  /** 渲染每行的函数 */
+  renderItem: (item: T, index: number) => ReactNode;
+  /** 空数据时的提示 */
+  emptyText?: string;
+}
+
+/**
+ * 通用虚拟滚动列表
+ * 基于 react-window 的 FixedSizeList 封装
+ */
+export default function VirtualList<T>({
+  items,
+  itemHeight,
+  height,
+  width = '100%',
+  renderItem,
+  emptyText = '暂无数据',
+}: VirtualListProps<T>) {
+  const itemCount = items.length;
+
+  // 用 useMemo 缓存行渲染函数，避免每次滚动都创建新闭包
+  const Row = useMemo(
+    () =>
+      function Row({ index, style }: ListChildComponentProps) {
+        return (
+          <div style={style}>
+            {renderItem(items[index], index)}
+          </div>
+        );
+      },
+    [items, renderItem]
+  );
+
+  if (itemCount === 0) {
+    return (
+      <div
+        className="flex items-center justify-center text-gray-400"
+        style={{ height }}
+      >
+        {emptyText}
+      </div>
+    );
+  }
+
+  return (
+    <List
+      height={height}
+      width={width}
+      itemCount={itemCount}
+      itemSize={itemHeight}
+      overscanCount={5}
+    >
+      {Row}
+    </List>
+  );
+}

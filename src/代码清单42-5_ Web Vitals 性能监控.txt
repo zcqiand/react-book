@@ -1,0 +1,57 @@
+// src/features/monitoring/webVitals.ts
+
+import { onLCP, onINP, onCLS, onFCP, onTTFB } from 'web-vitals';
+import type { Metric } from 'web-vitals';
+
+interface PerformanceMetric {
+  name: string;
+  value: number;
+  rating: 'good' | 'needs-improvement' | 'poor';
+  path: string;
+  timestamp: number;
+}
+
+/**
+ * 上报性能指标到后端
+ */
+function reportMetric(metric: Metric): void {
+  const data: PerformanceMetric = {
+    name: metric.name,
+    value: metric.value,
+    rating: metric.rating,
+    path: window.location.pathname,
+    timestamp: Date.now(),
+  };
+
+  // 使用 sendBeacon 确保页面卸载时也能发送
+  // 比 fetch 更可靠，不阻塞页面关闭
+  if (navigator.sendBeacon) {
+    const blob = new Blob([JSON.stringify(data)], {
+      type: 'application/json',
+    });
+    navigator.sendBeacon('/api/monitoring/vitals', blob);
+  } else {
+    // sendBeacon 不可用时回退到 fetch
+    fetch('/api/monitoring/vitals', {
+      method: 'POST',
+      body: JSON.stringify(data),
+      headers: { 'Content-Type': 'application/json' },
+      keepalive: true,
+    }).catch(() => {
+      // 上报失败不影响用户操作
+    });
+  }
+}
+
+/**
+ * 初始化 Web Vitals 采集
+ * 在应用入口调用一次
+ */
+export function initWebVitals(): void {
+  onLCP(reportMetric);
+  onINP(reportMetric);
+  onCLS(reportMetric);
+  // 以下两个是辅助指标
+  onFCP(reportMetric); // 首次内容绘制
+  onTTFB(reportMetric); // 首字节时间
+}

@@ -1,0 +1,5 @@
+UserPage (Server Component)
+  ├─ SearchBar (Client Component — 需要 onChange + 状态)
+  ├─ UserList (Server Component — 只负责渲染列表)
+  │   └─ UserCard (Server Component — 只展示信息)
+  └─ EditDialog (Client Component — 需要 onClick + 表单状态)

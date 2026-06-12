@@ -1,0 +1,32 @@
+$ npm create vite@latest my-first-react
+
+> npm create vite@latest my-first-react
+npm warn using --force Recommended protection disabled.
+
+╔──────────────────────────────────────────────╗
+│  Vite  |  Next Generation Frontend Tooling   │
+│                                              │
+│    ◻ Vanilla       ◻ Vue                    │
+│    ◻ React         ◻ Preact                 │
+│    ◻ Lit           ◻ Svelte                 │
+│    ◹ Solid         ◻ Qwik                   │
+│                                              │
+╚──────────────────────────────────────────────╝
+✔ Select a framework: › React
+
+╔──────────────────────────────────────────────╗
+│  React                                       │
+│                                              │
+│    ◹ TypeScript     ◻ TypeScript + SWC      │
+│    ◻ JavaScript      ◻ JavaScript + SWC     │
+│                                              │
+╚──────────────────────────────────────────────╝
+✔ Select a variant: › TypeScript
+
+Scaffolding project in /projects/my-first-react...
+
+Done. Now run:
+
+  cd my-first-react
+  npm install
+  npm run dev

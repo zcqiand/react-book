@@ -1,0 +1,5 @@
+// ❌ React.FC 写法，可能出现类型错误
+const Button: React.FC<ButtonProps> = ({ label, onClick }) => { ... };
+
+// ✅ 普通函数声明，类型更清晰
+function Button({ label, onClick }: ButtonProps) { ... }

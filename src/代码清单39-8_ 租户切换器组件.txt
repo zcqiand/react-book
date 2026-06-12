@@ -1,0 +1,61 @@
+// src/components/tenant/TenantSwitcher.tsx
+
+import { useState } from 'react';
+import { useNavigate, useParams } from 'react-router';
+import { useAuthStore } from '../../stores/authStore';
+import { tenantApi } from '../../api/tenant';
+import type { TenantConfig } from '../../types/tenant';
+
+export function TenantSwitcher() {
+  const navigate = useNavigate();
+  const { tenantId: currentTenantId } = useParams<{ tenantId: string }>();
+  const user = useAuthStore((s) => s.user);
+  const [open, setOpen] = useState(false);
+
+  // 获取用户所属的租户列表
+  const userTenants = user?.tenants ?? [];
+
+  const handleSwitch = (targetSlug: string) => {
+    if (targetSlug === currentTenantId) {
+      setOpen(false);
+      return;
+    }
+    // 切换租户：导航到新租户的 Dashboard
+    navigate(`/${targetSlug}/dashboard`);
+    setOpen(false);
+  };
+
+  if (userTenants.length <= 1) {
+    return null; // 只有一个租户，不需要切换器
+  }
+
+  return (
+    <div className="relative">
+      <button
+        onClick={() => setOpen(!open)}
+        className="flex items-center gap-2 px-3 py-2 rounded hover:bg-gray-100 text-sm"
+      >
+        <span className="font-medium">{currentTenantId}</span>
+        <span className="text-gray-400">▼</span>
+      </button>
+
+      {open && (
+        <div className="absolute right-0 top-full mt-1 w-48 bg-white rounded-lg shadow-lg border z-50">
+          {userTenants.map((tenant) => (
+            <button
+              key={tenant.id}
+              onClick={() => handleSwitch(tenant.slug)}
+              className={`w-full text-left px-4 py-2 text-sm hover:bg-gray-50 ${
+                tenant.slug === currentTenantId
+                  ? 'bg-blue-50 text-blue-600 font-medium'
+                  : 'text-gray-700'
+              }`}
+            >
+              {tenant.name}
+            </button>
+          ))}
+        </div>
+      )}
+    </div>
+  );
+}

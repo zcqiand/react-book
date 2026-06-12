@@ -1,0 +1,221 @@
+// src/pages/UserManagePage.tsx
+
+import { useState, useEffect, useCallback } from 'react';
+import { usePermissionStore } from '../../stores/permissionStore';
+import PermissionGuard from '../../components/auth/PermissionGuard';
+import { userApi } from '../../api/user';
+import type { User, UserListParams } from '../../types/user';
+
+export default function UserManagePage() {
+  const [users, setUsers] = useState<User[]>([]);
+  const [total, setTotal] = useState(0);
+  const [loading, setLoading] = useState(true);
+  const [searchParams, setSearchParams] = useState<UserListParams>({
+    page: 1,
+    pageSize: 20,
+    keyword: '',
+    orgId: '',
+    role: '',
+    status: '',
+  });
+  const [editingUser, setEditingUser] = useState<User | null>(null);
+  const [showModal, setShowModal] = useState(false);
+
+  const hasPermission = usePermissionStore((s) => s.hasPermission);
+
+  const fetchUsers = useCallback(async () => {
+    setLoading(true);
+    try {
+      const result = await userApi.getList(searchParams);
+      setUsers(result.items);
+      setTotal(result.total);
+    } catch (err) {
+      console.error('获取用户列表失败:', err);
+    } finally {
+      setLoading(false);
+    }
+  }, [searchParams]);
+
+  useEffect(() => {
+    fetchUsers();
+  }, [fetchUsers]);
+
+  function handleSearch(keyword: string) {
+    setSearchParams((prev) => ({ ...prev, keyword, page: 1 }));
+  }
+
+  function handlePageChange(page: number) {
+    setSearchParams((prev) => ({ ...prev, page }));
+  }
+
+  function handleToggleStatus(user: User) {
+    const nextStatus = user.status === 'active' ? 'disabled' : 'active';
+    userApi
+      .updateStatus(user.id, nextStatus)
+      .then(() => fetchUsers())
+      .catch((err) => console.error('更新用户状态失败:', err));
+  }
+
+  return (
+    <div className="p-6">
+      {/* 搜索栏 */}
+      <div className="flex items-center justify-between mb-4">
+        <div className="flex items-center gap-3">
+          <input
+            type="text"
+            placeholder="搜索用户名、姓名、邮箱..."
+            value={searchParams.keyword}
+            onChange={(e) => handleSearch(e.target.value)}
+            className="w-72 px-3 py-2 border border-gray-300 rounded-md text-sm
+              focus:outline-none focus:ring-2 focus:ring-blue-500"
+          />
+          <select
+            value={searchParams.role}
+            onChange={(e) =>
+              setSearchParams((prev) => ({ ...prev, role: e.target.value, page: 1 }))
+            }
+            className="px-3 py-2 border border-gray-300 rounded-md text-sm"
+          >
+            <option value="">全部角色</option>
+            <option value="org_admin">组织管理员</option>
+            <option value="auditor">审计员</option>
+            <option value="member">普通成员</option>
+          </select>
+        </div>
+
+        <PermissionGuard permission="user:create">
+          <button
+            onClick={() => {
+              setEditingUser(null);
+              setShowModal(true);
+            }}
+            className="px-4 py-2 bg-blue-600 text-white rounded-md text-sm
+              hover:bg-blue-700 transition-colors"
+          >
+            新增用户
+          </button>
+        </PermissionGuard>
+      </div>
+
+      {/* 用户列表表格 */}
+      <div className="bg-white rounded-lg border border-gray-200 overflow-hidden">
+        <table className="w-full">
+          <thead className="bg-gray-50 border-b border-gray-200">
+            <tr>
+              <th className="text-left px-4 py-3 text-sm font-medium text-gray-600">用户名</th>
+              <th className="text-left px-4 py-3 text-sm font-medium text-gray-600">姓名</th>
+              <th className="text-left px-4 py-3 text-sm font-medium text-gray-600">邮箱</th>
+              <th className="text-left px-4 py-3 text-sm font-medium text-gray-600">角色</th>
+              <th className="text-left px-4 py-3 text-sm font-medium text-gray-600">状态</th>
+              <th className="text-left px-4 py-3 text-sm font-medium text-gray-600">操作</th>
+            </tr>
+          </thead>
+          <tbody className="divide-y divide-gray-100">
+            {loading ? (
+              <tr>
+                <td colSpan={6} className="text-center py-8 text-gray-400">
+                  加载中...
+                </td>
+              </tr>
+            ) : users.length === 0 ? (
+              <tr>
+                <td colSpan={6} className="text-center py-8 text-gray-400">
+                  暂无用户数据
+                </td>
+              </tr>
+            ) : (
+              users.map((user) => (
+                <tr key={user.id} className="hover:bg-gray-50">
+                  <td className="px-4 py-3 text-sm">{user.username}</td>
+                  <td className="px-4 py-3 text-sm">{user.realName}</td>
+                  <td className="px-4 py-3 text-sm text-gray-600">{user.email}</td>
+                  <td className="px-4 py-3 text-sm">
+                    <span className={`inline-block px-2 py-0.5 rounded text-xs font-medium
+                      ${user.role === 'org_admin'
+                        ? 'bg-purple-100 text-purple-700'
+                        : user.role === 'auditor'
+                        ? 'bg-blue-100 text-blue-700'
+                        : 'bg-gray-100 text-gray-700'
+                      }`}
+                    >
+                      {user.roleName}
+                    </span>
+                  </td>
+                  <td className="px-4 py-3 text-sm">
+                    <span className={`inline-block w-2 h-2 rounded-full mr-1.5
+                      ${user.status === 'active' ? 'bg-green-500' : 'bg-gray-300'}`}
+                    />
+                    {user.status === 'active' ? '已启用' : '已禁用'}
+                  </td>
+                  <td className="px-4 py-3 text-sm">
+                    <div className="flex gap-2">
+                      <PermissionGuard permission="user:edit">
+                        <button
+                          onClick={() => {
+                            setEditingUser(user);
+                            setShowModal(true);
+                          }}
+                          className="text-blue-600 hover:text-blue-800"
+                        >
+                          编辑
+                        </button>
+                      </PermissionGuard>
+                      <PermissionGuard permission="user:edit">
+                        <button
+                          onClick={() => handleToggleStatus(user)}
+                          className={user.status === 'active'
+                            ? 'text-orange-600 hover:text-orange-800'
+                            : 'text-green-600 hover:text-green-800'}
+                        >
+                          {user.status === 'active' ? '禁用' : '启用'}
+                        </button>
+                      </PermissionGuard>
+                    </div>
+                  </td>
+                </tr>
+              ))
+            )}
+          </tbody>
+        </table>
+      </div>
+
+      {/* 分页 */}
+      <div className="flex items-center justify-between mt-4 text-sm text-gray-600">
+        <span>共 {total} 条</span>
+        <div className="flex items-center gap-2">
+          <button
+            disabled={searchParams.page <= 1}
+            onClick={() => handlePageChange(searchParams.page - 1)}
+            className="px-3 py-1.5 border rounded-md disabled:opacity-50 disabled:cursor-not-allowed
+              hover:bg-gray-50"
+          >
+            上一页
+          </button>
+          <span>
+            第 {searchParams.page} / {Math.ceil(total / searchParams.pageSize)} 页
+          </span>
+          <button
+            disabled={searchParams.page >= Math.ceil(total / searchParams.pageSize)}
+            onClick={() => handlePageChange(searchParams.page + 1)}
+            className="px-3 py-1.5 border rounded-md disabled:opacity-50 disabled:cursor-not-allowed
+              hover:bg-gray-50"
+          >
+            下一页
+          </button>
+        </div>
+      </div>
+
+      {/* 新增/编辑 Modal */}
+      {showModal && (
+        <UserFormModal
+          user={editingUser}
+          onClose={() => setShowModal(false)}
+          onSuccess={() => {
+            setShowModal(false);
+            fetchUsers();
+          }}
+        />
+      )}
+    </div>
+  );
+}

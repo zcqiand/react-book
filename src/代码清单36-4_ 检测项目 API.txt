@@ -1,0 +1,27 @@
+// src/api/project.ts
+
+import { http } from './client';
+import type {
+  Project,
+  ProjectFormData,
+  ProjectFilters,
+  PaginationParams,
+  PaginatedResponse,
+} from '../types/project';
+
+export const projectApi = {
+  getList: (params: PaginationParams & ProjectFilters) =>
+    http.get<PaginatedResponse<Project>>('/projects', { params: params as Record<string, string> }),
+
+  getById: (id: string) =>
+    http.get<Project>(`/projects/${id}`),
+
+  create: (data: ProjectFormData) =>
+    http.post<Project>('/projects', data),
+
+  update: (id: string, data: ProjectFormData) =>
+    http.put<Project>(`/projects/${id}`, data),
+
+  delete: (id: string) =>
+    http.delete<void>(`/projects/${id}`),
+};

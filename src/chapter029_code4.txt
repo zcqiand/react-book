@@ -1,0 +1,8 @@
+❌ Error: You're importing a component that needs useState. It only works
+in a Client Component but none of its parents are marked with 'use client',
+so they're Server Components by default.
+
+  ❶ The component that needs useState: ./app/counter/page.tsx
+  ❷ You can fix this by adding 'use client' at the top of the file
+
+Learn more: https://nextjs.org/docs/messages/client-component-in-server-component

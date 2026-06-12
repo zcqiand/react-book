@@ -1,0 +1,48 @@
+// src/reducers/flowReducer.ts
+
+import type { FlowState, FlowAction, FlowStatus } from '../types/flow';
+import { ACTION_TARGET_STATUS } from '../types/flow';
+import { validateTransition } from '../utils/flowValidator';
+
+/** 初始状态工厂函数 */
+export function createInitialFlowState(flowId: string, operator: string): FlowState {
+  return {
+    status: 'draft',
+    flowId,
+    history: [],
+    currentOperator: operator,
+    error: null,
+  };
+}
+
+/** 流程引擎 Reducer */
+export function flowReducer(state: FlowState, action: FlowAction): FlowState {
+  // 清除之前的错误
+  const baseState = { ...state, error: null };
+
+  // 验证转换合法性
+  const validation = validateTransition(state.status, action.type);
+  if (!validation.valid) {
+    return { ...baseState, error: validation.message };
+  }
+
+  // 计算目标状态
+  const targetStatus: FlowStatus = ACTION_TARGET_STATUS[action.type];
+
+  // 构建历史记录
+  const historyEntry = {
+    fromStatus: state.status,
+    toStatus: targetStatus,
+    action: action.type,
+    operator: action.operator,
+    timestamp: new Date().toISOString(),
+    comment: action.comment ?? '',
+  };
+
+  // 返回新状态
+  return {
+    ...baseState,
+    status: targetStatus,
+    history: [...baseState.history, historyEntry],
+  };
+}

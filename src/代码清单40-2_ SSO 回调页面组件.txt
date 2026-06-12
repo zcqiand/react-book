@@ -1,0 +1,63 @@
+// src/pages/auth/SSOCallbackPage.tsx
+
+import { useEffect, useRef } from 'react';
+import { useNavigate } from 'react-router-dom';
+import { parseSSOCallback, restoreOriginalUrl } from '../../features/auth/sso';
+import { useAuthStore } from '../../stores/authStore';
+import { authApi } from '../../api/auth';
+
+export default function SSOCallbackPage() {
+  const navigate = useNavigate();
+  const setAuthData = useAuthStore((state) => state.setAuthData);
+  const tenantId = useAuthStore((state) => state.currentTenantId);
+  const hasProcessed = useRef(false);
+
+  useEffect(() => {
+    if (hasProcessed.current) return;
+    hasProcessed.current = true;
+
+    const { code, state, error } = parseSSOCallback();
+
+    if (error) {
+      console.error('SSO 认证失败:', error);
+      navigate('/login', { replace: true });
+      return;
+    }
+
+    if (!code) {
+      navigate('/login', { replace: true });
+      return;
+    }
+
+    // 用授权码换取 Token
+    authApi
+      .ssoCallback({
+        code,
+        tenantId: tenantId ?? '',
+        redirectUri: `${window.location.origin}/auth/callback`,
+      })
+      .then((response) => {
+        setAuthData({
+          token: response.token,
+          user: response.user,
+          permissions: response.permissions,
+          roles: response.roles,
+        });
+        // 跳转回登录前的页面
+        const targetUrl = restoreOriginalUrl(state);
+        navigate(targetUrl, { replace: true });
+      })
+      .catch(() => {
+        navigate('/login', { replace: true });
+      });
+  }, [navigate, setAuthData, tenantId]);
+
+  return (
+    <div className="min-h-screen flex items-center justify-center">
+      <div className="text-center">
+        <div className="inline-block w-8 h-8 border-4 border-blue-500 border-t-transparent rounded-full animate-spin" />
+        <p className="mt-4 text-gray-600">正在完成认证，请稍候...</p>
+      </div>
+    </div>
+  );
+}

@@ -1,0 +1,87 @@
+// src/layouts/TenantLayout.tsx
+
+import { useState, useEffect, useCallback } from 'react';
+import { useParams, Outlet } from 'react-router';
+import { TenantContext } from '../contexts/TenantContext';
+import { tenantApi } from '../api/tenant';
+import type { TenantConfig } from '../types/tenant';
+import { LoadingSpinner } from '../components/LoadingSpinner';
+import { Sidebar } from '../components/layout/Sidebar';
+import { Header } from '../components/layout/Header';
+
+export function TenantLayout() {
+  const { tenantId } = useParams<{ tenantId: string }>();
+
+  const [tenant, setTenant] = useState<TenantConfig | null>(null);
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState<string | null>(null);
+
+  // 加载租户配置
+  const loadTenant = useCallback(async () => {
+    if (!tenantId) return;
+
+    try {
+      setLoading(true);
+      setError(null);
+      const config = await tenantApi.getTenantConfig(tenantId);
+      setTenant(config);
+    } catch (err) {
+      setError(
+        err instanceof Error ? err.message : '加载租户配置失败'
+      );
+    } finally {
+      setLoading(false);
+    }
+  }, [tenantId]);
+
+  useEffect(() => {
+    loadTenant();
+  }, [loadTenant]);
+
+  // 加载中
+  if (loading) {
+    return <LoadingSpinner />;
+  }
+
+  // 加载失败
+  if (error || !tenant) {
+    return (
+      <div className="flex items-center justify-center h-screen">
+        <div className="text-center space-y-2">
+          <p className="text-red-600">{error ?? '租户不存在'}</p>
+          <button
+            onClick={loadTenant}
+            className="px-4 py-2 bg-blue-600 text-white rounded text-sm"
+          >
+            重试
+          </button>
+        </div>
+      </div>
+    );
+  }
+
+  // 正常渲染
+  return (
+    <TenantContext.Provider
+      value={{ tenant, loading: false, error: null, refreshTenant: loadTenant }}
+    >
+      <div className="flex h-screen" style={getTenantCSSVars(tenant.theme)}>
+        <Sidebar tenant={tenant} />
+        <div className="flex-1 flex flex-col overflow-hidden">
+          <Header tenant={tenant} />
+          <main className="flex-1 overflow-auto p-6 bg-gray-50">
+            <Outlet />
+          </main>
+        </div>
+      </div>
+    </TenantContext.Provider>
+  );
+}
+
+/** 将主题配置转换为 CSS 变量 */
+function getTenantCSSVars(theme: TenantConfig['theme']): React.CSSProperties {
+  return {
+    '--tenant-primary': theme.primaryColor,
+    '--tenant-logo-url': `url(${theme.logoUrl})`,
+  } as React.CSSProperties;
+}

@@ -1,0 +1,20 @@
+my-first-react/
+├── public/
+│   └── vite.svg              ← 静态资源，构建时原样复制到 dist/
+├── src/
+│   ├── assets/
+│   │   └── react.svg         ← 被代码 import 引用的资源文件
+│   ├── App.css               ← App 组件的样式
+│   ├── App.tsx               ← 根组件
+│   ├── index.css             ← 全局样式
+│   ├── main.tsx              ← 应用入口，将 App 挂载到 DOM
+│   └── vite-env.d.ts         ← Vite 环境的类型声明
+├── .gitignore                ← Git 忽略规则
+├── eslint.config.js          ← ESLint 代码检查配置
+├── index.html                ← 应用入口 HTML 页面
+├── package.json              ← 项目元信息、依赖、脚本命令
+├── README.md                 ← 项目说明文档
+├── tsconfig.app.json         ← TypeScript 配置（应用源码）
+├── tsconfig.json             ← TypeScript 配置（根，引用子配置）
+├── tsconfig.node.json        ← TypeScript 配置（Node 端配置文件）
+└── vite.config.ts            ← Vite 构建配置

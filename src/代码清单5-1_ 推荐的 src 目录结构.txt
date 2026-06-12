@@ -1,0 +1,22 @@
+src/
+├── components/          ← 可复用的 UI 组件
+│   ├── Button.tsx
+│   ├── Card.tsx
+│   └── Modal.tsx
+├── hooks/               ← 自定义 Hook（第11章、第15章会讲）
+│   ├── useLocalStorage.ts
+│   └── useWindowSize.ts
+├── utils/               ← 纯工具函数，不依赖 React
+│   ├── formatDate.ts
+│   └── validateEmail.ts
+├── types/               ← TypeScript 类型定义
+│   └── index.ts
+├── services/            ← API 请求封装（项目阶段会用到）
+│   └── api.ts
+├── constants/           ← 常量定义
+│   └── index.ts
+├── App.tsx              ← 根组件
+├── App.css              ← 根组件样式
+├── index.css            ← 全局样式
+├── main.tsx             ← 应用入口
+└── vite-env.d.ts        ← Vite 类型声明

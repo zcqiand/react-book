@@ -1,0 +1,89 @@
+import { createBrowserRouter, Navigate } from 'react-router-dom';
+import AuthLayout from '../layouts/AuthLayout';
+import MainLayout from '../layouts/MainLayout';
+import { RequireAuth } from '../router/guards';
+
+export const router = createBrowserRouter([
+  {
+    element: <AuthLayout />,
+    children: [
+      {
+        path: '/login',
+        lazy: () => import('../pages/auth/LoginPage'),
+      },
+    ],
+  },
+  {
+    element: (
+      <RequireAuth>
+        <MainLayout />
+      </RequireAuth>
+    ),
+    children: [
+      {
+        path: '/',
+        element: <Navigate to="/dashboard" replace />,
+      },
+      {
+        path: '/dashboard',
+        lazy: () => import('../pages/dashboard/DashboardPage'),
+      },
+      {
+        path: '/change-password',
+        lazy: () => import('../pages/auth/ChangePasswordPage'),
+      },
+      // 样品管理
+      {
+        path: '/samples',
+        lazy: () => import('../pages/samples/SampleListPage'),
+      },
+      {
+        path: '/samples/create',
+        lazy: () => import('../pages/samples/SampleCreatePage'),
+      },
+      {
+        path: '/samples/:id',
+        lazy: () => import('../pages/samples/SampleDetailPage'),
+      },
+      // 检测管理
+      {
+        path: '/tests',
+        lazy: () => import('../pages/tests/TestTaskListPage'),
+      },
+      {
+        path: '/tests/:id/entry',
+        lazy: () => import('../pages/tests/TestDataEntryPage'),
+      },
+      // 报告管理
+      {
+        path: '/reports',
+        lazy: () => import('../pages/reports/ReportListPage'),
+      },
+      {
+        path: '/reports/:id',
+        lazy: () => import('../pages/reports/ReportDetailPage'),
+      },
+      {
+        path: '/reports/:id/review',
+        lazy: () => import('../pages/reports/ReportReviewPage'),
+      },
+      // 系统设置
+      {
+        path: '/settings/users',
+        lazy: () => import('../pages/settings/UserManagePage'),
+      },
+      {
+        path: '/settings/roles',
+        lazy: () => import('../pages/settings/RoleManagePage'),
+      },
+      {
+        path: '/settings/dicts',
+        lazy: () => import('../pages/settings/DictManagePage'),
+      },
+    ],
+  },
+  {
+    path: '*',
+    element: <Navigate to="/dashboard" replace />,
+  },
+]);

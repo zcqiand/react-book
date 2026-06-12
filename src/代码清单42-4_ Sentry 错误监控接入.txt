@@ -1,0 +1,77 @@
+// src/instrumentation.ts
+
+import * as Sentry from '@sentry/react';
+import { useAuthStore } from './stores/authStore';
+
+/**
+ * Sentry 初始化
+ * 在应用入口（main.tsx）中最先调用
+ */
+export function initMonitoring() {
+  const dsn = import.meta.env.VITE_SENTRY_DSN;
+  if (!dsn) {
+    console.warn('Sentry DSN 未配置，跳过错误监控初始化');
+    return;
+  }
+
+  Sentry.init({
+    dsn,
+    // 版本号，用于区分不同版本的错误
+    release: import.meta.env.VITE_APP_VERSION ?? 'unknown',
+    // 运行环境标识
+    environment: import.meta.env.MODE,
+
+    // 采样率：1.0 表示 100% 的错误都上报
+    // 生产环境错误量不大时可以用 1.0
+    sampleRate: 1.0,
+
+    // 性能监控采样率：0.1 表示 10% 的页面加载会采集性能数据
+    tracesSampleRate: 0.1,
+
+    // 忽略已知的无需关注的错误
+    ignoreErrors: [
+      // 浏览器扩展注入的脚本报错
+      'Non-Error promise rejection captured',
+      // 网络错误（后端监控会覆盖）
+      'NetworkError',
+      'Failed to fetch',
+      // 用户主动取消导航
+      'Cancelled',
+    ],
+
+    // 在错误事件中附加用户信息
+    beforeSend(event) {
+      // 从 Auth Store 获取当前用户
+      // Vite 6.x + ESM 环境：通过静态 import 后调用 getState()，
+      // 不要使用 require，避免运行时 ReferenceError
+      try {
+        const user = useAuthStore.getState().user;
+        if (user) {
+          event.user = {
+            id: user.id,
+            username: user.username,
+          };
+        }
+      } catch {
+        // Store 未初始化时忽略
+      }
+      return event;
+    },
+  });
+}
+
+// src/main.tsx（入口文件）
+
+import { StrictMode } from 'react';
+import { createRoot } from 'react-dom/client';
+import { initMonitoring } from './instrumentation';
+import App from './App';
+
+// Sentry 初始化必须在最前面，确保后续所有错误都能被捕获
+initMonitoring();
+
+createRoot(document.getElementById('root')!).render(
+  <StrictMode>
+    <App />
+  </StrictMode>
+);

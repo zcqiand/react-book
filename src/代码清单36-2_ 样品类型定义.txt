@@ -1,0 +1,38 @@
+// src/types/sample.ts
+
+import type { ProjectStatus } from './project';
+
+/** 样品状态 */
+export type SampleStatus = 'received' | 'testing' | 'completed' | 'rejected';
+
+/** 样品 */
+export interface Sample {
+  id: string;
+  /** 样品编号 */
+  code: string;
+  /** 样品名称 */
+  name: string;
+  /** 所属检测项目 ID */
+  projectId: string;
+  /** 所属检测项目名称（冗余字段，方便列表展示） */
+  projectName: string;
+  /** 样品状态 */
+  status: SampleStatus;
+  /** 接收日期 */
+  receivedAt: string;
+  /** 创建时间 */
+  createdAt: string;
+}
+
+/** 创建/编辑样品表单数据 */
+export interface SampleFormData {
+  name: string;
+  projectId: string;
+}
+
+/** 样品筛选参数 */
+export interface SampleFilters {
+  keyword: string;
+  status: SampleStatus | '';
+  projectId: string;
+}

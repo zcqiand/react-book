@@ -1,0 +1,19 @@
+// 当前版本：CSR
+"use client";
+import { useState, useEffect } from "react";
+
+export default function Announcements() {
+  const [items, setItems] = useState<string[]>([]);
+
+  useEffect(() => {
+    fetch("https://api.example.com/announcements")
+      .then((res) => res.json())
+      .then((data) => setItems(data.titles));
+  }, []);
+
+  return (
+    <ul>
+      {items.map((title, i) => <li key={i}>{title}</li>)}
+    </ul>
+  );
+}

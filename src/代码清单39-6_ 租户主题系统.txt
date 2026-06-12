@@ -1,0 +1,38 @@
+// src/theme/tenantTheme.ts
+
+import type { ThemeConfig } from '../types/tenant';
+
+/** 主题相关的 CSS 变量名 */
+const THEME_VARS = {
+  primaryColor: '--tenant-primary',
+  primaryHover: '--tenant-primary-hover',
+  primaryLight: '--tenant-primary-light',
+  sidebarBg: '--tenant-sidebar-bg',
+  sidebarText: '--tenant-sidebar-text',
+  logoUrl: '--tenant-logo-url',
+} as const;
+
+/** 根据主题配置生成 CSS 变量样式对象 */
+export function generateThemeStyles(theme: ThemeConfig): Record<string, string> {
+  const primary = theme.primaryColor;
+
+  return {
+    [THEME_VARS.primaryColor]: primary,
+    [THEME_VARS.primaryHover]: adjustColor(primary, -15),
+    [THEME_VARS.primaryLight]: adjustColor(primary, 80),
+    [THEME_VARS.sidebarBg]:
+      theme.sidebarStyle === 'dark' ? '#1f2937' : '#ffffff',
+    [THEME_VARS.sidebarText]:
+      theme.sidebarStyle === 'dark' ? '#d1d5db' : '#374151',
+    [THEME_VARS.logoUrl]: theme.logoUrl,
+  };
+}
+
+/** 颜色亮度调整（简易实现） */
+function adjustColor(hex: string, amount: number): string {
+  const num = parseInt(hex.replace('#', ''), 16);
+  const r = Math.min(255, Math.max(0, ((num >> 16) & 0xff) + amount));
+  const g = Math.min(255, Math.max(0, ((num >> 8) & 0xff) + amount));
+  const b = Math.min(255, Math.max(0, (num & 0xff) + amount));
+  return `#${((r << 16) | (g << 8) | b).toString(16).padStart(6, '0')}`;
+}

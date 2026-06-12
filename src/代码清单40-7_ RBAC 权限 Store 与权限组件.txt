@@ -1,0 +1,75 @@
+// src/stores/permissionStore.ts
+
+import { create } from 'zustand';
+import type { Permission, Role } from '../types/auth';
+
+interface PermissionState {
+  /** 当前组织下的角色列表 */
+  roles: Role[];
+  /** 当前组织下的权限列表 */
+  permissions: Permission[];
+  /** 菜单权限列表（从 permissions 中过滤） */
+  menuPermissions: string[];
+  /** 是否已加载权限数据 */
+  loaded: boolean;
+
+  /** 设置权限数据 */
+  setPermissions: (roles: Role[], permissions: Permission[]) => void;
+  /** 检查是否拥有某个权限 */
+  hasPermission: (permission: Permission) => boolean;
+  /** 检查是否拥有任一权限 */
+  hasAnyPermission: (permissions: Permission[]) => boolean;
+  /** 检查是否拥有全部权限 */
+  hasAllPermissions: (permissions: Permission[]) => boolean;
+  /** 检查是否拥有某个角色 */
+  hasRole: (role: Role) => boolean;
+  /** 清除权限数据（登出时调用） */
+  clearPermissions: () => void;
+}
+
+export const usePermissionStore = create<PermissionState>()((set, get) => ({
+  roles: [],
+  permissions: [],
+  menuPermissions: [],
+  loaded: false,
+
+  setPermissions: (roles, permissions) => {
+    const menuPerms = permissions
+      .filter((p) => p.endsWith(':view') || p.endsWith(':list'))
+      .map((p) => p.split(':')[0]);
+
+    set({
+      roles,
+      permissions,
+      menuPermissions: [...new Set(menuPerms)],
+      loaded: true,
+    });
+  },
+
+  hasPermission: (permission) => {
+    return get().permissions.includes(permission);
+  },
+
+  hasAnyPermission: (permissions) => {
+    const current = get().permissions;
+    return permissions.some((p) => current.includes(p));
+  },
+
+  hasAllPermissions: (permissions) => {
+    const current = get().permissions;
+    return permissions.every((p) => current.includes(p));
+  },
+
+  hasRole: (role) => {
+    return get().roles.includes(role);
+  },
+
+  clearPermissions: () => {
+    set({
+      roles: [],
+      permissions: [],
+      menuPermissions: [],
+      loaded: false,
+    });
+  },
+}));

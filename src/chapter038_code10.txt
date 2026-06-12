@@ -1,0 +1,6 @@
+1. 在 Vercel 控制台导入 Git 仓库
+2. Framework Preset 选择 Vite
+3. Build Command: npm run build
+4. Output Directory: dist
+5. 添加环境变量：VITE_API_BASE_URL 等
+6. 点击 Deploy

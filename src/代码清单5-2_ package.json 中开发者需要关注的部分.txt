@@ -1,0 +1,22 @@
+{
+  "name": "vite-react-typescript-starter",   ← 项目名称
+  "private": true,                            ← 标记为私有，防止误发布到 npm
+  "type": "module",                           ← 使用 ES Module 规范
+  "scripts": {
+    "dev": "vite",                            ← 启动开发服务器
+    "build": "tsc -b && vite build",          ← 类型检查 + 生产构建
+    "lint": "eslint .",                       ← 运行 ESLint 检查全部文件
+    "preview": "vite preview"                 ← 本地预览生产构建结果
+  },
+  "dependencies": {                           ← 运行时依赖
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {                        ← 开发时依赖（不会出现在生产包中）
+    "@vitejs/plugin-react": "^4.3.3",
+    "typescript": "~5.6.2",
+    "vite": "^5.4.11",
+    "eslint": "^9.15.0",
+    ...
+  }
+}

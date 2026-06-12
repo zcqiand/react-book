@@ -1,0 +1,1 @@
+$ scp -r dist/* user@your-server:/var/www/react-app/

@@ -1,0 +1,70 @@
+// src/config/menus.ts
+
+import type { Permission } from '../types/auth';
+
+export interface MenuItem {
+  label: string;
+  path: string;
+  icon: string;
+  /** 访问此菜单需要的权限（满足任一即可） */
+  permissions?: Permission[];
+  /** 访问此菜单需要的角色（满足任一即可） */
+  roles?: string[];
+}
+
+export const menuConfig: MenuItem[] = [
+  {
+    label: '仪表盘',
+    path: '/dashboard',
+    icon: 'LayoutDashboard',
+    permissions: ['dashboard:view'],
+  },
+  {
+    label: '检测项目',
+    path: '/projects',
+    icon: 'FolderOpen',
+    permissions: ['project:view'],
+  },
+  {
+    label: '样品管理',
+    path: '/samples',
+    icon: 'TestTube2',
+    permissions: ['sample:view'],
+  },
+  {
+    label: '报告管理',
+    path: '/reports',
+    icon: 'FileText',
+    permissions: ['report:view'],
+  },
+  {
+    label: '用户管理',
+    path: '/users',
+    icon: 'Users',
+    permissions: ['user:view'],
+  },
+  {
+    label: '系统设置',
+    path: '/system',
+    icon: 'Settings',
+    roles: ['admin'],
+  },
+];
+
+/** 根据用户角色和权限过滤菜单 */
+export function filterMenus(
+  userRole: string,
+  userPermissions: Permission[]
+): MenuItem[] {
+  return menuConfig.filter((item) => {
+    // 角色匹配优先
+    if (item.roles && !item.roles.includes(userRole)) {
+      return false;
+    }
+    // 权限匹配：用户权限列表中包含菜单所需权限中的任一个
+    if (item.permissions) {
+      return item.permissions.some((p) => userPermissions.includes(p));
+    }
+    return true;
+  });
+}

@@ -1,0 +1,15 @@
+// src/contexts/TenantContext.ts
+
+import { createContext, useContext } from 'react';
+import type { TenantContextValue } from '../types/tenant';
+
+export const TenantContext = createContext<TenantContextValue | null>(null);
+
+/** 获取当前租户上下文 */
+export function useTenant(): TenantContextValue {
+  const context = useContext(TenantContext);
+  if (!context) {
+    throw new Error('useTenant 必须在 TenantLayout 内部使用');
+  }
+  return context;
+}

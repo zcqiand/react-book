@@ -1,0 +1,53 @@
+// src/types/tenant.ts
+
+/** 租户主题配置 */
+export interface ThemeConfig {
+  /** 品牌主色（hex 格式） */
+  primaryColor: string;
+  /** Logo URL */
+  logoUrl: string;
+  /** 系统名称 */
+  systemName: string;
+  /** 侧边栏风格 */
+  sidebarStyle: 'light' | 'dark';
+}
+
+/** 租户功能开关 */
+export interface FeatureFlags {
+  /** 是否启用 SSO */
+  enableSSO: boolean;
+  /** 是否启用多因素认证 */
+  enableMFA: boolean;
+  /** 是否启用第三方登录 */
+  enableOAuth: boolean;
+  /** 最大用户数 */
+  maxUsers: number;
+}
+
+/** 租户完整配置 */
+export interface TenantConfig {
+  /** 租户 ID */
+  id: string;
+  /** 租户标识（用于 URL） */
+  slug: string;
+  /** 租户名称 */
+  name: string;
+  /** 主题配置 */
+  theme: ThemeConfig;
+  /** 功能开关 */
+  features: FeatureFlags;
+  /** 租户状态 */
+  status: 'active' | 'suspended' | 'trial';
+}
+
+/** 租户上下文值 */
+export interface TenantContextValue {
+  /** 当前租户配置 */
+  tenant: TenantConfig;
+  /** 是否正在加载租户配置 */
+  loading: boolean;
+  /** 加载错误 */
+  error: string | null;
+  /** 刷新租户配置 */
+  refreshTenant: () => Promise<void>;
+}

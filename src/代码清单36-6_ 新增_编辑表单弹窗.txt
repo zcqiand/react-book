@@ -1,0 +1,182 @@
+// src/pages/project/ProjectFormModal.tsx
+
+import { useState, useEffect, type FormEvent } from 'react';
+import { useProjectStore } from '../../stores/projectStore';
+import { projectApi } from '../../api/project';
+import type { ProjectFormData, Project, ProjectStatus } from '../../types/project';
+
+interface ProjectFormModalProps {
+  /** 编辑模式传入项目 ID，新增模式传 null */
+  projectId: string | null;
+  /** 关闭弹窗回调 */
+  onClose: () => void;
+}
+
+const initialFormData: ProjectFormData = {
+  name: '',
+  client: '',
+  manager: '',
+  status: 'pending',
+};
+
+export default function ProjectFormModal({ projectId, onClose }: ProjectFormModalProps) {
+  const isEdit = projectId !== null;
+  const createProject = useProjectStore((s) => s.createProject);
+  const updateProject = useProjectStore((s) => s.updateProject);
+
+  const [formData, setFormData] = useState<ProjectFormData>(initialFormData);
+  const [loading, setLoading] = useState(false);
+  const [error, setError] = useState<string | null>(null);
+
+  // 编辑模式：加载已有数据
+  useEffect(() => {
+    if (!isEdit) return;
+
+    let cancelled = false;
+
+    async function loadProject() {
+      try {
+        setLoading(true);
+        const project = await projectApi.getById(projectId);
+        if (!cancelled) {
+          setFormData({
+            name: project.name,
+            client: project.client,
+            manager: project.manager,
+            status: project.status,
+          });
+          setLoading(false);
+          setError(null);
+        }
+      } catch (err) {
+        if (!cancelled) {
+          setError(err instanceof Error ? err.message : '加载项目数据失败');
+          setLoading(false);
+        }
+      }
+    }
+
+    loadProject();
+
+    return () => {
+      cancelled = true;
+    };
+  }, [isEdit, projectId]);
+
+  function handleChange(field: keyof ProjectFormData, value: string) {
+    setFormData((prev) => ({ ...prev, [field]: value }));
+  }
+
+  async function handleSubmit(e: FormEvent) {
+    e.preventDefault();
+    setError(null);
+
+    try {
+      setLoading(true);
+      if (isEdit) {
+        await updateProject(projectId, formData);
+      } else {
+        await createProject(formData);
+      }
+      onClose();
+    } catch (err) {
+      setError(err instanceof Error ? err.message : '操作失败');
+      setLoading(false);
+    }
+  }
+
+  return (
+    <div className="fixed inset-0 bg-black/50 flex items-center justify-center z-50">
+      <div className="bg-white rounded-lg w-full max-w-lg p-6">
+        <h2 className="text-lg font-bold mb-4">
+          {isEdit ? '编辑项目' : '新增项目'}
+        </h2>
+
+        {error && (
+          <div className="mb-4 p-3 bg-red-50 border border-red-200 text-red-700 rounded text-sm">
+            {error}
+          </div>
+        )}
+
+        <form onSubmit={handleSubmit} className="space-y-4">
+          <div>
+            <label className="block text-sm font-medium text-gray-700 mb-1">
+              项目名称
+            </label>
+            <input
+              type="text"
+              value={formData.name}
+              onChange={(e) => handleChange('name', e.target.value)}
+              required
+              className="w-full px-3 py-2 border border-gray-300 rounded-md"
+              placeholder="请输入项目名称"
+            />
+          </div>
+
+          <div>
+            <label className="block text-sm font-medium text-gray-700 mb-1">
+              委托单位
+            </label>
+            <input
+              type="text"
+              value={formData.client}
+              onChange={(e) => handleChange('client', e.target.value)}
+              required
+              className="w-full px-3 py-2 border border-gray-300 rounded-md"
+              placeholder="请输入委托单位"
+            />
+          </div>
+
+          <div>
+            <label className="block text-sm font-medium text-gray-700 mb-1">
+              负责人
+            </label>
+            <input
+              type="text"
+              value={formData.manager}
+              onChange={(e) => handleChange('manager', e.target.value)}
+              required
+              className="w-full px-3 py-2 border border-gray-300 rounded-md"
+              placeholder="请输入负责人"
+            />
+          </div>
+
+          {isEdit && (
+            <div>
+              <label className="block text-sm font-medium text-gray-700 mb-1">
+                项目状态
+              </label>
+              <select
+                value={formData.status}
+                onChange={(e) => handleChange('status', e.target.value)}
+                className="w-full px-3 py-2 border border-gray-300 rounded-md"
+              >
+                <option value="pending">待开始</option>
+                <option value="in_progress">进行中</option>
+                <option value="completed">已完成</option>
+                <option value="cancelled">已取消</option>
+              </select>
+            </div>
+          )}
+
+          <div className="flex justify-end gap-3 pt-2">
+            <button
+              type="button"
+              onClick={onClose}
+              className="px-4 py-2 border border-gray-300 rounded-md text-gray-700 hover:bg-gray-50"
+            >
+              取消
+            </button>
+            <button
+              type="submit"
+              disabled={loading}
+              className="px-4 py-2 bg-blue-600 text-white rounded-md hover:bg-blue-700 disabled:opacity-50"
+            >
+              {loading ? '提交中...' : '确定'}
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  );
+}

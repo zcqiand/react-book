@@ -1,0 +1,8 @@
+<PermissionGuard
+  role="org_admin"
+  permission="user:create"
+>
+  <button className="px-4 py-2 bg-blue-600 text-white rounded-md">
+    新增用户
+  </button>
+</PermissionGuard>

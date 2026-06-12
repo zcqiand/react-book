@@ -1,0 +1,14 @@
+// src/api/auth.ts
+
+import { http } from './client';
+import type { LoginRequest, LoginResponse } from '../types/auth';
+
+export const authApi = {
+  /** 用户登录 */
+  login: (credentials: LoginRequest) =>
+    http.post<LoginResponse>('/auth/login', credentials),
+
+  /** 获取当前用户信息（Token 刷新场景） */
+  getCurrentUser: () =>
+    http.get<LoginResponse['user']>('/auth/me'),
+};

@@ -1,0 +1,4 @@
+Access to fetch at 'http://localhost:8080/api/users' from origin
+'http://localhost:5173' has been blocked by CORS policy: No
+'Access-Control-Allow-Origin' header is present on the requested
+resource.

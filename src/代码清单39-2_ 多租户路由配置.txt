@@ -1,0 +1,80 @@
+// src/router/tenantRoutes.tsx
+
+import { lazy, Suspense } from 'react';
+import { Routes, Route, Navigate } from 'react-router';
+import { TenantLayout } from '../layouts/TenantLayout';
+import { NotFoundPage } from '../pages/NotFoundPage';
+import { LoadingSpinner } from '../components/LoadingSpinner';
+
+// 懒加载租户页面
+const DashboardPage = lazy(() => import('../pages/tenant/DashboardPage'));
+const UserListPage = lazy(() => import('../pages/tenant/UserListPage'));
+const RoleManagePage = lazy(() => import('../pages/tenant/RoleManagePage'));
+const AuthPolicyPage = lazy(() => import('../pages/tenant/AuthPolicyPage'));
+const AuditLogPage = lazy(() => import('../pages/tenant/AuditLogPage'));
+
+export function TenantRoutes() {
+  return (
+    <Routes>
+      {/* 根路径重定向到默认租户 */}
+      <Route
+        path="/"
+        element={<NavigateToDefaultTenant />}
+      />
+
+      {/* 租户路由：所有页面都在 /:tenantId/ 下 */}
+      <Route path="/:tenantId" element={<TenantLayout />}>
+        <Route
+          index
+          element={
+            <Suspense fallback={<LoadingSpinner />}>
+              <DashboardPage />
+            </Suspense>
+          }
+        />
+        <Route
+          path="users"
+          element={
+            <Suspense fallback={<LoadingSpinner />}>
+              <UserListPage />
+            </Suspense>
+          }
+        />
+        <Route
+          path="roles"
+          element={
+            <Suspense fallback={<LoadingSpinner />}>
+              <RoleManagePage />
+            </Suspense>
+          }
+        />
+        <Route
+          path="auth-policy"
+          element={
+            <Suspense fallback={<LoadingSpinner />}>
+              <AuthPolicyPage />
+            </Suspense>
+          }
+        />
+        <Route
+          path="audit-log"
+          element={
+            <Suspense fallback={<LoadingSpinner />}>
+              <AuditLogPage />
+            </Suspense>
+          }
+        />
+      </Route>
+
+      {/* 未匹配的路由 */}
+      <Route path="*" element={<NotFoundPage />} />
+    </Routes>
+  );
+}
+
+/** 重定向到用户的默认租户 */
+function NavigateToDefaultTenant() {
+  // 从用户信息中获取默认租户
+  const defaultTenant = getDefaultTenantSlug();
+  return <Navigate to={`/${defaultTenant}`} replace />;
+}

@@ -1,0 +1,77 @@
+// src/stores/tenantStore.ts
+
+import { create } from 'zustand';
+import type { TenantConfig, FeatureFlags } from '../types/tenant';
+
+/** 租户级状态 */
+interface TenantState {
+  /** 租户配置 */
+  config: TenantConfig;
+
+  // 用户管理
+  users: UserInfo[];
+  usersLoading: boolean;
+
+  // 角色管理
+  roles: RoleInfo[];
+  rolesLoading: boolean;
+
+  // 操作方法
+  loadUsers: () => Promise<void>;
+  loadRoles: () => Promise<void>;
+}
+
+/** 用 Map 缓存不同租户的 store 实例 */
+const storeCache = new Map<string, ReturnType<typeof createTenantStore>>();
+
+/** 创建租户级 store */
+function createTenantStore(tenantConfig: TenantConfig) {
+  return create<TenantState>()((set) => ({
+    config: tenantConfig,
+
+    users: [],
+    usersLoading: false,
+
+    roles: [],
+    rolesLoading: false,
+
+    loadUsers: async () => {
+      set({ usersLoading: true });
+      try {
+        const users = await userApi.listUsers(tenantConfig.id);
+        set({ users, usersLoading: false });
+      } catch {
+        set({ usersLoading: false });
+      }
+    },
+
+    loadRoles: async () => {
+      set({ rolesLoading: true });
+      try {
+        const roles = await roleApi.listRoles(tenantConfig.id);
+        set({ roles, rolesLoading: false });
+      } catch {
+        set({ rolesLoading: false });
+      }
+    },
+  }));
+}
+
+/** 获取或创建租户 store */
+export function getTenantStore(tenantConfig: TenantConfig) {
+  const cached = storeCache.get(tenantConfig.id);
+  if (cached) {
+    // 更新配置（租户配置可能变化）
+    cached.getState().config = tenantConfig;
+    return cached;
+  }
+
+  const store = createTenantStore(tenantConfig);
+  storeCache.set(tenantConfig.id, store);
+  return store;
+}
+
+/** 清除指定租户的 store 缓存（租户切换或登出时调用） */
+export function clearTenantStore(tenantId: string) {
+  storeCache.delete(tenantId);
+}

@@ -1,0 +1,24 @@
+// tailwind.config.ts
+
+import type { Config } from 'tailwindcss';
+
+export default {
+  content: ['./index.html', './src/**/*.{ts,tsx}'],
+  theme: {
+    extend: {
+      colors: {
+        'tenant': {
+          primary: 'var(--tenant-primary)',
+          'primary-hover': 'var(--tenant-primary-hover)',
+          'primary-light': 'var(--tenant-primary-light)',
+        },
+      },
+      backgroundColor: {
+        'tenant-sidebar': 'var(--tenant-sidebar-bg)',
+      },
+      textColor: {
+        'tenant-sidebar': 'var(--tenant-sidebar-text)',
+      },
+    },
+  },
+} satisfies Config;
