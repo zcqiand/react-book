@@ -1,63 +1,63 @@
-// src/pages/auth/SSOCallbackPage.tsx
+// src/features/sso/SsoCallback.tsx
+// source="code/saas-identity-platform/src/features/sso/SsoCallback.tsx"
 
 import { useEffect, useRef } from 'react';
-import { useNavigate } from 'react-router-dom';
-import { parseSSOCallback, restoreOriginalUrl } from '../../features/auth/sso';
-import { useAuthStore } from '../../stores/authStore';
-import { authApi } from '../../api/auth';
+import { useNavigate, useSearchParams } from 'react-router';
+import { useAuthStore } from '../auth/authStore';
 
-export default function SSOCallbackPage() {
+/**
+ * SSO 回调页：从 useSearchParams 取 code → 调 authStore.handleOAuthCallback → 跳 dashboard。
+ * 无 code 或失败时跳 /login。
+ */
+export function SsoCallback() {
   const navigate = useNavigate();
-  const setAuthData = useAuthStore((state) => state.setAuthData);
-  const tenantId = useAuthStore((state) => state.currentTenantId);
-  const hasProcessed = useRef(false);
+  const [searchParams] = useSearchParams();
+  const { handleOAuthCallback, status, error } = useAuthStore();
+  const processedRef = useRef(false);
 
   useEffect(() => {
-    if (hasProcessed.current) return;
-    hasProcessed.current = true;
+    if (processedRef.current) return;
+    processedRef.current = true;
 
-    const { code, state, error } = parseSSOCallback();
-
-    if (error) {
-      console.error('SSO 认证失败:', error);
-      navigate('/login', { replace: true });
-      return;
-    }
+    const code = searchParams.get('code');
 
     if (!code) {
       navigate('/login', { replace: true });
       return;
     }
 
-    // 用授权码换取 Token
-    authApi
-      .ssoCallback({
-        code,
-        tenantId: tenantId ?? '',
-        redirectUri: `${window.location.origin}/auth/callback`,
-      })
-      .then((response) => {
-        setAuthData({
-          token: response.token,
-          user: response.user,
-          permissions: response.permissions,
-          roles: response.roles,
-        });
-        // 跳转回登录前的页面
-        const targetUrl = restoreOriginalUrl(state);
-        navigate(targetUrl, { replace: true });
-      })
-      .catch(() => {
+    handleOAuthCallback(code, 'sso').then(() => {
+      const authState = useAuthStore.getState();
+      if (authState.status === 'authenticated') {
+        navigate('/acme/dashboard', { replace: true });
+      } else {
         navigate('/login', { replace: true });
-      });
-  }, [navigate, setAuthData, tenantId]);
+      }
+    });
+  }, [handleOAuthCallback, navigate, searchParams]);
 
-  return (
-    <div className="min-h-screen flex items-center justify-center">
-      <div className="text-center">
-        <div className="inline-block w-8 h-8 border-4 border-blue-500 border-t-transparent rounded-full animate-spin" />
-        <p className="mt-4 text-gray-600">正在完成认证，请稍候...</p>
+  if (status === 'loading' || status === 'idle') {
+    return (
+      <div className="min-h-screen flex items-center justify-center bg-gray-100">
+        <div className="text-center">
+          <p className="text-gray-600">SSO 回调处理中...</p>
+        </div>
       </div>
-    </div>
-  );
+    );
+  }
+
+  if (status === 'error') {
+    return (
+      <div className="min-h-screen flex items-center justify-center bg-gray-100">
+        <div className="text-center">
+          <p className="text-red-600">认证失败：{error}</p>
+          <p className="text-gray-500 text-sm mt-2">正在跳转登录页...</p>
+        </div>
+      </div>
+    );
+  }
+
+  return null;
 }
+
+export default SsoCallback;

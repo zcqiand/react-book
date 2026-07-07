@@ -48,7 +48,7 @@ function Navbar(): React.ReactElement {
         className="px-3 py-1 rounded text-sm bg-gray-200 dark:bg-gray-700 text-gray-800 dark:text-gray-200 hover:bg-gray-300 dark:hover:bg-gray-600"
         aria-label={`当前主题：${theme}，点击切换`}
       >
-        {theme === "light" ? "🌙 暗色模式" : "☀️ 亮色模式"}
+        {theme === "light" ? " 暗色模式" : " 亮色模式"}
       </button>
     </nav>
   );

@@ -1,1 +1,0 @@
-$ npm create vite@latest my-first-react -- --template react-ts

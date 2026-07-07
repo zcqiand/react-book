@@ -15,12 +15,12 @@ interface Product {
 }
 
 const PRODUCTS: Product[] = [
-  { id: "b-001", name: "React 设计模式", price: 89, category: "前端", imageEmoji: "📘" },
-  { id: "b-002", name: "TypeScript 实战", price: 79, category: "前端", imageEmoji: "📗" },
-  { id: "b-003", name: "Node.js 后端开发", price: 69, category: "后端", imageEmoji: "📙" },
-  { id: "b-004", name: "SQL 必知必会", price: 59, category: "数据库", imageEmoji: "📕" },
-  { id: "b-005", name: "Docker 入门", price: 49, category: "运维", imageEmoji: "📓" },
-  { id: "b-006", name: "算法图解", price: 55, category: "基础", imageEmoji: "📒" },
+  { id: "b-001", name: "React 设计模式", price: 89, category: "前端", imageEmoji: "" },
+  { id: "b-002", name: "TypeScript 实战", price: 79, category: "前端", imageEmoji: "" },
+  { id: "b-003", name: "Node.js 后端开发", price: 69, category: "后端", imageEmoji: "" },
+  { id: "b-004", name: "SQL 必知必会", price: 59, category: "数据库", imageEmoji: "" },
+  { id: "b-005", name: "Docker 入门", price: 49, category: "运维", imageEmoji: "" },
+  { id: "b-006", name: "算法图解", price: 55, category: "基础", imageEmoji: "" },
 ];
 
 /* ===================================================

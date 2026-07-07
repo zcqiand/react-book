@@ -1,0 +1,8 @@
+// src/features/flow-pipeline/FlowStagePage.tsx 摘录
+// source="code/lab-management-system/src/features/flow-pipeline/FlowStagePage.tsx"
+
+const stageIdx = FLOW_STAGE_ORDER.indexOf(stage);
+const nextStage = FLOW_STAGE_ORDER[stageIdx + 1] as FlowStage | undefined;
+const prevStage = FLOW_STAGE_ORDER[stageIdx - 1] as FlowStage | undefined;
+const allowSubmit = canSubmit ?? Boolean(nextStage);
+const allowReturn = canReturn ?? Boolean(prevStage);

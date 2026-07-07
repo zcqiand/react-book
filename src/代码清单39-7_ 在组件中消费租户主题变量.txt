@@ -1,0 +1,41 @@
+// src/app/layouts/Layout.tsx（节选）
+// source="code/saas-identity-platform/src/app/layouts/Layout.tsx"
+
+import { NavLink } from 'react-router'
+import type { TenantConfig } from '../../types/tenant'
+
+export function Layout({ tenant, children }: { tenant: TenantConfig; children?: ReactNode }) {
+  return (
+    <div
+      className="min-h-screen flex"
+      style={{ background: 'var(--tenant-sidebar, #1e293b)' }}
+    >
+      <aside
+        className="w-56 text-white flex flex-col"
+        style={{ background: 'var(--tenant-sidebar, #1e293b)' }}
+      >
+        <div className="p-4 border-b border-white/10">
+          {/* Logo 文本：直接读 JS 字段，不走 CSS 变量 */}
+          <h1 className="text-base font-bold">{tenant.theme.logoText}</h1>
+          <p className="text-xs text-white/60">{tenant.name}</p>
+        </div>
+        <nav>
+          {navItems.map((item) => (
+            <NavLink
+              key={item.to}
+              to={item.to}
+              style={({ isActive }) =>
+                isActive
+                  ? { background: 'var(--tenant-primary, #2563eb)' }
+                  : undefined
+              }
+            >
+              {item.label}
+            </NavLink>
+          ))}
+        </nav>
+      </aside>
+      <main className="flex-1 bg-gray-50 p-6 overflow-auto">{children}</main>
+    </div>
+  )
+}

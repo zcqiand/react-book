@@ -1,3 +1,0 @@
-// src/main.tsx（在 initMonitoring 之后）
-initMonitoring();
-initWebVitals();

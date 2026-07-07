@@ -1,98 +1,133 @@
-// src/reducers/__tests__/flowReducer.test.ts
+// source="code/lab-management-system/tests/features/flow/flowReducer.test.ts"
+import { describe, it, expect } from 'vitest'
+import { flowReducer, initialState } from '../../../src/features/flow/flowReducer'
+import type { FlowState } from '../../../src/features/flow/types'
+import { TRANSITIONS } from '../../../src/features/flow/transitions'
 
-import { describe, it, expect } from 'vitest';
-import { flowReducer, createInitialFlowState } from '../flowReducer';
-import type { FlowAction } from '../../types/flow';
+describe('flowReducer 状态机', () => {
+  it('initialState.status === draft', () => {
+    expect(initialState.status).toBe('draft')
+    expect(initialState.history).toEqual([])
+  })
 
-describe('flowReducer', () => {
-  // 创建一个标准的初始状态供测试使用
-  const initialState = createInitialFlowState('flow-001', 'tester');
+  it('TRANSITIONS 定义了完整的状态转换表', () => {
+    expect(TRANSITIONS.draft).toEqual(['submitted'])
+    expect(TRANSITIONS.submitted).toContain('testing')
+    expect(TRANSITIONS.submitted).toContain('draft')
+    expect(TRANSITIONS.testing).toContain('review')
+    expect(TRANSITIONS.review).toContain('approved')
+    expect(TRANSITIONS.review).toContain('rejected')
+    expect(TRANSITIONS.approved).toEqual([])
+    expect(TRANSITIONS.rejected).toEqual([])
+  })
 
-  it('初始状态为 draft', () => {
-    expect(initialState.status).toBe('draft');
-    expect(initialState.history).toHaveLength(0);
-    expect(initialState.error).toBeNull();
-  });
+  it('SUBMIT: draft → submitted，追加 history', () => {
+    const next = flowReducer(initialState, { type: 'SUBMIT', operator: 'u-001', comment: '提交检测' })
+    expect(next.status).toBe('submitted')
+    expect(next.history).toHaveLength(1)
+    expect(next.history[0]).toMatchObject({
+      fromStatus: 'draft',
+      toStatus: 'submitted',
+      operator: 'u-001',
+      comment: '提交检测',
+    })
+    expect(next.history[0].timestamp).toBeTruthy()
+  })
 
-  it('从 draft 提交后状态变为 submitted', () => {
-    const action: FlowAction = {
-      type: 'SUBMIT',
-      operator: 'tester',
-      comment: '首次提交',
-    };
-    const next = flowReducer(initialState, action);
+  it('START_TESTING: submitted → testing', () => {
+    const submitted: FlowState = { ...initialState, status: 'submitted' }
+    const next = flowReducer(submitted, { type: 'START_TESTING', operator: 'u-002' })
+    expect(next.status).toBe('testing')
+    expect(next.history).toHaveLength(1)
+  })
 
-    expect(next.status).toBe('submitted');
-    expect(next.history).toHaveLength(1);
-    expect(next.history[0].fromStatus).toBe('draft');
-    expect(next.history[0].toStatus).toBe('submitted');
-    expect(next.error).toBeNull();
-  });
+  it('SUBMIT_REVIEW: testing → review', () => {
+    const testing: FlowState = { ...initialState, status: 'testing' }
+    const next = flowReducer(testing, { type: 'SUBMIT_REVIEW', operator: 'u-002' })
+    expect(next.status).toBe('review')
+  })
 
-  it('连续操作：draft → submitted → testing → review → approved', () => {
-    let state = initialState;
+  it('APPROVE: review → approved', () => {
+    const review: FlowState = { ...initialState, status: 'review' }
+    const next = flowReducer(review, { type: 'APPROVE', operator: 'u-001' })
+    expect(next.status).toBe('approved')
+  })
 
-    const steps: FlowAction[] = [
-      { type: 'SUBMIT', operator: 'tester' },
-      { type: 'START_TEST', operator: 'lab-tech' },
-      { type: 'SUBMIT_REVIEW', operator: 'lab-tech' },
-      { type: 'APPROVE', operator: 'manager' },
-    ];
+  it('REJECT: review → rejected', () => {
+    const review: FlowState = { ...initialState, status: 'review' }
+    const next = flowReducer(review, { type: 'REJECT', operator: 'u-001', comment: '不合规' })
+    expect(next.status).toBe('rejected')
+    expect(next.history[0].comment).toBe('不合规')
+  })
 
-    const expectedStatuses = ['submitted', 'testing', 'review', 'approved'];
+  it('RECALL: submitted → draft（撤回）', () => {
+    const submitted: FlowState = { ...initialState, status: 'submitted' }
+    const next = flowReducer(submitted, { type: 'RECALL', operator: 'u-001' })
+    expect(next.status).toBe('draft')
+  })
 
-    steps.forEach((action, index) => {
-      state = flowReducer(state, action);
-      expect(state.status).toBe(expectedStatuses[index]);
-    });
+  it('非法转换: draft → approved 应保持不变且记录错误', () => {
+    const next = flowReducer(initialState, { type: 'APPROVE', operator: 'u-001' })
+    expect(next.status).toBe('draft')
+    expect(next.error).toBeTruthy()
+    expect(next.history).toEqual([])
+  })
 
-    expect(state.history).toHaveLength(4);
-    expect(state.history[0].operator).toBe('tester');
-    expect(state.history[3].operator).toBe('manager');
-  });
+  it('非法转换: testing → submitted（不能逆流）应保持不变', () => {
+    const testing: FlowState = { ...initialState, status: 'testing' }
+    const next = flowReducer(testing, { type: 'RECALL', operator: 'u-001' })
+    expect(next.status).toBe('testing')
+    expect(next.error).toBeTruthy()
+  })
 
-  it('非法转换：从 draft 直接 APPROVE 应报错且状态不变', () => {
-    const action: FlowAction = {
-      type: 'APPROVE',
-      operator: 'tester',
-    };
-    const next = flowReducer(initialState, action);
+  it('终态 approved 上任何操作都保持不变', () => {
+    const approved: FlowState = { ...initialState, status: 'approved' }
+    const next = flowReducer(approved, { type: 'SUBMIT', operator: 'u-001' })
+    expect(next.status).toBe('approved')
+    expect(next.error).toBeTruthy()
+  })
 
-    expect(next.status).toBe('draft');
-    expect(next.error).toBeTruthy();
-    expect(next.error).toContain('不允许');
-  });
+  it('RESET: 回到 draft 初态（清空 history 与 error）', () => {
+    const submitted: FlowState = {
+      status: 'submitted',
+      history: [{ fromStatus: 'draft', toStatus: 'submitted', operator: 'u-1', timestamp: 't', comment: '' }],
+      error: 'some error',
+    }
+    const next = flowReducer(submitted, { type: 'RESET' })
+    expect(next.status).toBe('draft')
+    expect(next.history).toEqual([])
+    expect(next.error).toBeNull()
+  })
 
-  it('驳回后状态退回到 testing', () => {
-    // 先走到 review 状态
-    let state = initialState;
-    state = flowReducer(state, { type: 'SUBMIT', operator: 'tester' });
-    state = flowReducer(state, { type: 'START_TEST', operator: 'lab-tech' });
-    state = flowReducer(state, { type: 'SUBMIT_REVIEW', operator: 'lab-tech' });
+  it('CLEAR_ERROR: 清除 error 字段', () => {
+    const state: FlowState = { ...initialState, error: '非法转换' }
+    const next = flowReducer(state, { type: 'CLEAR_ERROR' })
+    expect(next.error).toBeNull()
+  })
 
-    // 驳回
-    const afterReject = flowReducer(state, {
-      type: 'REJECT',
-      operator: 'manager',
-      comment: '数据有误，请重新检测',
-    });
+  it('连续转换：draft → submitted → testing → review → approved', () => {
+    let state = initialState
+    state = flowReducer(state, { type: 'SUBMIT', operator: 'u-1' })
+    expect(state.status).toBe('submitted')
+    state = flowReducer(state, { type: 'START_TESTING', operator: 'u-2' })
+    expect(state.status).toBe('testing')
+    state = flowReducer(state, { type: 'SUBMIT_REVIEW', operator: 'u-2' })
+    expect(state.status).toBe('review')
+    state = flowReducer(state, { type: 'APPROVE', operator: 'u-1' })
+    expect(state.status).toBe('approved')
+    expect(state.history).toHaveLength(4)
+  })
 
-    expect(afterReject.status).toBe('testing');
-    expect(afterReject.history).toHaveLength(4);
-    expect(afterReject.history[3].comment).toBe('数据有误，请重新检测');
-  });
+  it('权限校验：仅 admin 可 APPROVE，technician 触发 APPROVE 应被拒绝', () => {
+    const review: FlowState = { ...initialState, status: 'review' }
+    const next = flowReducer(review, { type: 'APPROVE', operator: 'u-002', operatorRole: 'technician' })
+    expect(next.status).toBe('review')
+    expect(next.error).toMatch(/权限/)
+  })
 
-  it('撤回后可以重新编辑并再次提交', () => {
-    let state = initialState;
-    state = flowReducer(state, { type: 'SUBMIT', operator: 'tester' });
-
-    // 撤回
-    state = flowReducer(state, { type: 'WITHDRAW', operator: 'tester', comment: '信息有误' });
-    expect(state.status).toBe('draft');
-
-    // 重新提交
-    state = flowReducer(state, { type: 'SUBMIT', operator: 'tester' });
-    expect(state.status).toBe('submitted');
-    expect(state.history).toHaveLength(3);
-  });
-});
+  it('权限校验：admin 触发 APPROVE 通过', () => {
+    const review: FlowState = { ...initialState, status: 'review' }
+    const next = flowReducer(review, { type: 'APPROVE', operator: 'u-001', operatorRole: 'admin' })
+    expect(next.status).toBe('approved')
+  })
+})

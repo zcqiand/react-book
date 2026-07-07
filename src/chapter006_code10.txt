@@ -1,5 +1,0 @@
-<Layout header={<nav>首页 | 关于 | 联系</nav>}>
-  <Card title="公告">
-    <p>系统将于今晚维护</p>
-  </Card>
-</Layout>

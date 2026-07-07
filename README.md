@@ -1,94 +1,83 @@
 # React 从入门到项目实践 - 代码清单
 
-> **本书配套代码示例库** — 从章节中提取的完整可运行代码
+> **本书配套代码示例库** — 从章节中提取的完整可运行代码片段索引
 
 ## 关于本书
 
-React 作为当下最主流的前端框架之一，其设计理念和生态实践一直在快速演进。本书基于 React 19 + TypeScript，系统讲解函数组件、Hooks、TypeScript 类型标注、企业级状态管理、路由设计、服务端渲染与部署等核心知识。
+React 19 是 2019 年 Hooks 引入以来最大的 API 变革——Actions、useOptimistic、useFormStatus、use() 等新范式重塑了前端工程的写法。与此同时，中文 React 书籍长达八年停留在 React 16-18 时代，市面上几乎找不到一本覆盖 React 19 + TypeScript + 现代工程栈的系统性指南。
 
-与此同时，前端工程化已从"写页面"演变为"设计系统"——组件设计模式、自定义 Hook 抽象、测试策略、性能优化、生产部署，每个环节都需要工程级的思考深度。
-
-本书正是在这一背景下诞生——帮助读者不仅掌握 React 的操作能力，更建立前端工程化的系统思维。
+本书基于 React 19 + TypeScript + Vite 6 + React Router 7 + Zustand 5 + Tailwind 4，从零基础带到独立交付企业级项目，帮助读者不仅掌握 React 的操作能力，更建立前端工程化的系统思维。
 
 ## 本书特点
 
-**第一，概念与实战并重。** 每一章都是"概念讲解 + 代码验证"的结构，先讲清楚原理，再通过完整可运行的代码演示最佳实践。
+**第一，两个完整可跑的企业级案例。** 卷四交付检测管理系统（认证/流程/报告）和 SaaS 身份平台（多租户/RBAC/SSO）两个真实项目，配套两个 tag 过的可跑代码仓（见下文「配套案例仓库」）。
 
-**第二，TypeScript 从入门到精通。** 不是把 TS 当作 JS 的语法糖，而是真正利用泛型、条件类型、工具类型写出坚不可摧的类型定义。
+**第二，决策框架驱动。** 每个技术选型都给「什么时候用 / 为什么」的判断标准——useState vs useReducer vs Zustand、CSR vs SSR vs RSC，不是死记最佳实践。
 
-**第三，两个完整企业级项目。** 卷四和卷五分别实现了检测实验室管理系统和 SaaS 多租户平台，覆盖认证授权、权限管理、状态设计、测试策略、Docker 部署全流程。
+**第三，React 19 前沿全覆盖。** Actions、useOptimistic、use()、Server Components 等新范式都有专题讲解。
 
-**第四，React 19 新特性全面覆盖。** useActionState、useOptimistic、useFormStatus、use() API 等新范式都有专题讲解和实战演示。
-
-**第五，决策框架 + 反例驱动。** 每个知识点都有「为什么要这样做」的分析，以及「常见的错误做法」作为对比，帮助读者建立工程直觉。
+**第四，反例驱动教学。** 基础部分先展示错误写法、再讲透为什么错，帮助读者建立工程直觉。
 
 ## 谁应该读这本书
 
-如果你希望零基础入门 React，并最终能独立交付企业级前端项目，这本书适合你。你可能是：
+如果你有少量 JavaScript 经验，希望系统掌握 React 并最终能独立交付企业级前端项目，这本书适合你。你可能是：
 
-- 在互联网公司工作的前端工程师，希望建立完整的 React + TypeScript 知识体系
+- 在互联网公司工作的前端工程师，希望建立完整的 React 19 + TypeScript 知识体系
 - 独立开发者或小团队成员，需要一个人完成从前端到部署的全流程
-- 从 Vue/Angular 等其他框架转向前端生态的开发者
+- 从 Vue / 类组件 / jQuery 迁移过来的转型工程师
 
 ## 代码清单说明
 
-本目录包含从书籍章节中提取的 **300+** 个代码示例文件，涵盖 React + TypeScript 开发的全部核心知识点。
+本目录包含从书籍章节中提取的 **399** 个代码片段文件，涵盖 React 19 + TypeScript 全栈开发核心知识点。
 
 ### 📊 代码统计
 
-- **总文件数**: 300+ 个
-- **涉及章节**: 第 1-42 章（部分扩展章节）
+- **总块数**: 399 个
+- **涉及章节**: 第 1-42 章（卷一至卷四）
 
 ### 📋 按编程语言分类
 
-| 语言       | 说明                          |
-| ---------- | ----------------------------- |
-| TypeScript | 组件、Hook、类型定义、状态管理 |
-| JavaScript | 少量过渡示例、配置文件         |
-| Shell      | CLI 命令、安装脚本            |
+| 语言 | 块数 | 说明 |
+|------|------|------|
+| tsx | 348 | React 组件 |
+| typescript | 18 | 类型定义 |
+| ts | 12 | 类型定义 |
+| text | 5 | 输出/目录树/示意 |
+| bash | 5 | 命令/脚本 |
+| html | 3 | HTML |
+| json | 3 | 配置 |
+| nginx | 2 | Nginx 配置 |
+| javascript | 1 | JS 示例 |
+| dockerfile | 1 | Docker |
+| yaml | 1 | CI/配置 |
 
 ### 📂 章节覆盖
 
-- **第 1-6 章**: JavaScript/TypeScript 基础与 JSX 语法
-- **第 7-9 章**: 事件处理、表单验证、渲染逻辑
-- **第 10-16 章**: Hooks 核心（useState/useEffect/useRef/useReducer/useCallback/useMemo）
-- **第 17-18 章**: 组件设计模式与自定义 Hook
-- **第 19-20 章**: React Router 路由系统
-- **第 21 章**: 数据获取与竞态条件处理
-- **第 22-23 章**: Context 与 Zustand 状态管理
-- **第 24 章**: 错误边界与降级 UI
-- **第 25 章**: React 19 新 Hooks（useActionState/useOptimistic/use）
-- **第 26 章**: 性能优化与代码分割
-- **第 27-28 章**: Vitest 单元测试与集成测试
-- **第 29-30 章**: 服务端渲染与渲染策略（SSR/SSG/ISR）
-- **第 31 章**: 环境配置与生产构建
-- **第 32-33 章**: HTTP 客户端、跨域问题与 React 19 迁移
-- **第 34-39 章**: 案例一：检测实验室管理系统
-- **第 40-42 章**: 案例二：SaaS 多租户平台
+- **第 1-9 章**: 基础篇——React 心智模型、JSX、Props、样式
+- **第 10-18 章**: 进阶篇——Hooks 核心、TypeScript
+- **第 19-28 章**: 综合能力篇——路由、状态、测试、React 19 新范式
+- **第 29-42 章**: 项目实战篇——两个企业级案例
+
+### 🗂️ 配套案例仓库
+
+本书两个配套案例均为**独立可运行**的完整项目，代码即书正文对应的真实实现（已 tag、全量测试真绿，clone 即跑）：
+
+| 案例 | 技术栈 | 仓库地址 |
+|------|--------|---------|
+| 检测管理系统 | react 19.x / typescript 5.x / vite 6.x / router React Router 7.x / state_management Zustand 5.x / styling Tailwind CSS 4.x / testing Vitest 2 + React Testing Library + jsdom / mock MSW 2.x / node 20 LTS | [lab-management-system](https://github.com/zcqiand/lab-management-system) @ v2.0-001 |
+| SaaS 身份平台 | react 19.x / typescript 5.x / vite 6.x / router React Router 7.x / state_management Zustand 5.x / styling Tailwind CSS 4.x / testing Vitest 2 + React Testing Library + jsdom / mock MSW 2.x / http axios 1.x / virtual_scroll react-window 1.8 / monitoring @sentry/react 8 + web-vitals 4 / node 20 LTS | [saas-identity-platform](https://github.com/zcqiand/saas-identity-platform) @ v1.2-001 |
+
+本目录（react-book）是**章节代码摘录的索引**；上面的案例仓才是**完整可跑工程**。读者想看真实实现请去案例仓。
 
 ## 如何使用代码
 
-### 环境准备
+每个代码文件都是从对应章节提取的代码片段，文件名格式为 `代码清单{章号}-{序号}_{描述}.{扩展名}`。
 
-- **Node.js**: 18+（运行 TypeScript 代码）
-- **npm**: 最新版
-
-### 运行示例
-
-大多数代码为单文件示例，可直接复制到已有的 React + TypeScript 项目中运行。
-
-**创建 React + TypeScript 项目**:
+## 重新生成 src/
 
 ```bash
-npm create vite@latest my-app -- --template react-ts
-cd my-app
-npm install
-npm install react-router-dom zustand
+python .claude/scripts/extract_code.py output/xr-know-001
 ```
-
-**运行单个示例**:
-
-将代码文件内容复制到对应的 `.tsx` 或 `.ts` 文件中即可。
 
 ## 配套资源
 
@@ -96,13 +85,12 @@ npm install react-router-dom zustand
 
 ## ⚠️ 注意事项
 
-1. **代码版本**: 代码基于 React 18/19 和 TypeScript 5.x 编写，部分 API 可能随版本更新
-2. **依赖安装**: 某些代码需要额外依赖包（参见对应章节说明）
-3. **安全审查**: 生产环境使用前请审查代码，特别是涉及认证和权限的部分
-4. **环境差异**: 部分代码可能需要根据实际环境调整
+1. **代码版本**: 基于 React 19.x，API 可能随版本更新
+2. **依赖安装**: 完整项目运行请参考各案例仓库的 README
+3. **安全审查**: 生产环境使用前请审查代码，特别是认证和权限部分
 
 ---
 
-**最后更新**: 2026年6月13日
-**书籍版本**: 1.0
+**最后更新**: 2026年07月08日
+**书籍版本**: React 19 + TypeScript
 **代码来源**: [../chapters](../chapters/)

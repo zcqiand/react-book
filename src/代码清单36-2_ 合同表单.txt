@@ -1,0 +1,135 @@
+// src/features/contracts/ContractFormModal.tsx
+// source="code/lab-management-system/src/features/contracts/ContractFormModal.tsx"
+
+export interface ContractFormValues {
+  id?: string
+  contractCode: string
+  projectName: string
+  clientUnit: string
+  constructionUnit: string
+  witnessUnit: string
+  witness: string
+  witnessPhone?: string
+  contactPerson?: string
+  contactPhone?: string
+  entrustedDate?: string
+  projectLocation?: string
+  status: ContractStatus
+}
+
+export function ContractFormModal({
+  open, mode, initialValues, onSubmit, onCancel, loading = false,
+}: ContractFormModalProps) {
+  const [contractCode, setContractCode] = useState(initialValues?.contractCode ?? '')
+  const [projectName, setProjectName] = useState(initialValues?.projectName ?? '')
+  const [clientUnit, setClientUnit] = useState(initialValues?.clientUnit ?? '')
+  const [status, setStatus] = useState<ContractStatus>(initialValues?.status ?? 'active')
+  const [errors, setErrors] = useState<{ contractCode?: string; projectName?: string; clientUnit?: string }>({})
+
+  // 每次弹窗打开时重置表单
+  useEffect(() => {
+    if (open) {
+      setContractCode(initialValues?.contractCode ?? '')
+      setProjectName(initialValues?.projectName ?? '')
+      setClientUnit(initialValues?.clientUnit ?? '')
+      setStatus(initialValues?.status ?? 'active')
+      setErrors({})
+    }
+  }, [open, initialValues])
+
+  if (!open) return null
+
+  const validate = (): boolean => {
+    const next: typeof errors = {}
+    if (!contractCode.trim()) next.contractCode = '请输入合同编号'
+    if (!projectName.trim()) next.projectName = '请输入工程名称'
+    if (!clientUnit.trim()) next.clientUnit = '请输入委托单位'
+    setErrors(next)
+    return Object.keys(next).length === 0
+  }
+
+  const handleSubmit = (e: FormEvent) => {
+    e.preventDefault()
+    if (!validate()) return
+    onSubmit({
+      ...(mode === 'edit' && initialValues?.id ? { id: initialValues.id } : {}),
+      contractCode: contractCode.trim(),
+      projectName: projectName.trim(),
+      clientUnit: clientUnit.trim(),
+      status,
+    })
+  }
+
+  return (
+    <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/40">
+      <form onSubmit={handleSubmit}
+        className="bg-white rounded-lg shadow-xl w-[900px] max-w-[95vw] max-h-[92vh] overflow-y-auto">
+        <div className="px-8 py-5 border-b border-gray-200">
+          <h3 className="text-lg font-semibold">{mode === 'create' ? '新建合同' : '编辑合同'}</h3>
+        </div>
+
+        <div className="px-8 py-5 space-y-4">
+          {/* 第一行：三列——合同编号 | 合同日期 | 状态（仅编辑可见） */}
+          <div className="grid grid-cols-3 gap-4">
+            <div>
+              <label htmlFor="contract-code" className="block text-sm font-medium mb-1">
+                合同编号 <span className="text-red-600">*</span>
+              </label>
+              <input id="contract-code" value={contractCode}
+                onChange={(e) => setContractCode(e.target.value)}
+                className="w-full border rounded px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500" />
+              {errors.contractCode && <p className="text-red-600 text-xs mt-1">{errors.contractCode}</p>}
+            </div>
+            {/* entrustedDate 字段省略（与上例结构相同） */}
+            {mode === 'edit' && (
+              <div>
+                <label htmlFor="contract-status" className="block text-sm font-medium mb-1">状态</label>
+                <select id="contract-status" value={status}
+                  onChange={(e) => setStatus(e.target.value as ContractStatus)}
+                  className="w-full border rounded px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500">
+                  <option value="active">进行中</option>
+                  <option value="archived">已归档</option>
+                </select>
+              </div>
+            )}
+          </div>
+
+          {/* 第二行：委托单位（通栏） */}
+          <div className="grid grid-cols-1 gap-4">
+            <div>
+              <label htmlFor="client-unit" className="block text-sm font-medium mb-1">
+                委托单位 <span className="text-red-600">*</span>
+              </label>
+              <input id="client-unit" value={clientUnit}
+                onChange={(e) => setClientUnit(e.target.value)}
+                className="w-full border rounded px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500" />
+              {errors.clientUnit && <p className="text-red-600 text-xs mt-1">{errors.clientUnit}</p>}
+            </div>
+            <div>
+              <label htmlFor="project-name" className="block text-sm font-medium mb-1">
+                工程名称 <span className="text-red-600">*</span>
+              </label>
+              <input id="project-name" value={projectName}
+                onChange={(e) => setProjectName(e.target.value)}
+                className="w-full border rounded px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500" />
+              {errors.projectName && <p className="text-red-600 text-xs mt-1">{errors.projectName}</p>}
+            </div>
+          </div>
+          {/* 第三行：施工单位 | 联系人 | 联系电话（三列）省略结构相同 */}
+          {/* 第四行：见证单位 | 见证人 | 见证人电话（三列）省略结构相同 */}
+        </div>
+
+        <div className="px-8 py-4 flex justify-end gap-3 border-t border-gray-200">
+          <button type="button" onClick={onCancel} disabled={loading}
+            className="px-5 py-2 text-sm rounded border border-gray-300 text-gray-700 hover:bg-gray-50 disabled:opacity-50">
+            取消
+          </button>
+          <button type="submit" disabled={loading}
+            className="px-5 py-2 text-sm rounded text-white bg-blue-600 hover:bg-blue-700 disabled:opacity-50">
+            {loading ? '保存中...' : '保存'}
+          </button>
+        </div>
+      </form>
+    </div>
+  )
+}

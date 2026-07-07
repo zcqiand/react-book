@@ -1,89 +1,72 @@
-import { createBrowserRouter, Navigate } from 'react-router-dom';
-import AuthLayout from '../layouts/AuthLayout';
-import MainLayout from '../layouts/MainLayout';
-import { RequireAuth } from '../router/guards';
+// source="code/lab-management-system/src/app/router.tsx"
+import { createBrowserRouter, Navigate, type RouteObject } from 'react-router'
+import { lazy, Suspense } from 'react'
+import Layout from './layouts/Layout'
+import { ProtectedRoute } from './guards/ProtectedRoute'
 
-export const router = createBrowserRouter([
+// 页面组件按仓库真实路径导入（lazy 写法仅用于演示代码分割）
+const Login = lazy(() => import('../features/auth/Login'))
+const Dashboard = lazy(() => import('../pages/Dashboard'))
+const Contracts = lazy(() => import('../pages/Contracts'))
+const Receipts = lazy(() => import('../pages/Receipts'))
+const Forbidden = lazy(() => import('../pages/Forbidden'))
+const Users = lazy(() => import('../pages/Users'))
+const Roles = lazy(() => import('../pages/Roles'))
+const OrgInfo = lazy(() => import('../pages/OrgInfo'))
+const TaskAssignmentPage = lazy(() => import('../features/task-assignment/TaskAssignmentPage'))
+const ReportReviewPage = lazy(() => import('../features/reports/ReportReviewPage'))
+const ReportApprovePage = lazy(() => import('../features/reports/ReportApprovePage'))
+const ReportIssuePage = lazy(() => import('../features/reports/ReportIssuePage'))
+const ReportArchivePage = lazy(() => import('../features/reports/ReportArchivePage'))
+const DataEntryPage = lazy(() => import('../features/data-entry/DataEntryPage'))
+const SummaryPage = lazy(() => import('../features/summary/SummaryPage'))
+
+function LazyLoad({ children }: { children: React.ReactNode }) {
+  return <Suspense fallback={<div>加载中...</div>}>{children}</Suspense>
+}
+
+export const routes: RouteObject[] = [
+  { path: '/login', element: <LazyLoad><Login /></LazyLoad> },
   {
-    element: <AuthLayout />,
-    children: [
-      {
-        path: '/login',
-        lazy: () => import('../pages/auth/LoginPage'),
-      },
-    ],
-  },
-  {
+    path: '/',
     element: (
-      <RequireAuth>
-        <MainLayout />
-      </RequireAuth>
+      <ProtectedRoute>
+        <Layout />
+      </ProtectedRoute>
     ),
     children: [
+      { index: true, element: <Navigate to="/dashboard" replace /> },
+      { path: 'dashboard', element: <LazyLoad><Dashboard /></LazyLoad> },
+      // ----- 业务管理（流程线：合同 → 收样 → 分派 → 录入 → 审核 → 批准 → 发放 → 归档）-----
+      { path: 'contracts', element: <LazyLoad><Contracts /></LazyLoad> },
+      { path: 'receipts', element: <LazyLoad><Receipts /></LazyLoad> },
+      { path: 'task-assignment', element: <LazyLoad><TaskAssignmentPage /></LazyLoad> },
+      { path: 'data-entry', element: <LazyLoad><DataEntryPage /></LazyLoad> },
+      { path: 'report-review', element: <LazyLoad><ReportReviewPage /></LazyLoad> },
+      { path: 'report-approve', element: <LazyLoad><ReportApprovePage /></LazyLoad> },
+      { path: 'report-issue', element: <LazyLoad><ReportIssuePage /></LazyLoad> },
+      { path: 'report-archive', element: <LazyLoad><ReportArchivePage /></LazyLoad> },
+      { path: 'summary', element: <LazyLoad><SummaryPage /></LazyLoad> },
+      // ----- 基础管理 -----
+      { path: 'org-info', element: <LazyLoad><OrgInfo /></LazyLoad> },
       {
-        path: '/',
-        element: <Navigate to="/dashboard" replace />,
-      },
-      {
-        path: '/dashboard',
-        lazy: () => import('../pages/dashboard/DashboardPage'),
-      },
-      {
-        path: '/change-password',
-        lazy: () => import('../pages/auth/ChangePasswordPage'),
-      },
-      // 样品管理
-      {
-        path: '/samples',
-        lazy: () => import('../pages/samples/SampleListPage'),
-      },
-      {
-        path: '/samples/create',
-        lazy: () => import('../pages/samples/SampleCreatePage'),
-      },
-      {
-        path: '/samples/:id',
-        lazy: () => import('../pages/samples/SampleDetailPage'),
-      },
-      // 检测管理
-      {
-        path: '/tests',
-        lazy: () => import('../pages/tests/TestTaskListPage'),
-      },
-      {
-        path: '/tests/:id/entry',
-        lazy: () => import('../pages/tests/TestDataEntryPage'),
-      },
-      // 报告管理
-      {
-        path: '/reports',
-        lazy: () => import('../pages/reports/ReportListPage'),
-      },
-      {
-        path: '/reports/:id',
-        lazy: () => import('../pages/reports/ReportDetailPage'),
-      },
-      {
-        path: '/reports/:id/review',
-        lazy: () => import('../pages/reports/ReportReviewPage'),
-      },
-      // 系统设置
-      {
-        path: '/settings/users',
-        lazy: () => import('../pages/settings/UserManagePage'),
-      },
-      {
-        path: '/settings/roles',
-        lazy: () => import('../pages/settings/RoleManagePage'),
-      },
-      {
-        path: '/settings/dicts',
-        lazy: () => import('../pages/settings/DictManagePage'),
+        path: 'settings',
+        children: [
+          { index: true, element: <Navigate to="/settings/users" replace /> },
+          { path: 'users', element: <LazyLoad><Users /></LazyLoad> },
+          { path: 'roles', element: <LazyLoad><Roles /></LazyLoad> },
+        ],
       },
     ],
   },
-  {
-    path: '*',
-    element: <Navigate to="/dashboard" replace />,
-  },
-]);
+  { path: '/forbidden', element: <LazyLoad><Forbidden /></LazyLoad> },
+  { path: '*', element: <Navigate to="/dashboard" replace /> },
+]
+
+let _router: ReturnType<typeof createBrowserRouter> | null = null
+export function getRouter(): ReturnType<typeof createBrowserRouter> {
+  if (!_router) {
+    _router = createBrowserRouter(routes)
+  }
+  return _router
+}

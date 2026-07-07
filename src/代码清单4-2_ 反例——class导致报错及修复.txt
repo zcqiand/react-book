@@ -1,4 +1,4 @@
-// ❌ 错误写法：在 JSX 中使用 class
+//  错误写法：在 JSX 中使用 class
 function WrongStyle(): JSX.Element {
   return (
     <div class="card">

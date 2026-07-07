@@ -1,63 +1,38 @@
-// src/components/auth/PermissionGuard.tsx
+// src/features/rbac/PermissionGuard.tsx
+// source="code/saas-identity-platform/src/features/rbac/PermissionGuard.tsx"
 
-import type { ReactNode } from 'react';
-import { usePermissionStore } from '../../stores/permissionStore';
-import type { Permission, Role } from '../../types/auth';
-
-type PermissionMode = 'any' | 'all';
+import { type ReactNode } from 'react';
+import { usePermissionStore } from './permissionStore';
 
 interface PermissionGuardProps {
-  /** 需要的权限（单个或多个） */
-  permission?: Permission | Permission[];
-  /** 需要的角色 */
-  role?: Role | Role[];
-  /** 多权限时的判断模式，默认 any（满足任一即可） */
-  mode?: PermissionMode;
-  /** 有权限时渲染的内容 */
+  /** 权限码或权限码数组（数组为 anyOf 模式，任一匹配即放行） */
+  permission: string | string[];
+  /** 有权限时渲染 */
   children: ReactNode;
-  /** 无权限时的替代内容，默认不渲染 */
+  /** 无权限时渲染的降级内容，默认 null */
   fallback?: ReactNode;
 }
 
 /**
- * 细粒度权限守卫组件
- * 支持权限、角色、多权限组合判断
+ * 权限守卫组件：根据当前用户权限条件渲染。
+ *
+ * 用法：
+ *   <PermissionGuard permission="user:create">
+ *     <Button>新增用户</Button>
+ *   </PermissionGuard>
+ *
+ *   <PermissionGuard permission={['user:read', 'user:create']}>
+ *     <Button>用户操作</Button>
+ *   </PermissionGuard>
  */
-export default function PermissionGuard({
+export function PermissionGuard({
   permission,
-  role,
-  mode = 'any',
   children,
   fallback = null,
 }: PermissionGuardProps) {
-  const hasPermission = usePermissionStore((s) => s.hasPermission);
-  const hasAnyPermission = usePermissionStore((s) => s.hasAnyPermission);
-  const hasAllPermissions = usePermissionStore((s) => s.hasAllPermissions);
-  const hasRole = usePermissionStore((s) => s.hasRole);
-
-  // 检查权限
-  let permissionPassed = true;
-  if (permission) {
-    if (Array.isArray(permission)) {
-      permissionPassed =
-        mode === 'all'
-          ? hasAllPermissions(permission)
-          : hasAnyPermission(permission);
-    } else {
-      permissionPassed = hasPermission(permission);
-    }
-  }
-
-  // 检查角色
-  let rolePassed = true;
-  if (role) {
-    if (Array.isArray(role)) {
-      rolePassed = role.some((r) => hasRole(r));
-    } else {
-      rolePassed = hasRole(role);
-    }
-  }
-
-  const authorized = permissionPassed && rolePassed;
-  return authorized ? <>{children}</> : <>{fallback}</>;
+  const permissions = usePermissionStore((s) => s.permissions);
+  const has = Array.isArray(permission)
+    ? permission.some((p) => permissions.includes(p))
+    : permissions.includes(permission);
+  return <>{has ? children : fallback}</>;
 }

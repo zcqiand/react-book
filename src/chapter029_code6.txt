@@ -1,6 +1,0 @@
-function decideComponentType(component) {
-  if (component 有用户事件处理) return 'Client Component';
-  if (component 需要 useState/useEffect) return 'Client Component';
-  if (component 使用浏览器 API) return 'Client Component';
-  return 'Server Component';  // 默认
-}

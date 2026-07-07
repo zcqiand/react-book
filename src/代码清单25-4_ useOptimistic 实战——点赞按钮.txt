@@ -73,7 +73,7 @@ function LikeButton(): React.ReactElement {
             : "bg-white border-gray-300 text-gray-600 dark:bg-gray-700 dark:border-gray-600 dark:text-gray-300"
         }`}
       >
-        {optimisticLikes.isLiked ? "❤️" : "🤍"}
+        {optimisticLikes.isLiked ? "" : ""}
         <span>{optimisticLikes.count}</span>
         {optimisticLikes.isOptimistic && (
           <span className="text-xs opacity-50">提交中...</span>

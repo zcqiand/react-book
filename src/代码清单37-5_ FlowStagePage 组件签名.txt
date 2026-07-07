@@ -1,0 +1,23 @@
+// src/features/flow-pipeline/FlowStagePage.tsx
+// source="code/lab-management-system/src/features/flow-pipeline/FlowStagePage.tsx"
+
+interface FlowStagePageProps {
+  /** 页面标题（如「报告审核」） */
+  title: string;
+  /** 本页面对应的流程阶段 */
+  stage: FlowStage;
+  /** 标题右侧说明文字 */
+  subtitle?: string;
+  /** 标题栏右侧的自定义按钮（如「新建接样」） */
+  toolbar?: (refresh: () => Promise<void>) => ReactNode;
+  /** 每行「操作」列的自定义按钮（如「编辑」「录入结果」） */
+  rowActions?: (r: SampleReceipt, refresh: () => Promise<void>) => ReactNode;
+  /** 额外的数据列 */
+  extraColumns?: { header: string; render: (r: SampleReceipt) => ReactNode }[];
+  /** 提交按钮文案（默认「提交」） */
+  submitLabel?: string;
+  /** 是否允许提交（归档页默认关闭） */
+  canSubmit?: boolean;
+  /** 是否允许退回（接样页为首环节默认关闭） */
+  canReturn?: boolean;
+}

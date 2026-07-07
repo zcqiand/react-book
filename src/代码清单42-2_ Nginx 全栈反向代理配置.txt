@@ -1,3 +1,4 @@
+// source="code/saas-identity-platform/deploy/nginx.conf"
 # nginx.conf
 
 server {

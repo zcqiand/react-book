@@ -1,0 +1,27 @@
+// src/features/flow-pipeline/FlowStagePage.tsx 摘录
+// source="code/lab-management-system/src/features/flow-pipeline/FlowStagePage.tsx"
+
+const runFlow = async (action: FlowAction, ids: string[]) => {
+  if (ids.length === 0) return;
+  setProcessing(true);
+  setError(null);
+  setNotice(null);
+  try {
+    const res = await apiClient.post<{ results: FlowActionResult[] }>('/receipts/flow', {
+      action,
+      ids,
+      operator,
+    });
+    const results = res.data.results;
+    const failed = results.filter((r) => !r.ok);
+    const okCount = results.length - failed.length;
+    const actionLabel = action === 'submit' ? '提交' : action === 'return' ? '退回' : '撤回';
+    if (okCount > 0) setNotice(`已${actionLabel} ${okCount} 条`);
+    if (failed.length > 0) setError(failed.map((f) => f.message).join('；'));
+    await refresh();
+  } catch (e: unknown) {
+    setError(e instanceof Error ? e.message : '操作失败');
+  } finally {
+    setProcessing(false);
+  }
+};

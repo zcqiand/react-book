@@ -18,7 +18,7 @@ export default defineConfig({
     // 小于此阈值的资源内联为 base64 Data URL
     assetsInlineLimit: 4096,
     // 代码分割策略
-    rolldownOptions: {
+    rollupOptions: {
       output: {
         // 手动配置 chunk 分割
         manualChunks: {
@@ -29,7 +29,7 @@ export default defineConfig({
         },
       },
     },
-    // 生产包移除 console（默认使用 oxc 压缩器，这里切换为 terser 以支持 drop_console）
+    // 生产包移除 console.log
     minify: "terser",
     terserOptions: {
       compress: {

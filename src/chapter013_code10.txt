@@ -1,5 +1,0 @@
-// 简单开关状态
-const [isModalOpen, setIsModalOpen] = useState(false);
-
-// 单个输入框
-const [searchQuery, setSearchQuery] = useState('');

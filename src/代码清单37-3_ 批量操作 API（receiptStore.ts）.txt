@@ -1,0 +1,22 @@
+// src/features/receipts/receiptStore.ts 摘录
+// source="code/lab-management-system/src/features/receipts/receiptStore.ts"
+
+flowAction: async (action, ids, operator, reason) => {
+  set({ error: null });
+  try {
+    const res = await apiClient.post<{ results: FlowActionResult[] }>('/receipts/flow', {
+      action,
+      ids,
+      operator,
+      reason,
+    });
+    const failed = res.data.results.filter((r) => !r.ok);
+    if (failed.length > 0) {
+      set({ error: failed.map((f) => f.message).join('；') });
+    }
+    return res.data.results;
+  } catch (err) {
+    set({ error: extractErrorMessage(err) });
+    return ids.map((id) => ({ id, ok: false, message: extractErrorMessage(err) }));
+  }
+},

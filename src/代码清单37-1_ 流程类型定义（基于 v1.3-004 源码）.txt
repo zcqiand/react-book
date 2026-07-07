@@ -1,0 +1,63 @@
+// src/types/api.ts（摘录）
+// source="code/lab-management-system/src/types/api.ts"
+
+/** 流程阶段（线性七阶段，接样 → 已归档） */
+export type FlowStage =
+  | 'receiving'      // 接样
+  | 'task_assignment' // 任务安排
+  | 'data_entry'     // 数据录入
+  | 'review'         // 报告审核
+  | 'approval'       // 报告批准
+  | 'issuance'       // 报告发放
+  | 'archived';      // 已归档
+
+/** 流程动作（仅三个：提交/退回/撤回） */
+export type FlowAction = 'submit' | 'return' | 'withdraw';
+
+/** 阶段顺序数组（线性有序） */
+export const FLOW_STAGE_ORDER: FlowStage[] = [
+  'receiving',
+  'task_assignment',
+  'data_entry',
+  'review',
+  'approval',
+  'issuance',
+  'archived',
+];
+
+/** 阶段中文标签 */
+export const FLOW_STAGE_LABELS: Record<FlowStage, string> = {
+  receiving: '接样',
+  task_assignment: '任务安排',
+  data_entry: '数据录入',
+  review: '报告审核',
+  approval: '报告批准',
+  issuance: '报告发放',
+  archived: '已归档',
+};
+
+/** 接样单（合并报告表）接口 */
+export interface SampleReceipt {
+  id: string;
+  receiptCode: string;       // 接样编号
+  reportCode?: string;       // 报告编号（审核后产生）
+  receivedDate: string;      // 收样日期
+  receivedBy: string;       // 收样人
+  flowStatus: FlowStage;    // 当前所处阶段
+  flowHistory: FlowHistoryEntry[]; // 流程操作历史
+  lastSubmittedBy: string | null; // 最近一次提交人（用于撤回校验）
+  result?: 'pass' | 'fail' | '';  // 整体检测结果
+  conclusion?: string;       // 检测结论
+  issuedAt?: string | null; // 签发时间（批准→发放时写入）
+  // ...其他字段
+}
+
+/** 流程历史条目 */
+export interface FlowHistoryEntry {
+  action: FlowAction;
+  from: FlowStage;
+  to: FlowStage;
+  operator: string;
+  at: string;
+  reason?: string;           // 退回时记录原因
+}

@@ -1,4 +1,0 @@
-<Card title="用户信息">
-  <p>这段内容会出现在 card-body 区域</p>
-  <UserProfile name="张三" age={28} isActive={true} address={{ city: '北京', district: '海淀区' }} />
-</Card>

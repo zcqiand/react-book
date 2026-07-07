@@ -1,4 +1,5 @@
-// src/pages/AuditLogPage.tsx
+// source="code/saas-identity-platform/src/features/audit/AuditLogList.tsx"
+// src/pages/AuditLogPage.tsx（教学示意实现，仓库真实组件见 source 标注）
 
 import { useState, useEffect, useCallback } from 'react';
 import { auditApi } from '../../api/audit';

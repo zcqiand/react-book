@@ -1,0 +1,81 @@
+// src/features/codes/TestParameterList.tsx
+// source="code/lab-management-system/src/features/codes/TestParameterList.tsx"
+
+export function TestParameterList() {
+  const { categories } = useCategories()
+  const [list, setList] = useState<TestParameter[]>([])
+  const [categoryCode, setCategoryCode] = useState<string>('all')
+  const [modalOpen, setModalOpen] = useState(false)
+
+  const fetchParams = (cat: string) => {
+    const params: Record<string, string> = { page: '1', pageSize: '100' }
+    if (cat !== 'all') params.categoryCode = cat
+    apiClient.get<{ items: TestParameter[]; total: number }>('/test-parameters', { params })
+      .then((res) => setList(res.data.items))
+  }
+
+  useEffect(() => { fetchParams(categoryCode) }, [categoryCode])
+
+  return (
+    <div className="space-y-4">
+      {/* 顶部：标题 + 新增按钮 */}
+      <div className="flex items-center justify-between">
+        <h2 className="text-2xl font-bold">参数管理</h2>
+        <button onClick={openCreate} className="px-4 py-2 text-sm rounded text-white bg-blue-600 hover:bg-blue-700">
+          新增参数
+        </button>
+      </div>
+
+      {/* 报告类别标签页切换 */}
+      <div className="flex gap-1 bg-white rounded shadow p-1 flex-wrap">
+        {[{ code: 'all', name: '全部' }, ...categories].map((tab) => (
+          <button key={tab.code} onClick={() => setCategoryCode(tab.code)}
+            className={`px-3 py-1.5 rounded text-sm transition-colors ${
+              categoryCode === tab.code ? 'bg-blue-600 text-white' : 'text-gray-600 hover:bg-gray-100'
+            }`}>
+            {tab.name}
+          </button>
+        ))}
+      </div>
+
+      {/* 数据表格 */}
+      <div className="bg-white rounded shadow overflow-hidden">
+        <table className="w-full text-sm">
+          <thead className="bg-gray-50 text-gray-600">
+            <tr>
+              <th className="px-4 py-2 text-left">参数代码</th>
+              <th className="px-4 py-2 text-left">参数名称</th>
+              <th className="px-4 py-2 text-left">报告类别</th>
+              <th className="px-4 py-2 text-left">分类</th>
+              <th className="px-4 py-2 text-left">单位</th>
+              <th className="px-4 py-2 text-left">说明</th>
+              <th className="px-4 py-2 text-left">操作</th>
+            </tr>
+          </thead>
+          <tbody>
+            {list.map((p) => (
+              <tr key={p.code} className="border-t hover:bg-gray-50">
+                <td className="px-4 py-2 font-mono text-xs">{p.code}</td>
+                <td className="px-4 py-2">{p.name}</td>
+                <td className="px-4 py-2">
+                  <span className="inline-flex items-center px-2 py-0.5 rounded text-xs bg-blue-50 text-blue-700">
+                    {categoryName(categories, p.categoryCode)}
+                  </span>
+                </td>
+                <td className="px-4 py-2">{p.group ?? '-'}</td>
+                <td className="px-4 py-2">{p.unit ?? '-'}</td>
+                <td className="px-4 py-2 text-gray-500">{p.description ?? '-'}</td>
+                <td className="px-4 py-2">
+                  <div className="flex gap-2">
+                    <button onClick={() => openEdit(p)} className="text-blue-600 hover:text-blue-800 text-xs">编辑</button>
+                    <button onClick={() => handleDelete(p.code)} className="text-red-600 hover:text-red-800 text-xs">删除</button>
+                  </div>
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  )
+}

@@ -1,0 +1,74 @@
+// msw/db.ts 摘录
+// source="code/lab-management-system/msw/db.ts"
+
+/** 对单张接样单执行流程动作 */
+function applyFlowActionOne(
+  id: string,
+  action: 'submit' | 'return' | 'withdraw',
+  operator: string,
+  reason?: string,
+): FlowActionResult {
+  const receipt = receiptTable.findById(id);
+  if (!receipt) return { id, ok: false, message: '接样单不存在' };
+
+  const current = receipt.flowStatus ?? 'receiving';
+  const idx = FLOW_STAGE_ORDER.indexOf(current);
+  const history = receipt.flowHistory ?? [];
+  const at = new Date().toISOString();
+
+  if (action === 'submit') {
+    // 前进一格，但不能超出终态
+    if (idx >= FLOW_STAGE_ORDER.length - 1) {
+      return { id, ok: false, message: '已归档，无法继续提交' };
+    }
+    const to = FLOW_STAGE_ORDER[idx + 1];
+    const patch: Record<string, unknown> = {
+      flowStatus: to,
+      flowHistory: [...history, { action, from: current, to, operator, at }],
+      lastSubmittedBy: operator,
+    };
+    // 批准 → 发放：写入签发时间
+    if (current === 'approval') patch.issuedAt = at;
+    receiptTable.update(id, patch as never);
+    return { id, ok: true, flowStatus: to };
+  }
+
+  if (action === 'return') {
+    // 后退一格，但不能退过首阶段
+    if (idx <= 0) {
+      return { id, ok: false, message: `当前处于「${STAGE_LABELS[current]}」，无法退回` };
+    }
+    const to = FLOW_STAGE_ORDER[idx - 1];
+    receiptTable.update(id, {
+      flowStatus: to,
+      flowHistory: [...history, { action, from: current, to, operator, at, reason }],
+      lastSubmittedBy: null,  // 退回清空提交人
+    } as never);
+    return { id, ok: true, flowStatus: to };
+  }
+
+  // withdraw：仅最近提交人可撤回，且撤回后未被继续流转
+  const last = history[history.length - 1];
+  if (!last || last.action !== 'submit' || last.to !== current) {
+    return { id, ok: false, message: '当前状态不可撤回（提交后已被处理）' };
+  }
+  if (receipt.lastSubmittedBy !== operator) {
+    return { id, ok: false, message: '仅提交人可撤回' };
+  }
+  receiptTable.update(id, {
+    flowStatus: last.from,
+    flowHistory: [...history, { action, from: current, to: last.from, operator, at }],
+    lastSubmittedBy: null,
+  } as never);
+  return { id, ok: true, flowStatus: last.from };
+}
+
+/** 批量流程操作 */
+export function applyFlowAction(
+  ids: string[],
+  action: 'submit' | 'return' | 'withdraw',
+  operator: string,
+  reason?: string,
+): FlowActionResult[] {
+  return ids.map((id) => applyFlowActionOne(id, action, operator, reason));
+}

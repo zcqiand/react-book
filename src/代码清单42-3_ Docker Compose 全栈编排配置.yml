@@ -15,7 +15,7 @@ services:
       - backend
     restart: unless-stopped
 
-  # 后端（Spring Boot）
+  # 后端服务（任意语言/框架）
   backend:
     build:
       context: ./backend

@@ -1,0 +1,3194 @@
+[
+  {
+    "title": "代码清单1-1: 用原生 JavaScript 实现计数器——命令式 DOM 操作",
+    "lang": "html",
+    "chapter_file": "chapter-001.coder.md",
+    "line": 3,
+    "extracted_file": "src\\代码清单1-1_ 用原生 JavaScript 实现计数器——命令式 DOM 操作.html",
+    "source": null
+  },
+  {
+    "title": "代码清单1-2: 用 React 函数组件实现计数器——声明式写法",
+    "lang": "tsx",
+    "chapter_file": "chapter-001.coder.md",
+    "line": 74,
+    "extracted_file": "src\\代码清单1-2_ 用 React 函数组件实现计数器——声明式写法.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单1-3: 最简 React + TypeScript 组件——HelloWorld",
+    "lang": "tsx",
+    "chapter_file": "chapter-001.coder.md",
+    "line": 114,
+    "extracted_file": "src\\代码清单1-3_ 最简 React + TypeScript 组件——HelloWorld.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单1-1: 用原生 JavaScript 实现计数器——命令式 DOM 操作",
+    "lang": "html",
+    "chapter_file": "chapter-001.md",
+    "line": 21,
+    "extracted_file": "src\\代码清单1-1_ 用原生 JavaScript 实现计数器——命令式 DOM 操作.html",
+    "source": null
+  },
+  {
+    "title": "代码清单1-2: 用 React 函数组件实现计数器——声明式写法",
+    "lang": "tsx",
+    "chapter_file": "chapter-001.md",
+    "line": 86,
+    "extracted_file": "src\\代码清单1-2_ 用 React 函数组件实现计数器——声明式写法.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单1-3: 最简 React + TypeScript 组件——HelloWorld",
+    "lang": "tsx",
+    "chapter_file": "chapter-001.md",
+    "line": 164,
+    "extracted_file": "src\\代码清单1-3_ 最简 React + TypeScript 组件——HelloWorld.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单2-1: const/let/var 作用域对比",
+    "lang": "typescript",
+    "chapter_file": "chapter-002.md",
+    "line": 28,
+    "extracted_file": "src\\代码清单2-1_ const_let_var 作用域对比.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单2-2: 解构赋值",
+    "lang": "typescript",
+    "chapter_file": "chapter-002.md",
+    "line": 89,
+    "extracted_file": "src\\代码清单2-2_ 解构赋值.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单2-3: 展开运算符",
+    "lang": "typescript",
+    "chapter_file": "chapter-002.md",
+    "line": 142,
+    "extracted_file": "src\\代码清单2-3_ 展开运算符.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单2-4: 箭头函数vs普通函数this绑定",
+    "lang": "typescript",
+    "chapter_file": "chapter-002.md",
+    "line": 204,
+    "extracted_file": "src\\代码清单2-4_ 箭头函数vs普通函数this绑定.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单2-5: 箭头函数在React事件处理中",
+    "lang": "tsx",
+    "chapter_file": "chapter-002.md",
+    "line": 247,
+    "extracted_file": "src\\代码清单2-5_ 箭头函数在React事件处理中.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单2-6: Promise链式调用",
+    "lang": "typescript",
+    "chapter_file": "chapter-002.md",
+    "line": 307,
+    "extracted_file": "src\\代码清单2-6_ Promise链式调用.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单2-7: async/await改写",
+    "lang": "typescript",
+    "chapter_file": "chapter-002.md",
+    "line": 339,
+    "extracted_file": "src\\代码清单2-7_ async_await改写.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单2-8: ES Module导入导出",
+    "lang": "typescript",
+    "chapter_file": "chapter-002.md",
+    "line": 390,
+    "extracted_file": "src\\代码清单2-8_ ES Module导入导出.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单3-1: 使用 Vite 创建 React + TypeScript 项目的完整过程",
+    "lang": "text",
+    "chapter_file": "chapter-003.md",
+    "line": 57,
+    "extracted_file": "src\\代码清单3-1_ 使用 Vite 创建 React + TypeScript 项目的完整过程.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单3-2: npm run dev 启动后的终端输出",
+    "lang": "text",
+    "chapter_file": "chapter-003.md",
+    "line": 116,
+    "extracted_file": "src\\代码清单3-2_ npm run dev 启动后的终端输出.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单3-3: vite.config.ts 配置文件",
+    "lang": "typescript",
+    "chapter_file": "chapter-003.md",
+    "line": 149,
+    "extracted_file": "src\\代码清单3-3_ vite.config.ts 配置文件.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单3-4: tsconfig.app.json 关键配置项",
+    "lang": "json",
+    "chapter_file": "chapter-003.md",
+    "line": 168,
+    "extracted_file": "src\\代码清单3-4_ tsconfig.app.json 关键配置项.json",
+    "source": null
+  },
+  {
+    "title": "代码清单4-1: JSX编译前后的对照",
+    "lang": "tsx",
+    "chapter_file": "chapter-004.md",
+    "line": 17,
+    "extracted_file": "src\\代码清单4-1_ JSX编译前后的对照.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单4-2: 反例——class导致报错及修复",
+    "lang": "tsx",
+    "chapter_file": "chapter-004.md",
+    "line": 55,
+    "extracted_file": "src\\代码清单4-2_ 反例——class导致报错及修复.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单4-2（续）: 修复后的正确写法",
+    "lang": "tsx",
+    "chapter_file": "chapter-004.md",
+    "line": 73,
+    "extracted_file": "src\\代码清单4-2（续）_ 修复后的正确写法.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单4-3: 最简函数组件",
+    "lang": "tsx",
+    "chapter_file": "chapter-004.md",
+    "line": 95,
+    "extracted_file": "src\\代码清单4-3_ 最简函数组件.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单4-4: 多组件组合——Header/Content/Footer",
+    "lang": "tsx",
+    "chapter_file": "chapter-004.md",
+    "line": 114,
+    "extracted_file": "src\\代码清单4-4_ 多组件组合——Header_Content_Footer.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单4-5: 花括号内的JavaScript表达式",
+    "lang": "tsx",
+    "chapter_file": "chapter-004.md",
+    "line": 160,
+    "extracted_file": "src\\代码清单4-5_ 花括号内的JavaScript表达式.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单4-6: Fragment解决多根元素",
+    "lang": "tsx",
+    "chapter_file": "chapter-004.md",
+    "line": 188,
+    "extracted_file": "src\\代码清单4-6_ Fragment解决多根元素.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单5-1: 推荐的 src 目录结构",
+    "lang": "text",
+    "chapter_file": "chapter-005.md",
+    "line": 85,
+    "extracted_file": "src\\代码清单5-1_ 推荐的 src 目录结构.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单5-2: package.json 中开发者需要关注的部分",
+    "lang": "text",
+    "chapter_file": "chapter-005.md",
+    "line": 136,
+    "extracted_file": "src\\代码清单5-2_ package.json 中开发者需要关注的部分.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单5-3: eslint.config.js 中与 React 相关的配置",
+    "lang": "javascript",
+    "chapter_file": "chapter-005.md",
+    "line": 169,
+    "extracted_file": "src\\代码清单5-3_ eslint.config.js 中与 React 相关的配置.js",
+    "source": null
+  },
+  {
+    "title": "代码清单6-1: 父组件向子组件传递各种类型的Props",
+    "lang": "tsx",
+    "chapter_file": "chapter-006.md",
+    "line": 17,
+    "extracted_file": "src\\代码清单6-1_ 父组件向子组件传递各种类型的Props.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单6-1（续）: App组件传递Props给UserProfile",
+    "lang": "tsx",
+    "chapter_file": "chapter-006.md",
+    "line": 43,
+    "extracted_file": "src\\代码清单6-1（续）_ App组件传递Props给UserProfile.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单6-2: 反例——直接修改Props触发React警告",
+    "lang": "tsx",
+    "chapter_file": "chapter-006.md",
+    "line": 75,
+    "extracted_file": "src\\代码清单6-2_ 反例——直接修改Props触发React警告.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单6-3: 带完整TypeScript类型标注的Props定义",
+    "lang": "tsx",
+    "chapter_file": "chapter-006.md",
+    "line": 110,
+    "extracted_file": "src\\代码清单6-3_ 带完整TypeScript类型标注的Props定义.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单6-4: 使用children的容器组件",
+    "lang": "tsx",
+    "chapter_file": "chapter-006.md",
+    "line": 145,
+    "extracted_file": "src\\代码清单6-4_ 使用children的容器组件.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单6-5: 子组件通过回调函数通知父组件",
+    "lang": "tsx",
+    "chapter_file": "chapter-006.md",
+    "line": 188,
+    "extracted_file": "src\\代码清单6-5_ 子组件通过回调函数通知父组件.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单6-5（续）: 父组件持有状态并定义回调",
+    "lang": "tsx",
+    "chapter_file": "chapter-006.md",
+    "line": 206,
+    "extracted_file": "src\\代码清单6-5（续）_ 父组件持有状态并定义回调.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单6-6: 使用children的布局容器组件",
+    "lang": "tsx",
+    "chapter_file": "chapter-006.md",
+    "line": 254,
+    "extracted_file": "src\\代码清单6-6_ 使用children的布局容器组件.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单6-7: prop drilling反例——三层组件传递theme",
+    "lang": "tsx",
+    "chapter_file": "chapter-006.md",
+    "line": 300,
+    "extracted_file": "src\\代码清单6-7_ prop drilling反例——三层组件传递theme.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单6-8: TodoItem子组件——展示单条待办",
+    "lang": "tsx",
+    "chapter_file": "chapter-006.md",
+    "line": 359,
+    "extracted_file": "src\\代码清单6-8_ TodoItem子组件——展示单条待办.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单6-9: TodoList父组件——管理数据与渲染",
+    "lang": "tsx",
+    "chapter_file": "chapter-006.md",
+    "line": 385,
+    "extracted_file": "src\\代码清单6-9_ TodoList父组件——管理数据与渲染.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单6-10: App组件挂载TodoList",
+    "lang": "tsx",
+    "chapter_file": "chapter-006.md",
+    "line": 450,
+    "extracted_file": "src\\代码清单6-10_ App组件挂载TodoList.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单7-1: onClick事件处理与TypeScript类型标注",
+    "lang": "tsx",
+    "chapter_file": "chapter-007.md",
+    "line": 19,
+    "extracted_file": "src\\代码清单7-1_ onClick事件处理与TypeScript类型标注.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单7-2: input元素的onChange事件类型标注",
+    "lang": "tsx",
+    "chapter_file": "chapter-007.md",
+    "line": 47,
+    "extracted_file": "src\\代码清单7-2_ input元素的onChange事件类型标注.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单7-3: textarea和select的onChange事件",
+    "lang": "tsx",
+    "chapter_file": "chapter-007.md",
+    "line": 82,
+    "extracted_file": "src\\代码清单7-3_ textarea和select的onChange事件.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单7-4: 表单onSubmit事件类型标注",
+    "lang": "tsx",
+    "chapter_file": "chapter-007.md",
+    "line": 131,
+    "extracted_file": "src\\代码清单7-4_ 表单onSubmit事件类型标注.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单7-5: 受控组件的基本模式",
+    "lang": "tsx",
+    "chapter_file": "chapter-007.md",
+    "line": 172,
+    "extracted_file": "src\\代码清单7-5_ 受控组件的基本模式.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单7-6: 反例——缺少value的input变成非受控组件",
+    "lang": "tsx",
+    "chapter_file": "chapter-007.md",
+    "line": 204,
+    "extracted_file": "src\\代码清单7-6_ 反例——缺少value的input变成非受控组件.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单7-6（修正）: 正确的受控input",
+    "lang": "tsx",
+    "chapter_file": "chapter-007.md",
+    "line": 230,
+    "extracted_file": "src\\代码清单7-6（修正）_ 正确的受控input.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单7-7: 多字段受控表单——对象状态管理",
+    "lang": "tsx",
+    "chapter_file": "chapter-007.md",
+    "line": 259,
+    "extracted_file": "src\\代码清单7-7_ 多字段受控表单——对象状态管理.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单7-8: 反例——忘记preventDefault导致页面刷新",
+    "lang": "tsx",
+    "chapter_file": "chapter-007.md",
+    "line": 334,
+    "extracted_file": "src\\代码清单7-8_ 反例——忘记preventDefault导致页面刷新.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单7-8（修正）: 正确的onSubmit处理",
+    "lang": "tsx",
+    "chapter_file": "chapter-007.md",
+    "line": 364,
+    "extracted_file": "src\\代码清单7-8（修正）_ 正确的onSubmit处理.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单7-9: 表单验证函数的实现",
+    "lang": "tsx",
+    "chapter_file": "chapter-007.md",
+    "line": 398,
+    "extracted_file": "src\\代码清单7-9_ 表单验证函数的实现.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单7-10: 带实时验证的注册表单",
+    "lang": "tsx",
+    "chapter_file": "chapter-007.md",
+    "line": 448,
+    "extracted_file": "src\\代码清单7-10_ 带实时验证的注册表单.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单7-11: useRef获取input值",
+    "lang": "tsx",
+    "chapter_file": "chapter-007.md",
+    "line": 570,
+    "extracted_file": "src\\代码清单7-11_ useRef获取input值.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单7-12: 使用useRef的非受控表单",
+    "lang": "tsx",
+    "chapter_file": "chapter-007.md",
+    "line": 600,
+    "extracted_file": "src\\代码清单7-12_ 使用useRef的非受控表单.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单7-13: 登录表单验证函数",
+    "lang": "tsx",
+    "chapter_file": "chapter-007.md",
+    "line": 665,
+    "extracted_file": "src\\代码清单7-13_ 登录表单验证函数.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单7-14: 带实时验证的登录表单",
+    "lang": "tsx",
+    "chapter_file": "chapter-007.md",
+    "line": 692,
+    "extracted_file": "src\\代码清单7-14_ 带实时验证的登录表单.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单7-15: App组件挂载LoginForm",
+    "lang": "tsx",
+    "chapter_file": "chapter-007.md",
+    "line": 781,
+    "extracted_file": "src\\代码清单7-15_ App组件挂载LoginForm.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单8-1: 安装 Tailwind CSS 4.x 及 Vite 插件",
+    "lang": "bash",
+    "chapter_file": "chapter-008.md",
+    "line": 17,
+    "extracted_file": "src\\代码清单8-1_ 安装 Tailwind CSS 4.x 及 Vite 插件.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单8-2: vite.config.ts 添加 Tailwind 插件",
+    "lang": "tsx",
+    "chapter_file": "chapter-008.md",
+    "line": 23,
+    "extracted_file": "src\\代码清单8-2_ vite.config.ts 添加 Tailwind 插件.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单8-3: src/index.css 引入 Tailwind 基础样式",
+    "lang": "tsx",
+    "chapter_file": "chapter-008.md",
+    "line": 43,
+    "extracted_file": "src\\代码清单8-3_ src_index.css 引入 Tailwind 基础样式.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单8-4: 反例——用 style 内联样式写卡片",
+    "lang": "tsx",
+    "chapter_file": "chapter-008.md",
+    "line": 58,
+    "extracted_file": "src\\代码清单8-4_ 反例——用 style 内联样式写卡片.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单8-5: 用 Tailwind 工具类实现卡片组件",
+    "lang": "tsx",
+    "chapter_file": "chapter-008.md",
+    "line": 91,
+    "extracted_file": "src\\代码清单8-5_ 用 Tailwind 工具类实现卡片组件.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单8-6: 响应式导航栏组件",
+    "lang": "tsx",
+    "chapter_file": "chapter-008.md",
+    "line": 155,
+    "extracted_file": "src\\代码清单8-6_ 响应式导航栏组件.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单8-7: 启用 class 策略暗色模式",
+    "lang": "tsx",
+    "chapter_file": "chapter-008.md",
+    "line": 228,
+    "extracted_file": "src\\代码清单8-7_ 启用 class 策略暗色模式.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单8-8: vite.config.ts 配置暗色模式",
+    "lang": "tsx",
+    "chapter_file": "chapter-008.md",
+    "line": 240,
+    "extracted_file": "src\\代码清单8-8_ vite.config.ts 配置暗色模式.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单8-9: 暗色模式切换组件",
+    "lang": "tsx",
+    "chapter_file": "chapter-008.md",
+    "line": 262,
+    "extracted_file": "src\\代码清单8-9_ 暗色模式切换组件.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单8-10: 带暗色模式的卡片组件",
+    "lang": "tsx",
+    "chapter_file": "chapter-008.md",
+    "line": 326,
+    "extracted_file": "src\\代码清单8-10_ 带暗色模式的卡片组件.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单8-11: 响应式产品卡片网格",
+    "lang": "tsx",
+    "chapter_file": "chapter-008.md",
+    "line": 364,
+    "extracted_file": "src\\代码清单8-11_ 响应式产品卡片网格.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单8-12: App.tsx 组合导航栏、主题切换和内容",
+    "lang": "tsx",
+    "chapter_file": "chapter-008.md",
+    "line": 433,
+    "extracted_file": "src\\代码清单8-12_ App.tsx 组合导航栏、主题切换和内容.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单9-1: 三元运算符条件渲染",
+    "lang": "tsx",
+    "chapter_file": "chapter-009.md",
+    "line": 13,
+    "extracted_file": "src\\代码清单9-1_ 三元运算符条件渲染.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单9-2: && 短路运算条件渲染",
+    "lang": "tsx",
+    "chapter_file": "chapter-009.md",
+    "line": 49,
+    "extracted_file": "src\\代码清单9-2_ && 短路运算条件渲染.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单9-3: 变量赋值条件渲染",
+    "lang": "tsx",
+    "chapter_file": "chapter-009.md",
+    "line": 79,
+    "extracted_file": "src\\代码清单9-3_ 变量赋值条件渲染.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单9-4: 用 map 渲染用户列表",
+    "lang": "tsx",
+    "chapter_file": "chapter-009.md",
+    "line": 160,
+    "extracted_file": "src\\代码清单9-4_ 用 map 渲染用户列表.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单9-5: 反例——用 index 作为 key 导致 checkbox 状态错乱",
+    "lang": "tsx",
+    "chapter_file": "chapter-009.md",
+    "line": 221,
+    "extracted_file": "src\\代码清单9-5_ 反例——用 index 作为 key 导致 checkbox 状态错乱.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单9-6: 用唯一 id 作为 key——正确做法",
+    "lang": "tsx",
+    "chapter_file": "chapter-009.md",
+    "line": 283,
+    "extracted_file": "src\\代码清单9-6_ 用唯一 id 作为 key——正确做法.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单9-7: 组合示例——搜索过滤 + 空状态提示",
+    "lang": "tsx",
+    "chapter_file": "chapter-009.md",
+    "line": 344,
+    "extracted_file": "src\\代码清单9-7_ 组合示例——搜索过滤 + 空状态提示.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单9-8: 反例——key 使用随机值导致性能问题",
+    "lang": "tsx",
+    "chapter_file": "chapter-009.md",
+    "line": 469,
+    "extracted_file": "src\\代码清单9-8_ 反例——key 使用随机值导致性能问题.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单9-9: 反例——在 map 中修改原数组",
+    "lang": "tsx",
+    "chapter_file": "chapter-009.md",
+    "line": 493,
+    "extracted_file": "src\\代码清单9-9_ 反例——在 map 中修改原数组.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单9-10: 正例——返回新数组，不修改原数组",
+    "lang": "tsx",
+    "chapter_file": "chapter-009.md",
+    "line": 511,
+    "extracted_file": "src\\代码清单9-10_ 正例——返回新数组，不修改原数组.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单9-11: 任务管理组件——综合练习",
+    "lang": "tsx",
+    "chapter_file": "chapter-009.md",
+    "line": 545,
+    "extracted_file": "src\\代码清单9-11_ 任务管理组件——综合练习.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单9-12: App组件挂载TaskManager",
+    "lang": "tsx",
+    "chapter_file": "chapter-009.md",
+    "line": 698,
+    "extracted_file": "src\\代码清单9-12_ App组件挂载TaskManager.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单10-1: useState计数器完整实现",
+    "lang": "tsx",
+    "chapter_file": "chapter-010.md",
+    "line": 15,
+    "extracted_file": "src\\代码清单10-1_ useState计数器完整实现.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单10-2: 异步性实验——setState后立即读取",
+    "lang": "tsx",
+    "chapter_file": "chapter-010.md",
+    "line": 66,
+    "extracted_file": "src\\代码清单10-2_ 异步性实验——setState后立即读取.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单10-3: 批处理实验——连续多次setState",
+    "lang": "tsx",
+    "chapter_file": "chapter-010.md",
+    "line": 102,
+    "extracted_file": "src\\代码清单10-3_ 批处理实验——连续多次setState.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单10-4: 函数式更新——正确处理连续调用",
+    "lang": "tsx",
+    "chapter_file": "chapter-010.md",
+    "line": 140,
+    "extracted_file": "src\\代码清单10-4_ 函数式更新——正确处理连续调用.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单10-5: 对象状态——正确的不可变更新",
+    "lang": "tsx",
+    "chapter_file": "chapter-010.md",
+    "line": 199,
+    "extracted_file": "src\\代码清单10-5_ 对象状态——正确的不可变更新.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单10-6: 反例——直接修改state对象",
+    "lang": "tsx",
+    "chapter_file": "chapter-010.md",
+    "line": 260,
+    "extracted_file": "src\\代码清单10-6_ 反例——直接修改state对象.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单10-7: 嵌套对象状态更新",
+    "lang": "tsx",
+    "chapter_file": "chapter-010.md",
+    "line": 294,
+    "extracted_file": "src\\代码清单10-7_ 嵌套对象状态更新.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单10-8: 多个独立state——适合互不相关的状态",
+    "lang": "tsx",
+    "chapter_file": "chapter-010.md",
+    "line": 353,
+    "extracted_file": "src\\代码清单10-8_ 多个独立state——适合互不相关的状态.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单10-9: 单个对象state——适合高度相关的状态",
+    "lang": "tsx",
+    "chapter_file": "chapter-010.md",
+    "line": 399,
+    "extracted_file": "src\\代码清单10-9_ 单个对象state——适合高度相关的状态.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单10-10: 高级计数器——体验异步性与函数式更新",
+    "lang": "tsx",
+    "chapter_file": "chapter-010.md",
+    "line": 476,
+    "extracted_file": "src\\代码清单10-10_ 高级计数器——体验异步性与函数式更新.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单10-11: App组件挂载高级计数器",
+    "lang": "tsx",
+    "chapter_file": "chapter-010.md",
+    "line": 573,
+    "extracted_file": "src\\代码清单10-11_ App组件挂载高级计数器.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单11-1: 无依赖数组的useEffect——每次渲染后都执行",
+    "lang": "tsx",
+    "chapter_file": "chapter-011.md",
+    "line": 26,
+    "extracted_file": "src\\代码清单11-1_ 无依赖数组的useEffect——每次渲染后都执行.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单11-2: 空依赖数组的useEffect——仅挂载时执行",
+    "lang": "tsx",
+    "chapter_file": "chapter-011.md",
+    "line": 66,
+    "extracted_file": "src\\代码清单11-2_ 空依赖数组的useEffect——仅挂载时执行.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单11-3: 有依赖数组的useEffect——指定值变化时执行",
+    "lang": "tsx",
+    "chapter_file": "chapter-011.md",
+    "line": 106,
+    "extracted_file": "src\\代码清单11-3_ 有依赖数组的useEffect——指定值变化时执行.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单11-4: useEffect数据获取完整模式",
+    "lang": "tsx",
+    "chapter_file": "chapter-011.md",
+    "line": 168,
+    "extracted_file": "src\\代码清单11-4_ useEffect数据获取完整模式.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单11-5: 事件订阅与清理函数配对",
+    "lang": "tsx",
+    "chapter_file": "chapter-011.md",
+    "line": 255,
+    "extracted_file": "src\\代码清单11-5_ 事件订阅与清理函数配对.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单11-6: 定时器与清理函数配对",
+    "lang": "tsx",
+    "chapter_file": "chapter-011.md",
+    "line": 303,
+    "extracted_file": "src\\代码清单11-6_ 定时器与清理函数配对.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单11-7: 闭包陷阱反例——定时器中读取旧state值",
+    "lang": "tsx",
+    "chapter_file": "chapter-011.md",
+    "line": 353,
+    "extracted_file": "src\\代码清单11-7_ 闭包陷阱反例——定时器中读取旧state值.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单11-8: 闭包陷阱反例——事件回调中读取旧props",
+    "lang": "tsx",
+    "chapter_file": "chapter-011.md",
+    "line": 383,
+    "extracted_file": "src\\代码清单11-8_ 闭包陷阱反例——事件回调中读取旧props.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单11-9: 闭包陷阱修复——函数式更新",
+    "lang": "tsx",
+    "chapter_file": "chapter-011.md",
+    "line": 422,
+    "extracted_file": "src\\代码清单11-9_ 闭包陷阱修复——函数式更新.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单11-10: 闭包陷阱修复——正确填写依赖数组",
+    "lang": "tsx",
+    "chapter_file": "chapter-011.md",
+    "line": 448,
+    "extracted_file": "src\\代码清单11-10_ 闭包陷阱修复——正确填写依赖数组.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单11-11: 闭包陷阱反例——对象依赖导致频繁执行",
+    "lang": "tsx",
+    "chapter_file": "chapter-011.md",
+    "line": 483,
+    "extracted_file": "src\\代码清单11-11_ 闭包陷阱反例——对象依赖导致频繁执行.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单11-12: 闭包陷阱修复——提取具体依赖",
+    "lang": "tsx",
+    "chapter_file": "chapter-011.md",
+    "line": 513,
+    "extracted_file": "src\\代码清单11-12_ 闭包陷阱修复——提取具体依赖.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单11-13: 无限循环反例——effect中更新了依赖项",
+    "lang": "tsx",
+    "chapter_file": "chapter-011.md",
+    "line": 550,
+    "extracted_file": "src\\代码清单11-13_ 无限循环反例——effect中更新了依赖项.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单11-14: 无限循环修复——使用函数式更新",
+    "lang": "tsx",
+    "chapter_file": "chapter-011.md",
+    "line": 584,
+    "extracted_file": "src\\代码清单11-14_ 无限循环修复——使用函数式更新.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单11-15: 实时防抖搜索组件",
+    "lang": "tsx",
+    "chapter_file": "chapter-011.md",
+    "line": 633,
+    "extracted_file": "src\\代码清单11-15_ 实时防抖搜索组件.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单11-15（续）: App组件挂载DebouncedSearch",
+    "lang": "tsx",
+    "chapter_file": "chapter-011.md",
+    "line": 710,
+    "extracted_file": "src\\代码清单11-15（续）_ App组件挂载DebouncedSearch.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单12-1: state与ref的行为对比实验",
+    "lang": "tsx",
+    "chapter_file": "chapter-012.md",
+    "line": 17,
+    "extracted_file": "src\\代码清单12-1_ state与ref的行为对比实验.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单12-2: useRef获取DOM元素并聚焦",
+    "lang": "tsx",
+    "chapter_file": "chapter-012.md",
+    "line": 73,
+    "extracted_file": "src\\代码清单12-2_ useRef获取DOM元素并聚焦.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单12-3: 反例——effect中读取DOM尺寸过晚",
+    "lang": "tsx",
+    "chapter_file": "chapter-012.md",
+    "line": 105,
+    "extracted_file": "src\\代码清单12-3_ 反例——effect中读取DOM尺寸过晚.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单12-4: 正例——用useRef获取DOM并测量尺寸",
+    "lang": "tsx",
+    "chapter_file": "chapter-012.md",
+    "line": 128,
+    "extracted_file": "src\\代码清单12-4_ 正例——用useRef获取DOM并测量尺寸.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单12-5: 页面加载时自动聚焦搜索框",
+    "lang": "tsx",
+    "chapter_file": "chapter-012.md",
+    "line": 162,
+    "extracted_file": "src\\代码清单12-5_ 页面加载时自动聚焦搜索框.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单12-6: 用useRef存储定时器ID并在卸载时清理",
+    "lang": "tsx",
+    "chapter_file": "chapter-012.md",
+    "line": 204,
+    "extracted_file": "src\\代码清单12-6_ 用useRef存储定时器ID并在卸载时清理.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单12-7: 用useRef追踪上一次渲染的值",
+    "lang": "tsx",
+    "chapter_file": "chapter-012.md",
+    "line": 256,
+    "extracted_file": "src\\代码清单12-7_ 用useRef追踪上一次渲染的值.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单12-8: state与ref完整对比实验",
+    "lang": "tsx",
+    "chapter_file": "chapter-012.md",
+    "line": 297,
+    "extracted_file": "src\\代码清单12-8_ state与ref完整对比实验.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单12-9: 闭包陷阱反例——effect中读到过期的状态",
+    "lang": "tsx",
+    "chapter_file": "chapter-012.md",
+    "line": 379,
+    "extracted_file": "src\\代码清单12-9_ 闭包陷阱反例——effect中读到过期的状态.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单12-10: 用useRef解决闭包陷阱",
+    "lang": "tsx",
+    "chapter_file": "chapter-012.md",
+    "line": 410,
+    "extracted_file": "src\\代码清单12-10_ 用useRef解决闭包陷阱.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单12-11: 用函数式更新替代ref方案",
+    "lang": "tsx",
+    "chapter_file": "chapter-012.md",
+    "line": 458,
+    "extracted_file": "src\\代码清单12-11_ 用函数式更新替代ref方案.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单12-12: 综合练习——自动聚焦搜索框with防抖",
+    "lang": "tsx",
+    "chapter_file": "chapter-012.md",
+    "line": 493,
+    "extracted_file": "src\\代码清单12-12_ 综合练习——自动聚焦搜索框with防抖.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单13-1: 多字段表单的useState实现",
+    "lang": "tsx",
+    "chapter_file": "chapter-013.md",
+    "line": 13,
+    "extracted_file": "src\\代码清单13-1_ 多字段表单的useState实现.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单13-2: 定义State类型与初始状态",
+    "lang": "tsx",
+    "chapter_file": "chapter-013.md",
+    "line": 154,
+    "extracted_file": "src\\代码清单13-2_ 定义State类型与初始状态.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单13-3: Action类型定义",
+    "lang": "tsx",
+    "chapter_file": "chapter-013.md",
+    "line": 183,
+    "extracted_file": "src\\代码清单13-3_ Action类型定义.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单13-4: Reducer函数实现",
+    "lang": "tsx",
+    "chapter_file": "chapter-013.md",
+    "line": 198,
+    "extracted_file": "src\\代码清单13-4_ Reducer函数实现.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单13-5: useReducer调用与dispatch使用",
+    "lang": "tsx",
+    "chapter_file": "chapter-013.md",
+    "line": 242,
+    "extracted_file": "src\\代码清单13-5_ useReducer调用与dispatch使用.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单13-6: 多步向导表单的完整实现",
+    "lang": "tsx",
+    "chapter_file": "chapter-013.md",
+    "line": 360,
+    "extracted_file": "src\\代码清单13-6_ 多步向导表单的完整实现.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单13-7: 反例——reducer中直接修改state",
+    "lang": "tsx",
+    "chapter_file": "chapter-013.md",
+    "line": 688,
+    "extracted_file": "src\\代码清单13-7_ 反例——reducer中直接修改state.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单13-8: 正例——不可变更新",
+    "lang": "tsx",
+    "chapter_file": "chapter-013.md",
+    "line": 717,
+    "extracted_file": "src\\代码清单13-8_ 正例——不可变更新.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单13-9: 使用Immer实现不可变更新",
+    "lang": "tsx",
+    "chapter_file": "chapter-013.md",
+    "line": 738,
+    "extracted_file": "src\\代码清单13-9_ 使用Immer实现不可变更新.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单13-10: 待重构的useState版本",
+    "lang": "tsx",
+    "chapter_file": "chapter-013.md",
+    "line": 809,
+    "extracted_file": "src\\代码清单13-10_ 待重构的useState版本.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单13-11: 重构后的Reducer结构（参考）",
+    "lang": "tsx",
+    "chapter_file": "chapter-013.md",
+    "line": 983,
+    "extracted_file": "src\\代码清单13-11_ 重构后的Reducer结构（参考）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单14-1: 有useMemo vs 无useMemo的大数据排序",
+    "lang": "tsx",
+    "chapter_file": "chapter-014.md",
+    "line": 43,
+    "extracted_file": "src\\代码清单14-1_ 有useMemo vs 无useMemo的大数据排序.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单14-2: useMemo的类型推断",
+    "lang": "tsx",
+    "chapter_file": "chapter-014.md",
+    "line": 195,
+    "extracted_file": "src\\代码清单14-2_ useMemo的类型推断.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单14-3: useMemo依赖遗漏的反例",
+    "lang": "tsx",
+    "chapter_file": "chapter-014.md",
+    "line": 215,
+    "extracted_file": "src\\代码清单14-3_ useMemo依赖遗漏的反例.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单14-3（修正）: 正确包含所有依赖",
+    "lang": "tsx",
+    "chapter_file": "chapter-014.md",
+    "line": 229,
+    "extracted_file": "src\\代码清单14-3（修正）_ 正确包含所有依赖.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单14-4: 子组件使用React.memo后需要稳定引用",
+    "lang": "tsx",
+    "chapter_file": "chapter-014.md",
+    "line": 254,
+    "extracted_file": "src\\代码清单14-4_ 子组件使用React.memo后需要稳定引用.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单14-4（修正）: 使用useCallback稳定函数引用",
+    "lang": "tsx",
+    "chapter_file": "chapter-014.md",
+    "line": 309,
+    "extracted_file": "src\\代码清单14-4（修正）_ 使用useCallback稳定函数引用.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单14-5: useCallback的依赖数组",
+    "lang": "tsx",
+    "chapter_file": "chapter-014.md",
+    "line": 359,
+    "extracted_file": "src\\代码清单14-5_ useCallback的依赖数组.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单14-6: useCallback过度使用的反例",
+    "lang": "tsx",
+    "chapter_file": "chapter-014.md",
+    "line": 384,
+    "extracted_file": "src\\代码清单14-6_ useCallback过度使用的反例.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单14-7: memo + useCallback 完整模式",
+    "lang": "tsx",
+    "chapter_file": "chapter-014.md",
+    "line": 441,
+    "extracted_file": "src\\代码清单14-7_ memo + useCallback 完整模式.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单14-8: useMemo滥用的典型反例",
+    "lang": "tsx",
+    "chapter_file": "chapter-014.md",
+    "line": 527,
+    "extracted_file": "src\\代码清单14-8_ useMemo滥用的典型反例.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单14-9: useCallback滥用第二个典型反例",
+    "lang": "tsx",
+    "chapter_file": "chapter-014.md",
+    "line": 567,
+    "extracted_file": "src\\代码清单14-9_ useCallback滥用第二个典型反例.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单14-10: 产品管理组件——useMemo实战",
+    "lang": "tsx",
+    "chapter_file": "chapter-014.md",
+    "line": 655,
+    "extracted_file": "src\\代码清单14-10_ 产品管理组件——useMemo实战.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单15-1: 在组件中直接操作localStorage",
+    "lang": "tsx",
+    "chapter_file": "chapter-015.md",
+    "line": 13,
+    "extracted_file": "src\\代码清单15-1_ 在组件中直接操作localStorage.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单15-2: useLocalStorage自定义Hook",
+    "lang": "tsx",
+    "chapter_file": "chapter-015.md",
+    "line": 58,
+    "extracted_file": "src\\代码清单15-2_ useLocalStorage自定义Hook.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单15-3: 使用useLocalStorage改写SettingsPage",
+    "lang": "tsx",
+    "chapter_file": "chapter-015.md",
+    "line": 92,
+    "extracted_file": "src\\代码清单15-3_ 使用useLocalStorage改写SettingsPage.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单15-4: useDebounce自定义Hook",
+    "lang": "tsx",
+    "chapter_file": "chapter-015.md",
+    "line": 126,
+    "extracted_file": "src\\代码清单15-4_ useDebounce自定义Hook.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单15-5: 搜索组件中使用useDebounce",
+    "lang": "tsx",
+    "chapter_file": "chapter-015.md",
+    "line": 155,
+    "extracted_file": "src\\代码清单15-5_ 搜索组件中使用useDebounce.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单15-6: useFetch自定义Hook",
+    "lang": "tsx",
+    "chapter_file": "chapter-015.md",
+    "line": 219,
+    "extracted_file": "src\\代码清单15-6_ useFetch自定义Hook.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单15-7: 使用useFetch获取数据",
+    "lang": "tsx",
+    "chapter_file": "chapter-015.md",
+    "line": 272,
+    "extracted_file": "src\\代码清单15-7_ 使用useFetch获取数据.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单15-8: 反例——把整个组件逻辑塞进一个Hook",
+    "lang": "tsx",
+    "chapter_file": "chapter-015.md",
+    "line": 316,
+    "extracted_file": "src\\代码清单15-8_ 反例——把整个组件逻辑塞进一个Hook.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单15-9: 正例——Hook只返回数据，组件负责渲染",
+    "lang": "tsx",
+    "chapter_file": "chapter-015.md",
+    "line": 365,
+    "extracted_file": "src\\代码清单15-9_ 正例——Hook只返回数据，组件负责渲染.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单15-10: 反例——在条件语句中调用Hook",
+    "lang": "tsx",
+    "chapter_file": "chapter-015.md",
+    "line": 446,
+    "extracted_file": "src\\代码清单15-10_ 反例——在条件语句中调用Hook.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单15-11: 正例——把条件逻辑放在Hook内部",
+    "lang": "tsx",
+    "chapter_file": "chapter-015.md",
+    "line": 461,
+    "extracted_file": "src\\代码清单15-11_ 正例——把条件逻辑放在Hook内部.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单15-12: 多组件复用useFetch",
+    "lang": "tsx",
+    "chapter_file": "chapter-015.md",
+    "line": 476,
+    "extracted_file": "src\\代码清单15-12_ 多组件复用useFetch.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单15-13: 多组件复用useLocalStorage",
+    "lang": "tsx",
+    "chapter_file": "chapter-015.md",
+    "line": 528,
+    "extracted_file": "src\\代码清单15-13_ 多组件复用useLocalStorage.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单15-14: useDebounce Hook",
+    "lang": "tsx",
+    "chapter_file": "chapter-015.md",
+    "line": 568,
+    "extracted_file": "src\\代码清单15-14_ useDebounce Hook.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单15-15: useLocalStorage Hook",
+    "lang": "tsx",
+    "chapter_file": "chapter-015.md",
+    "line": 591,
+    "extracted_file": "src\\代码清单15-15_ useLocalStorage Hook.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单15-16: 带防抖和持久化的搜索组件",
+    "lang": "tsx",
+    "chapter_file": "chapter-015.md",
+    "line": 621,
+    "extracted_file": "src\\代码清单15-16_ 带防抖和持久化的搜索组件.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单15-17: App组件挂载DebouncedSearch",
+    "lang": "tsx",
+    "chapter_file": "chapter-015.md",
+    "line": 706,
+    "extracted_file": "src\\代码清单15-17_ App组件挂载DebouncedSearch.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单16-1: Props定义的两种写法与泛型组件",
+    "lang": "tsx",
+    "chapter_file": "chapter-016.md",
+    "line": 13,
+    "extracted_file": "src\\代码清单16-1_ Props定义的两种写法与泛型组件.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单16-2: 四种常见事件类型标注",
+    "lang": "tsx",
+    "chapter_file": "chapter-016.md",
+    "line": 121,
+    "extracted_file": "src\\代码清单16-2_ 四种常见事件类型标注.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单16-3: satisfies运算符的实际应用",
+    "lang": "tsx",
+    "chapter_file": "chapter-016.md",
+    "line": 187,
+    "extracted_file": "src\\代码清单16-3_ satisfies运算符的实际应用.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单16-4: 自定义Hook的完整类型标注",
+    "lang": "tsx",
+    "chapter_file": "chapter-016.md",
+    "line": 251,
+    "extracted_file": "src\\代码清单16-4_ 自定义Hook的完整类型标注.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单16-5: any导致的运行时错误与正确做法",
+    "lang": "tsx",
+    "chapter_file": "chapter-016.md",
+    "line": 340,
+    "extracted_file": "src\\代码清单16-5_ any导致的运行时错误与正确做法.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单16-6: 消除any的三种常用替代方案",
+    "lang": "tsx",
+    "chapter_file": "chapter-016.md",
+    "line": 423,
+    "extracted_file": "src\\代码清单16-6_ 消除any的三种常用替代方案.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单16-7: 完整类型标注的用户卡片组件",
+    "lang": "tsx",
+    "chapter_file": "chapter-016.md",
+    "line": 457,
+    "extracted_file": "src\\代码清单16-7_ 完整类型标注的用户卡片组件.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单16-8: 待办列表类型定义",
+    "lang": "tsx",
+    "chapter_file": "chapter-016.md",
+    "line": 571,
+    "extracted_file": "src\\代码清单16-8_ 待办列表类型定义.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单16-9: 带完整类型标注的待办列表组件",
+    "lang": "tsx",
+    "chapter_file": "chapter-016.md",
+    "line": 600,
+    "extracted_file": "src\\代码清单16-9_ 带完整类型标注的待办列表组件.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单17-7（反例部分）: 过度拆分的 LoginForm",
+    "lang": "tsx",
+    "chapter_file": "chapter-017.md",
+    "line": 27,
+    "extracted_file": "src\\代码清单17-7（反例部分）_ 过度拆分的 LoginForm.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单17-1: UserDashboard 臃肿组件拆分为容器与展示",
+    "lang": "tsx",
+    "chapter_file": "chapter-017.md",
+    "line": 89,
+    "extracted_file": "src\\代码清单17-1_ UserDashboard 臃肿组件拆分为容器与展示.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单17-2: 容器/展示分离实战——带搜索过滤的用户列表",
+    "lang": "tsx",
+    "chapter_file": "chapter-017.md",
+    "line": 177,
+    "extracted_file": "src\\代码清单17-2_ 容器_展示分离实战——带搜索过滤的用户列表.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单17-3: 使用children和具名插槽的Layout组件",
+    "lang": "tsx",
+    "chapter_file": "chapter-017.md",
+    "line": 266,
+    "extracted_file": "src\\代码清单17-3_ 使用children和具名插槽的Layout组件.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单17-4: 组合模式实战——灵活的Card组件",
+    "lang": "tsx",
+    "chapter_file": "chapter-017.md",
+    "line": 307,
+    "extracted_file": "src\\代码清单17-4_ 组合模式实战——灵活的Card组件.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单17-5: Render Props模式——MouseTracker组件",
+    "lang": "tsx",
+    "chapter_file": "chapter-017.md",
+    "line": 365,
+    "extracted_file": "src\\代码清单17-5_ Render Props模式——MouseTracker组件.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单17-6: 组合模式 vs Render Props 对比",
+    "lang": "tsx",
+    "chapter_file": "chapter-017.md",
+    "line": 434,
+    "extracted_file": "src\\代码清单17-6_ 组合模式 vs Render Props 对比.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单17-7（完整版）: 过度拆分的 WelcomeMessage 与正确做法",
+    "lang": "tsx",
+    "chapter_file": "chapter-017.md",
+    "line": 509,
+    "extracted_file": "src\\代码清单17-7（完整版）_ 过度拆分的 WelcomeMessage 与正确做法.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单18-1: 每个字段单独 useState——状态爆炸的反例",
+    "lang": "tsx",
+    "chapter_file": "chapter-018.md",
+    "line": 19,
+    "extracted_file": "src\\代码清单18-1_ 每个字段单独 useState——状态爆炸的反例.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单18-2: 对象状态 + 批量验证——注册表单正例",
+    "lang": "tsx",
+    "chapter_file": "chapter-018.md",
+    "line": 109,
+    "extracted_file": "src\\代码清单18-2_ 对象状态 + 批量验证——注册表单正例.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单18-3: 动态表单项——标签列表的增删操作",
+    "lang": "tsx",
+    "chapter_file": "chapter-018.md",
+    "line": 257,
+    "extracted_file": "src\\代码清单18-3_ 动态表单项——标签列表的增删操作.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单18-4: useForm 自定义 Hook 完整实现",
+    "lang": "tsx",
+    "chapter_file": "chapter-018.md",
+    "line": 354,
+    "extracted_file": "src\\代码清单18-4_ useForm 自定义 Hook 完整实现.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单18-5: 使用 useForm 重写注册表单——组件从 80+ 行降到 30 行",
+    "lang": "tsx",
+    "chapter_file": "chapter-018.md",
+    "line": 454,
+    "extracted_file": "src\\代码清单18-5_ 使用 useForm 重写注册表单——组件从 80+ 行降到 30 行.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单18-6: 提交状态管理——isSubmitting / isSuccess / submitError 三态",
+    "lang": "tsx",
+    "chapter_file": "chapter-018.md",
+    "line": 528,
+    "extracted_file": "src\\代码清单18-6_ 提交状态管理——isSubmitting _ isSuccess _ submitError 三态.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单19-1: 用 <a href> 导航——SPA 变回了 MPA",
+    "lang": "tsx",
+    "chapter_file": "chapter-019.md",
+    "line": 26,
+    "extracted_file": "src\\代码清单19-1_ 用 _a href_ 导航——SPA 变回了 MPA.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单19-2: 路由配置与入口文件",
+    "lang": "tsx",
+    "chapter_file": "chapter-019.md",
+    "line": 60,
+    "extracted_file": "src\\代码清单19-2_ 路由配置与入口文件.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单19-3: 三个页面组件",
+    "lang": "tsx",
+    "chapter_file": "chapter-019.md",
+    "line": 88,
+    "extracted_file": "src\\代码清单19-3_ 三个页面组件.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单19-4: 导航栏组件——Link 和 NavLink",
+    "lang": "tsx",
+    "chapter_file": "chapter-019.md",
+    "line": 121,
+    "extracted_file": "src\\代码清单19-4_ 导航栏组件——Link 和 NavLink.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单19-5: 编程式导航——useNavigate",
+    "lang": "tsx",
+    "chapter_file": "chapter-019.md",
+    "line": 179,
+    "extracted_file": "src\\代码清单19-5_ 编程式导航——useNavigate.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单19-6: 动态路由与 useParams",
+    "lang": "tsx",
+    "chapter_file": "chapter-019.md",
+    "line": 244,
+    "extracted_file": "src\\代码清单19-6_ 动态路由与 useParams.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单19-7: 完整项目的路由配置与布局组件",
+    "lang": "tsx",
+    "chapter_file": "chapter-019.md",
+    "line": 314,
+    "extracted_file": "src\\代码清单19-7_ 完整项目的路由配置与布局组件.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单20-1: 每个页面重复布局——反例",
+    "lang": "tsx",
+    "chapter_file": "chapter-020.md",
+    "line": 25,
+    "extracted_file": "src\\代码清单20-1_ 每个页面重复布局——反例.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单20-2: 嵌套路由配置与 DashboardLayout",
+    "lang": "tsx",
+    "chapter_file": "chapter-020.md",
+    "line": 69,
+    "extracted_file": "src\\代码清单20-2_ 嵌套路由配置与 DashboardLayout.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单20-3: 按钮级权限控制——反例",
+    "lang": "tsx",
+    "chapter_file": "chapter-020.md",
+    "line": 135,
+    "extracted_file": "src\\代码清单20-3_ 按钮级权限控制——反例.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单20-4: ProtectedRoute 组件",
+    "lang": "tsx",
+    "chapter_file": "chapter-020.md",
+    "line": 155,
+    "extracted_file": "src\\代码清单20-4_ ProtectedRoute 组件.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单20-5: 完整守卫整合",
+    "lang": "tsx",
+    "chapter_file": "chapter-020.md",
+    "line": 182,
+    "extracted_file": "src\\代码清单20-5_ 完整守卫整合.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单20-6: 懒加载路由",
+    "lang": "tsx",
+    "chapter_file": "chapter-020.md",
+    "line": 240,
+    "extracted_file": "src\\代码清单20-6_ 懒加载路由.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单20-7: 完整的企业级路由配置",
+    "lang": "tsx",
+    "chapter_file": "chapter-020.md",
+    "line": 312,
+    "extracted_file": "src\\代码清单20-7_ 完整的企业级路由配置.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单21-1: 基础 useEffect + fetch 三态管理",
+    "lang": "tsx",
+    "chapter_file": "chapter-021.md",
+    "line": 25,
+    "extracted_file": "src\\代码清单21-1_ 基础 useEffect + fetch 三态管理.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单21-2: 竞态条件反例——旧请求覆盖新请求",
+    "lang": "tsx",
+    "chapter_file": "chapter-021.md",
+    "line": 114,
+    "extracted_file": "src\\代码清单21-2_ 竞态条件反例——旧请求覆盖新请求.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单21-3: 用 AbortController 修复竞态条件",
+    "lang": "tsx",
+    "chapter_file": "chapter-021.md",
+    "line": 159,
+    "extracted_file": "src\\代码清单21-3_ 用 AbortController 修复竞态条件.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单21-4: useFetch 进阶版——缓存与手动触发",
+    "lang": "tsx",
+    "chapter_file": "chapter-021.md",
+    "line": 228,
+    "extracted_file": "src\\代码清单21-4_ useFetch 进阶版——缓存与手动触发.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单21-5: React Router loader 路由层数据获取",
+    "lang": "tsx",
+    "chapter_file": "chapter-021.md",
+    "line": 312,
+    "extracted_file": "src\\代码清单21-5_ React Router loader 路由层数据获取.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单21-6: 三态 UI 组件",
+    "lang": "tsx",
+    "chapter_file": "chapter-021.md",
+    "line": 343,
+    "extracted_file": "src\\代码清单21-6_ 三态 UI 组件.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单21-7: 用户管理页面——useFetch + DataPage + 删除/刷新",
+    "lang": "tsx",
+    "chapter_file": "chapter-021.md",
+    "line": 505,
+    "extracted_file": "src\\代码清单21-7_ 用户管理页面——useFetch + DataPage + 删除_刷新.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单21-8: React Query 基础用法",
+    "lang": "tsx",
+    "chapter_file": "chapter-021.md",
+    "line": 837,
+    "extracted_file": "src\\代码清单21-8_ React Query 基础用法.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单21-9: React Query Provider 配置",
+    "lang": "tsx",
+    "chapter_file": "chapter-021.md",
+    "line": 868,
+    "extracted_file": "src\\代码清单21-9_ React Query Provider 配置.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单22-1: prop drilling 反例——5层嵌套传递 theme 的困境",
+    "lang": "tsx",
+    "chapter_file": "chapter-022.md",
+    "line": 23,
+    "extracted_file": "src\\代码清单22-1_ prop drilling 反例——5层嵌套传递 theme 的困境.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单22-2: ThemeContext 完整实现",
+    "lang": "tsx",
+    "chapter_file": "chapter-022.md",
+    "line": 132,
+    "extracted_file": "src\\代码清单22-2_ ThemeContext 完整实现.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单22-3: 主题切换实战——亮色/暗色模式完整实现",
+    "lang": "tsx",
+    "chapter_file": "chapter-022.md",
+    "line": 226,
+    "extracted_file": "src\\代码清单22-3_ 主题切换实战——亮色_暗色模式完整实现.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单22-4: Context 性能问题演示",
+    "lang": "tsx",
+    "chapter_file": "chapter-022.md",
+    "line": 375,
+    "extracted_file": "src\\代码清单22-4_ Context 性能问题演示.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单22-5: 性能优化——拆分为读写两个 Context",
+    "lang": "tsx",
+    "chapter_file": "chapter-022.md",
+    "line": 497,
+    "extracted_file": "src\\代码清单22-5_ 性能优化——拆分为读写两个 Context.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单22-6: 反例——Context 管理高频输入状态导致性能问题",
+    "lang": "tsx",
+    "chapter_file": "chapter-022.md",
+    "line": 655,
+    "extracted_file": "src\\代码清单22-6_ 反例——Context 管理高频输入状态导致性能问题.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单23-1: Zustand 基础——create 创建 store + selector 订阅",
+    "lang": "tsx",
+    "chapter_file": "chapter-023.code.md",
+    "line": 5,
+    "extracted_file": "src\\代码清单23-1_ Zustand 基础——create 创建 store + selector 订阅.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单23-2: Selector 精确订阅——对比全量订阅 vs 选择性订阅的渲染差异",
+    "lang": "tsx",
+    "chapter_file": "chapter-023.code.md",
+    "line": 99,
+    "extracted_file": "src\\代码清单23-2_ Selector 精确订阅——对比全量订阅 vs 选择性订阅的渲染差异.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单23-3: TypeScript 完整类型定义——interface State + Actions 分离",
+    "lang": "tsx",
+    "chapter_file": "chapter-023.code.md",
+    "line": 243,
+    "extracted_file": "src\\代码清单23-3_ TypeScript 完整类型定义——interface State + Actions 分离.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单23-4: 切片模式——useAuthStore、useThemeStore、useCartStore 三个独立 slice",
+    "lang": "tsx",
+    "chapter_file": "chapter-023.code.md",
+    "line": 487,
+    "extracted_file": "src\\代码清单23-4_ 切片模式——useAuthStore、useThemeStore、useCartStore 三个独立 slice.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单23-5: 中间件组合——persist + devtools 完整配置",
+    "lang": "tsx",
+    "chapter_file": "chapter-023.code.md",
+    "line": 849,
+    "extracted_file": "src\\代码清单23-5_ 中间件组合——persist + devtools 完整配置.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单23-6: 实战整合——购物车应用（多 slice 协同 + 持久化 + 完整 UI）",
+    "lang": "tsx",
+    "chapter_file": "chapter-023.code.md",
+    "line": 1131,
+    "extracted_file": "src\\代码清单23-6_ 实战整合——购物车应用（多 slice 协同 + 持久化 + 完整 UI）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单23-7: Context vs Zustand 性能对比——同样场景全量重渲染 vs 选择性订阅",
+    "lang": "tsx",
+    "chapter_file": "chapter-023.code.md",
+    "line": 1625,
+    "extracted_file": "src\\代码清单23-7_ Context vs Zustand 性能对比——同样场景全量重渲染 vs 选择性订阅.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单23-1: Zustand 基础——create 创建 store + selector 订阅",
+    "lang": "tsx",
+    "chapter_file": "chapter-023.md",
+    "line": 29,
+    "extracted_file": "src\\代码清单23-1_ Zustand 基础——create 创建 store + selector 订阅.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单23-2: Context vs Zustand 性能对比——同样场景全量重渲染 vs 选择性订阅",
+    "lang": "tsx",
+    "chapter_file": "chapter-023.md",
+    "line": 123,
+    "extracted_file": "src\\代码清单23-2_ Context vs Zustand 性能对比——同样场景全量重渲染 vs 选择性订阅.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单23-3: Selector 精确订阅——对比全量订阅 vs 选择性订阅的渲染差异",
+    "lang": "tsx",
+    "chapter_file": "chapter-023.md",
+    "line": 445,
+    "extracted_file": "src\\代码清单23-3_ Selector 精确订阅——对比全量订阅 vs 选择性订阅的渲染差异.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单23-4: TypeScript 完整类型定义——interface State + Actions 分离",
+    "lang": "tsx",
+    "chapter_file": "chapter-023.md",
+    "line": 589,
+    "extracted_file": "src\\代码清单23-4_ TypeScript 完整类型定义——interface State + Actions 分离.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单23-5: 切片模式——useAuthStore、useThemeStore、useCartStore 三个独立 slice",
+    "lang": "tsx",
+    "chapter_file": "chapter-023.md",
+    "line": 863,
+    "extracted_file": "src\\代码清单23-5_ 切片模式——useAuthStore、useThemeStore、useCartStore 三个独立 slice.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单23-6: 中间件组合——persist + devtools 完整配置",
+    "lang": "tsx",
+    "chapter_file": "chapter-023.md",
+    "line": 1229,
+    "extracted_file": "src\\代码清单23-6_ 中间件组合——persist + devtools 完整配置.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单23-7: 实战整合——购物车应用（多 slice 协同 + 持久化 + 完整 UI）",
+    "lang": "tsx",
+    "chapter_file": "chapter-023.md",
+    "line": 1511,
+    "extracted_file": "src\\代码清单23-7_ 实战整合——购物车应用（多 slice 协同 + 持久化 + 完整 UI）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单24-1: try-catch 反例——尝试用 try-catch 包裹组件渲染，证明无法捕获子组件错误",
+    "lang": "tsx",
+    "chapter_file": "chapter-024.code.md",
+    "line": 5,
+    "extracted_file": "src\\代码清单24-1_ try-catch 反例——尝试用 try-catch 包裹组件渲染，证明无法捕获子组件错误.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单24-2: ErrorBoundary 完整实现——类组件，componentDidCatch + getDerivedStateFromError + TypeScript 类型 + fallback + resetErrorBoundary",
+    "lang": "tsx",
+    "chapter_file": "chapter-024.code.md",
+    "line": 182,
+    "extracted_file": "src\\代码清单24-2_ ErrorBoundary 完整实现——类组件，componentDidCatch + getDerivedStateFromError + TypeScript 类型 + fallback + resetErrorBoundary.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单24-3: 降级 UI 设计——友好的错误提示 + 重试按钮 + 错误信息展示",
+    "lang": "tsx",
+    "chapter_file": "chapter-024.code.md",
+    "line": 467,
+    "extracted_file": "src\\代码清单24-3_ 降级 UI 设计——友好的错误提示 + 重试按钮 + 错误信息展示.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单24-4: 多层错误边界——PageErrorBoundary + ModuleErrorBoundary 嵌套，局部错误不影响其他模块",
+    "lang": "tsx",
+    "chapter_file": "chapter-024.code.md",
+    "line": 802,
+    "extracted_file": "src\\代码清单24-4_ 多层错误边界——PageErrorBoundary + ModuleErrorBoundary 嵌套，局部错误不影响其他模块.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单24-5: 实战整合——完整的错误恢复流程：错误捕获 → 降级 UI → 用户操作重试 → 恢复正常",
+    "lang": "tsx",
+    "chapter_file": "chapter-024.code.md",
+    "line": 1115,
+    "extracted_file": "src\\代码清单24-5_ 实战整合——完整的错误恢复流程：错误捕获 → 降级 UI → 用户操作重试 → 恢复正常.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单24-1: try-catch 反例——尝试用 try-catch 包裹组件渲染，证明无法捕获子组件错误",
+    "lang": "tsx",
+    "chapter_file": "chapter-024.md",
+    "line": 27,
+    "extracted_file": "src\\代码清单24-1_ try-catch 反例——尝试用 try-catch 包裹组件渲染，证明无法捕获子组件错误.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单24-2: ErrorBoundary 完整实现——类组件，componentDidCatch + getDerivedStateFromError + TypeScript 类型 + fallback + resetErrorBoundary",
+    "lang": "tsx",
+    "chapter_file": "chapter-024.md",
+    "line": 224,
+    "extracted_file": "src\\代码清单24-2_ ErrorBoundary 完整实现——类组件，componentDidCatch + getDerivedStateFromError + TypeScript 类型 + fallback + resetErrorBoundary.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单24-3: 降级 UI 设计——友好的错误提示 + 重试按钮 + 错误信息展示",
+    "lang": "tsx",
+    "chapter_file": "chapter-024.md",
+    "line": 517,
+    "extracted_file": "src\\代码清单24-3_ 降级 UI 设计——友好的错误提示 + 重试按钮 + 错误信息展示.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单24-4: 多层错误边界——PageErrorBoundary + ModuleErrorBoundary 嵌套，局部错误不影响其他模块",
+    "lang": "tsx",
+    "chapter_file": "chapter-024.md",
+    "line": 866,
+    "extracted_file": "src\\代码清单24-4_ 多层错误边界——PageErrorBoundary + ModuleErrorBoundary 嵌套，局部错误不影响其他模块.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单24-5: 实战整合——完整的错误恢复流程：错误捕获 → 降级 UI → 用户操作重试 → 恢复正常",
+    "lang": "tsx",
+    "chapter_file": "chapter-024.md",
+    "line": 1181,
+    "extracted_file": "src\\代码清单24-5_ 实战整合——完整的错误恢复流程：错误捕获 → 降级 UI → 用户操作重试 → 恢复正常.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单25-1: 传统 onSubmit + useState 手动管理三态的反例",
+    "lang": "tsx",
+    "chapter_file": "chapter-025.md",
+    "line": 13,
+    "extracted_file": "src\\代码清单25-1_ 传统 onSubmit + useState 手动管理三态的反例.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单25-2: useActionState 基础用法",
+    "lang": "tsx",
+    "chapter_file": "chapter-025.md",
+    "line": 155,
+    "extracted_file": "src\\代码清单25-2_ useActionState 基础用法.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单25-3: useActionState 完整表单提交（含验证和错误处理）",
+    "lang": "tsx",
+    "chapter_file": "chapter-025.md",
+    "line": 229,
+    "extracted_file": "src\\代码清单25-3_ useActionState 完整表单提交（含验证和错误处理）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单25-4: useOptimistic 实战——点赞按钮",
+    "lang": "tsx",
+    "chapter_file": "chapter-025.md",
+    "line": 399,
+    "extracted_file": "src\\代码清单25-4_ useOptimistic 实战——点赞按钮.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单25-5: useFormStatus 实战——提交按钮自动 loading",
+    "lang": "tsx",
+    "chapter_file": "chapter-025.md",
+    "line": 501,
+    "extracted_file": "src\\代码清单25-5_ useFormStatus 实战——提交按钮自动 loading.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单25-6: use() API 读取 Promise",
+    "lang": "tsx",
+    "chapter_file": "chapter-025.md",
+    "line": 637,
+    "extracted_file": "src\\代码清单25-6_ use() API 读取 Promise.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单25-9: useTransition 实战——搜索框",
+    "lang": "tsx",
+    "chapter_file": "chapter-025.md",
+    "line": 732,
+    "extracted_file": "src\\代码清单25-9_ useTransition 实战——搜索框.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单25-10: useDeferredValue 实战——延迟搜索结果",
+    "lang": "tsx",
+    "chapter_file": "chapter-025.md",
+    "line": 768,
+    "extracted_file": "src\\代码清单25-10_ useDeferredValue 实战——延迟搜索结果.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单25-11: useId 实战——无障碍表单",
+    "lang": "tsx",
+    "chapter_file": "chapter-025.md",
+    "line": 790,
+    "extracted_file": "src\\代码清单25-11_ useId 实战——无障碍表单.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单25-7: useActionState + useOptimistic + useFormStatus 协同",
+    "lang": "tsx",
+    "chapter_file": "chapter-025.md",
+    "line": 814,
+    "extracted_file": "src\\代码清单25-7_ useActionState + useOptimistic + useFormStatus 协同.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单25-8: Actions 模式 vs 传统模式——决策对比示例",
+    "lang": "tsx",
+    "chapter_file": "chapter-025.md",
+    "line": 1003,
+    "extracted_file": "src\\代码清单25-8_ Actions 模式 vs 传统模式——决策对比示例.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单26-1: 父组件状态变化导致子组件不必要重渲染",
+    "lang": "tsx",
+    "chapter_file": "chapter-026.md",
+    "line": 77,
+    "extracted_file": "src\\代码清单26-1_ 父组件状态变化导致子组件不必要重渲染.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单26-2: React.memo 基础用法与浅比较",
+    "lang": "tsx",
+    "chapter_file": "chapter-026.md",
+    "line": 155,
+    "extracted_file": "src\\代码清单26-2_ React.memo 基础用法与浅比较.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单26-3: React.lazy + Suspense 基础用法",
+    "lang": "tsx",
+    "chapter_file": "chapter-026.md",
+    "line": 266,
+    "extracted_file": "src\\代码清单26-3_ React.lazy + Suspense 基础用法.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单26-4: 命名导出组件的懒加载适配",
+    "lang": "tsx",
+    "chapter_file": "chapter-026.md",
+    "line": 296,
+    "extracted_file": "src\\代码清单26-4_ 命名导出组件的懒加载适配.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单26-5: 路由级代码分割实战",
+    "lang": "tsx",
+    "chapter_file": "chapter-026.md",
+    "line": 316,
+    "extracted_file": "src\\代码清单26-5_ 路由级代码分割实战.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单26-6: Vite 项目启用 React Compiler 配置",
+    "lang": "tsx",
+    "chapter_file": "chapter-026.md",
+    "line": 427,
+    "extracted_file": "src\\代码清单26-6_ Vite 项目启用 React Compiler 配置.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单27-1: 安装测试相关依赖",
+    "lang": "bash",
+    "chapter_file": "chapter-027.md",
+    "line": 45,
+    "extracted_file": "src\\代码清单27-1_ 安装测试相关依赖.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单27-2: Vitest 配置文件",
+    "lang": "ts",
+    "chapter_file": "chapter-027.md",
+    "line": 62,
+    "extracted_file": "src\\代码清单27-2_ Vitest 配置文件.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单27-3: 测试 setup 文件",
+    "lang": "ts",
+    "chapter_file": "chapter-027.md",
+    "line": 86,
+    "extracted_file": "src\\代码清单27-3_ 测试 setup 文件.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单27-4: 添加测试脚本",
+    "lang": "json",
+    "chapter_file": "chapter-027.md",
+    "line": 95,
+    "extracted_file": "src\\代码清单27-4_ 添加测试脚本.json",
+    "source": null
+  },
+  {
+    "title": "代码清单27-5: 第一个测试——验证测试环境",
+    "lang": "ts",
+    "chapter_file": "chapter-027.md",
+    "line": 110,
+    "extracted_file": "src\\代码清单27-5_ 第一个测试——验证测试环境.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单27-6: 用户卡片组件",
+    "lang": "tsx",
+    "chapter_file": "chapter-027.md",
+    "line": 145,
+    "extracted_file": "src\\代码清单27-6_ 用户卡片组件.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单27-7: 用户卡片渲染测试",
+    "lang": "tsx",
+    "chapter_file": "chapter-027.md",
+    "line": 168,
+    "extracted_file": "src\\代码清单27-7_ 用户卡片渲染测试.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单27-8: 登录状态显示组件",
+    "lang": "tsx",
+    "chapter_file": "chapter-027.md",
+    "line": 214,
+    "extracted_file": "src\\代码清单27-8_ 登录状态显示组件.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单27-9: 条件渲染测试",
+    "lang": "tsx",
+    "chapter_file": "chapter-027.md",
+    "line": 231,
+    "extracted_file": "src\\代码清单27-9_ 条件渲染测试.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单27-10: 计数器组件",
+    "lang": "tsx",
+    "chapter_file": "chapter-027.md",
+    "line": 266,
+    "extracted_file": "src\\代码清单27-10_ 计数器组件.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单27-11: 计数器交互测试",
+    "lang": "tsx",
+    "chapter_file": "chapter-027.md",
+    "line": 290,
+    "extracted_file": "src\\代码清单27-11_ 计数器交互测试.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单27-12: 用 user-event 测试表单输入",
+    "lang": "tsx",
+    "chapter_file": "chapter-027.md",
+    "line": 341,
+    "extracted_file": "src\\代码清单27-12_ 用 user-event 测试表单输入.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单27-13: 异步用户列表组件",
+    "lang": "tsx",
+    "chapter_file": "chapter-027.md",
+    "line": 380,
+    "extracted_file": "src\\代码清单27-13_ 异步用户列表组件.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单27-14: 异步组件测试",
+    "lang": "tsx",
+    "chapter_file": "chapter-027.md",
+    "line": 422,
+    "extracted_file": "src\\代码清单27-14_ 异步组件测试.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单27-15: 测试自定义 Hook",
+    "lang": "tsx",
+    "chapter_file": "chapter-027.md",
+    "line": 475,
+    "extracted_file": "src\\代码清单27-15_ 测试自定义 Hook.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单27-16: Zustand store 测试",
+    "lang": "ts",
+    "chapter_file": "chapter-027.md",
+    "line": 520,
+    "extracted_file": "src\\代码清单27-16_ Zustand store 测试.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单28-1: useCounter Hook",
+    "lang": "ts",
+    "chapter_file": "chapter-028.md",
+    "line": 25,
+    "extracted_file": "src\\代码清单28-1_ useCounter Hook.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单28-2: renderHook 测试 useCounter",
+    "lang": "ts",
+    "chapter_file": "chapter-028.md",
+    "line": 49,
+    "extracted_file": "src\\代码清单28-2_ renderHook 测试 useCounter.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单28-3: 用 rerender 测试参数变化",
+    "lang": "ts",
+    "chapter_file": "chapter-028.md",
+    "line": 114,
+    "extracted_file": "src\\代码清单28-3_ 用 rerender 测试参数变化.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单28-4: useFetch Hook 实现",
+    "lang": "ts",
+    "chapter_file": "chapter-028.md",
+    "line": 155,
+    "extracted_file": "src\\代码清单28-4_ useFetch Hook 实现.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单28-5: 用 vi.fn mock fetch 测试 useFetch",
+    "lang": "ts",
+    "chapter_file": "chapter-028.md",
+    "line": 204,
+    "extracted_file": "src\\代码清单28-5_ 用 vi.fn mock fetch 测试 useFetch.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单28-6: 带异步操作的 Zustand store",
+    "lang": "ts",
+    "chapter_file": "chapter-028.md",
+    "line": 328,
+    "extracted_file": "src\\代码清单28-6_ 带异步操作的 Zustand store.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单28-7: 异步 Zustand store 测试",
+    "lang": "ts",
+    "chapter_file": "chapter-028.md",
+    "line": 373,
+    "extracted_file": "src\\代码清单28-7_ 异步 Zustand store 测试.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单28-8: 商品管理相关组件",
+    "lang": "tsx",
+    "chapter_file": "chapter-028.md",
+    "line": 472,
+    "extracted_file": "src\\代码清单28-8_ 商品管理相关组件.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单28-9: 商品管理集成测试",
+    "lang": "tsx",
+    "chapter_file": "chapter-028.md",
+    "line": 569,
+    "extracted_file": "src\\代码清单28-9_ 商品管理集成测试.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单28-10: 全局状态集成测试",
+    "lang": "tsx",
+    "chapter_file": "chapter-028.md",
+    "line": 637,
+    "extracted_file": "src\\代码清单28-10_ 全局状态集成测试.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单28-11: 商品搜索 API 模块",
+    "lang": "ts",
+    "chapter_file": "chapter-028.md",
+    "line": 701,
+    "extracted_file": "src\\代码清单28-11_ 商品搜索 API 模块.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单28-12: 商品搜索组件",
+    "lang": "tsx",
+    "chapter_file": "chapter-028.md",
+    "line": 714,
+    "extracted_file": "src\\代码清单28-12_ 商品搜索组件.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单28-13: 用 vi.mock 测试搜索组件",
+    "lang": "tsx",
+    "chapter_file": "chapter-028.md",
+    "line": 764,
+    "extracted_file": "src\\代码清单28-13_ 用 vi.mock 测试搜索组件.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单29-1: 传统客户端数据获取方式",
+    "lang": "tsx",
+    "chapter_file": "chapter-029.md",
+    "line": 19,
+    "extracted_file": "src\\代码清单29-1_ 传统客户端数据获取方式.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单29-2: Server Component 直接访问数据库",
+    "lang": "tsx",
+    "chapter_file": "chapter-029.md",
+    "line": 69,
+    "extracted_file": "src\\代码清单29-2_ Server Component 直接访问数据库.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单29-3: Server Component 中错误使用 useState",
+    "lang": "tsx",
+    "chapter_file": "chapter-029.md",
+    "line": 157,
+    "extracted_file": "src\\代码清单29-3_ Server Component 中错误使用 useState.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单29-4: 用 'use client' 标记 Client Component",
+    "lang": "tsx",
+    "chapter_file": "chapter-029.md",
+    "line": 201,
+    "extracted_file": "src\\代码清单29-4_ 用 'use client' 标记 Client Component.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单29-5: Server/Client 混合组件树——页面入口",
+    "lang": "tsx",
+    "chapter_file": "chapter-029.md",
+    "line": 306,
+    "extracted_file": "src\\代码清单29-5_ Server_Client 混合组件树——页面入口.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单29-6: SearchBar Client Component",
+    "lang": "tsx",
+    "chapter_file": "chapter-029.md",
+    "line": 340,
+    "extracted_file": "src\\代码清单29-6_ SearchBar Client Component.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单29-7: Server 向 Client 传递可序列化数据",
+    "lang": "tsx",
+    "chapter_file": "chapter-029.md",
+    "line": 368,
+    "extracted_file": "src\\代码清单29-7_ Server 向 Client 传递可序列化数据.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单29-8: Server Component 中渲染 Client Component",
+    "lang": "tsx",
+    "chapter_file": "chapter-029.md",
+    "line": 406,
+    "extracted_file": "src\\代码清单29-8_ Server Component 中渲染 Client Component.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单29-9: 避免传递不可序列化的数据",
+    "lang": "tsx",
+    "chapter_file": "chapter-029.md",
+    "line": 443,
+    "extracted_file": "src\\代码清单29-9_ 避免传递不可序列化的数据.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单29-10: Server/Client 协作完整示例——页面入口",
+    "lang": "tsx",
+    "chapter_file": "chapter-029.md",
+    "line": 458,
+    "extracted_file": "src\\代码清单29-10_ Server_Client 协作完整示例——页面入口.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单29-11: Server/Client 协作完整示例——Client 组件",
+    "lang": "tsx",
+    "chapter_file": "chapter-029.md",
+    "line": 487,
+    "extracted_file": "src\\代码清单29-11_ Server_Client 协作完整示例——Client 组件.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单30-1: CSR 返回的空 HTML 壳",
+    "lang": "html",
+    "chapter_file": "chapter-030.md",
+    "line": 17,
+    "extracted_file": "src\\代码清单30-1_ CSR 返回的空 HTML 壳.html",
+    "source": null
+  },
+  {
+    "title": "代码清单30-2: SSR 页面：实时获取用户列表",
+    "lang": "tsx",
+    "chapter_file": "chapter-030.md",
+    "line": 113,
+    "extracted_file": "src\\代码清单30-2_ SSR 页面：实时获取用户列表.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单30-3: SSG 页面：构建时预渲染用户详情",
+    "lang": "tsx",
+    "chapter_file": "chapter-030.md",
+    "line": 162,
+    "extracted_file": "src\\代码清单30-3_ SSG 页面：构建时预渲染用户详情.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单30-4: ISR 页面：定时更新商品详情",
+    "lang": "tsx",
+    "chapter_file": "chapter-030.md",
+    "line": 217,
+    "extracted_file": "src\\代码清单30-4_ ISR 页面：定时更新商品详情.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单30-5: CSR 页面：纯客户端交互仪表盘",
+    "lang": "tsx",
+    "chapter_file": "chapter-030.md",
+    "line": 272,
+    "extracted_file": "src\\代码清单30-5_ CSR 页面：纯客户端交互仪表盘.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单30-6: Server Component 中的请求去重",
+    "lang": "tsx",
+    "chapter_file": "chapter-030.md",
+    "line": 337,
+    "extracted_file": "src\\代码清单30-6_ Server Component 中的请求去重.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单30-7: 同一页面混合缓存策略",
+    "lang": "tsx",
+    "chapter_file": "chapter-030.md",
+    "line": 371,
+    "extracted_file": "src\\代码清单30-7_ 同一页面混合缓存策略.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单30-8: 混合渲染策略的应用结构",
+    "lang": "tsx",
+    "chapter_file": "chapter-030.md",
+    "line": 446,
+    "extracted_file": "src\\代码清单30-8_ 混合渲染策略的应用结构.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单30-9: 在 Server Component 中误用 useState 的报错",
+    "lang": "tsx",
+    "chapter_file": "chapter-030.md",
+    "line": 513,
+    "extracted_file": "src\\代码清单30-9_ 在 Server Component 中误用 useState 的报错.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单30-10: 第一个 Server Action",
+    "lang": "tsx",
+    "chapter_file": "chapter-030.md",
+    "line": 604,
+    "extracted_file": "src\\代码清单30-10_ 第一个 Server Action.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单30-11: 在 Server Component 中调用 Server Action",
+    "lang": "tsx",
+    "chapter_file": "chapter-030.md",
+    "line": 619,
+    "extracted_file": "src\\代码清单30-11_ 在 Server Component 中调用 Server Action.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单30-12: 渐进增强——表单在 JS 禁用时仍可工作",
+    "lang": "tsx",
+    "chapter_file": "chapter-030.md",
+    "line": 633,
+    "extracted_file": "src\\代码清单30-12_ 渐进增强——表单在 JS 禁用时仍可工作.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单30-13: useActionState + Server Action",
+    "lang": "tsx",
+    "chapter_file": "chapter-030.md",
+    "line": 648,
+    "extracted_file": "src\\代码清单30-13_ useActionState + Server Action.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单31-1: Vite 生产构建配置",
+    "lang": "typescript",
+    "chapter_file": "chapter-031.md",
+    "line": 48,
+    "extracted_file": "src\\代码清单31-1_ Vite 生产构建配置.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单31-2: 环境变量文件",
+    "lang": "text",
+    "chapter_file": "chapter-031.md",
+    "line": 129,
+    "extracted_file": "src\\代码清单31-2_ 环境变量文件.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单31-3: 在代码中读取环境变量",
+    "lang": "typescript",
+    "chapter_file": "chapter-031.md",
+    "line": 149,
+    "extracted_file": "src\\代码清单31-3_ 在代码中读取环境变量.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单31-4: 环境变量 TypeScript 类型声明",
+    "lang": "typescript",
+    "chapter_file": "chapter-031.md",
+    "line": 163,
+    "extracted_file": "src\\代码清单31-4_ 环境变量 TypeScript 类型声明.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单31-5: Vercel 部署配置",
+    "lang": "json",
+    "chapter_file": "chapter-031.md",
+    "line": 196,
+    "extracted_file": "src\\代码清单31-5_ Vercel 部署配置.json",
+    "source": null
+  },
+  {
+    "title": "代码清单31-6: Nginx 静态部署配置",
+    "lang": "nginx",
+    "chapter_file": "chapter-031.md",
+    "line": 237,
+    "extracted_file": "src\\代码清单31-6_ Nginx 静态部署配置.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单32-1: Axios 实例封装——拦截器与错误处理",
+    "lang": "typescript",
+    "chapter_file": "chapter-032.md",
+    "line": 23,
+    "extracted_file": "src\\代码清单32-1_ Axios 实例封装——拦截器与错误处理.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单32-2: 跨域报错反例——直接请求不同端口的后端",
+    "lang": "typescript",
+    "chapter_file": "chapter-032.md",
+    "line": 108,
+    "extracted_file": "src\\代码清单32-2_ 跨域报错反例——直接请求不同端口的后端.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单32-3: Vite 代理配置解决开发环境跨域",
+    "lang": "typescript",
+    "chapter_file": "chapter-032.md",
+    "line": 126,
+    "extracted_file": "src\\代码清单32-3_ Vite 代理配置解决开发环境跨域.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单32-4: 认证 API 模块——登录与 Token 管理",
+    "lang": "typescript",
+    "chapter_file": "chapter-032.md",
+    "line": 182,
+    "extracted_file": "src\\代码清单32-4_ 认证 API 模块——登录与 Token 管理.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单32-5: Token 刷新逻辑——401 时自动续期",
+    "lang": "typescript",
+    "chapter_file": "chapter-032.md",
+    "line": 258,
+    "extracted_file": "src\\代码清单32-5_ Token 刷新逻辑——401 时自动续期.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单32-6: 修改后的 401 拦截逻辑（替换代码清单32-1 中的对应部分）",
+    "lang": "typescript",
+    "chapter_file": "chapter-032.md",
+    "line": 332,
+    "extracted_file": "src\\代码清单32-6_ 修改后的 401 拦截逻辑（替换代码清单32-1 中的对应部分）.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单32-7: 用户 API 模块——按业务拆分",
+    "lang": "typescript",
+    "chapter_file": "chapter-032.md",
+    "line": 359,
+    "extracted_file": "src\\代码清单32-7_ 用户 API 模块——按业务拆分.ts",
+    "source": null
+  },
+  {
+    "title": "代码清单32-8: 用户管理 CRUD 完整页面",
+    "lang": "tsx",
+    "chapter_file": "chapter-032.md",
+    "line": 431,
+    "extracted_file": "src\\代码清单32-8_ 用户管理 CRUD 完整页面.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单33-1: React 18 中使用 forwardRef 传递 ref",
+    "lang": "tsx",
+    "chapter_file": "chapter-033.md",
+    "line": 17,
+    "extracted_file": "src\\代码清单33-1_ React 18 中使用 forwardRef 传递 ref.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单33-2: React 19 中 ref 作为普通 prop",
+    "lang": "tsx",
+    "chapter_file": "chapter-033.md",
+    "line": 42,
+    "extracted_file": "src\\代码清单33-2_ React 19 中 ref 作为普通 prop.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单33-3: hydrate 变更对照",
+    "lang": "tsx",
+    "chapter_file": "chapter-033.md",
+    "line": 71,
+    "extracted_file": "src\\代码清单33-3_ hydrate 变更对照.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单33-4: 升级 React 19 核心依赖",
+    "lang": "bash",
+    "chapter_file": "chapter-033.md",
+    "line": 127,
+    "extracted_file": "src\\代码清单33-4_ 升级 React 19 核心依赖.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单33-5: 迁移验证清单",
+    "lang": "bash",
+    "chapter_file": "chapter-033.md",
+    "line": 203,
+    "extracted_file": "src\\代码清单33-5_ 迁移验证清单.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单33-6: 第三方库类型补丁",
+    "lang": "tsx",
+    "chapter_file": "chapter-033.md",
+    "line": 230,
+    "extracted_file": "src\\代码清单33-6_ 第三方库类型补丁.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单34-1: 项目初始化与依赖安装",
+    "lang": "bash",
+    "chapter_file": "chapter-034.md",
+    "line": 61,
+    "extracted_file": "src\\代码清单34-1_ 项目初始化与依赖安装.sh",
+    "source": null
+  },
+  {
+    "title": "代码清单34-2: 路由表配置",
+    "lang": "tsx",
+    "chapter_file": "chapter-034.md",
+    "line": 143,
+    "extracted_file": "src\\代码清单34-2_ 路由表配置.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单34-3: 路由守卫组件",
+    "lang": "tsx",
+    "chapter_file": "chapter-034.md",
+    "line": 229,
+    "extracted_file": "src\\代码清单34-3_ 路由守卫组件.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单34-4: 三层组件示例",
+    "lang": "tsx",
+    "chapter_file": "chapter-034.md",
+    "line": 258,
+    "extracted_file": "src\\代码清单34-4_ 三层组件示例.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单34-5: API 客户端封装",
+    "lang": "tsx",
+    "chapter_file": "chapter-034.md",
+    "line": 346,
+    "extracted_file": "src\\代码清单34-5_ API 客户端封装.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单34-6: 样品接口模块",
+    "lang": "tsx",
+    "chapter_file": "chapter-034.md",
+    "line": 440,
+    "extracted_file": "src\\代码清单34-6_ 样品接口模块.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单35-1: apiClient 的请求/响应拦截器",
+    "lang": "tsx",
+    "chapter_file": "chapter-035.md",
+    "line": 48,
+    "extracted_file": "src\\代码清单35-1_ apiClient 的请求_响应拦截器.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单35-2: authStore 完整实现",
+    "lang": "tsx",
+    "chapter_file": "chapter-035.md",
+    "line": 112,
+    "extracted_file": "src\\代码清单35-2_ authStore 完整实现.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单35-3: 登录页面组件",
+    "lang": "tsx",
+    "chapter_file": "chapter-035.md",
+    "line": 200,
+    "extracted_file": "src\\代码清单35-3_ 登录页面组件.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单35-4: MSW mock 登录 handler",
+    "lang": "tsx",
+    "chapter_file": "chapter-035.md",
+    "line": 299,
+    "extracted_file": "src\\代码清单35-4_ MSW mock 登录 handler.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单35-5: 路由守卫组件",
+    "lang": "tsx",
+    "chapter_file": "chapter-035.md",
+    "line": 354,
+    "extracted_file": "src\\代码清单35-5_ 路由守卫组件.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单35-6: 完整路由表",
+    "lang": "tsx",
+    "chapter_file": "chapter-035.md",
+    "line": 408,
+    "extracted_file": "src\\代码清单35-6_ 完整路由表.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单35-7: usePermission Hook",
+    "lang": "tsx",
+    "chapter_file": "chapter-035.md",
+    "line": 509,
+    "extracted_file": "src\\代码清单35-7_ usePermission Hook.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单35-8: HasPermission 权限渲染组件",
+    "lang": "tsx",
+    "chapter_file": "chapter-035.md",
+    "line": 537,
+    "extracted_file": "src\\代码清单35-8_ HasPermission 权限渲染组件.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单36-1: 核心业务实体类型",
+    "lang": "tsx",
+    "chapter_file": "chapter-036.md",
+    "line": 32,
+    "extracted_file": "src\\代码清单36-1_ 核心业务实体类型.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单36-2: 合同表单",
+    "lang": "tsx",
+    "chapter_file": "chapter-036.md",
+    "line": 143,
+    "extracted_file": "src\\代码清单36-2_ 合同表单.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单36-3: 合同 Store",
+    "lang": "tsx",
+    "chapter_file": "chapter-036.md",
+    "line": 287,
+    "extracted_file": "src\\代码清单36-3_ 合同 Store.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单36-4: 接样单 Store",
+    "lang": "tsx",
+    "chapter_file": "chapter-036.md",
+    "line": 331,
+    "extracted_file": "src\\代码清单36-4_ 接样单 Store.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单36-5: 接样单列表页",
+    "lang": "tsx",
+    "chapter_file": "chapter-036.md",
+    "line": 397,
+    "extracted_file": "src\\代码清单36-5_ 接样单列表页.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单36-6: 样品表单 v2",
+    "lang": "tsx",
+    "chapter_file": "chapter-036.md",
+    "line": 455,
+    "extracted_file": "src\\代码清单36-6_ 样品表单 v2.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单36-7: 检测参数管理",
+    "lang": "tsx",
+    "chapter_file": "chapter-036.md",
+    "line": 578,
+    "extracted_file": "src\\代码清单36-7_ 检测参数管理.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单36-8: 技术要求列表",
+    "lang": "tsx",
+    "chapter_file": "chapter-036.md",
+    "line": 668,
+    "extracted_file": "src\\代码清单36-8_ 技术要求列表.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单37-1: 流程类型定义（基于 v1.3-004 源码）",
+    "lang": "tsx",
+    "chapter_file": "chapter-037.md",
+    "line": 27,
+    "extracted_file": "src\\代码清单37-1_ 流程类型定义（基于 v1.3-004 源码）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单37-2: 状态机引擎（msw/db.ts）",
+    "lang": "tsx",
+    "chapter_file": "chapter-037.md",
+    "line": 117,
+    "extracted_file": "src\\代码清单37-2_ 状态机引擎（msw_db.ts）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单37-3: 批量操作 API（receiptStore.ts）",
+    "lang": "tsx",
+    "chapter_file": "chapter-037.md",
+    "line": 208,
+    "extracted_file": "src\\代码清单37-3_ 批量操作 API（receiptStore.ts）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单37-4: receiptStore 的 flowAction 接口",
+    "lang": "tsx",
+    "chapter_file": "chapter-037.md",
+    "line": 239,
+    "extracted_file": "src\\代码清单37-4_ receiptStore 的 flowAction 接口.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单37-5: FlowStagePage 组件签名",
+    "lang": "tsx",
+    "chapter_file": "chapter-037.md",
+    "line": 275,
+    "extracted_file": "src\\代码清单37-5_ FlowStagePage 组件签名.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单37-6: 阶段导航逻辑",
+    "lang": "tsx",
+    "chapter_file": "chapter-037.md",
+    "line": 303,
+    "extracted_file": "src\\代码清单37-6_ 阶段导航逻辑.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单37-7: 批量操作栏",
+    "lang": "tsx",
+    "chapter_file": "chapter-037.md",
+    "line": 320,
+    "extracted_file": "src\\代码清单37-7_ 批量操作栏.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单37-8: runFlow 实现",
+    "lang": "tsx",
+    "chapter_file": "chapter-037.md",
+    "line": 351,
+    "extracted_file": "src\\代码清单37-8_ runFlow 实现.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单37-9: 可撤回区块的数据获取",
+    "lang": "tsx",
+    "chapter_file": "chapter-037.md",
+    "line": 387,
+    "extracted_file": "src\\代码清单37-9_ 可撤回区块的数据获取.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单37-10: 可撤回区块 UI",
+    "lang": "tsx",
+    "chapter_file": "chapter-037.md",
+    "line": 412,
+    "extracted_file": "src\\代码清单37-10_ 可撤回区块 UI.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单37-11: 接样单结论同步",
+    "lang": "tsx",
+    "chapter_file": "chapter-037.md",
+    "line": 475,
+    "extracted_file": "src\\代码清单37-11_ 接样单结论同步.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单37-12: 阶段过滤查询",
+    "lang": "tsx",
+    "chapter_file": "chapter-037.md",
+    "line": 509,
+    "extracted_file": "src\\代码清单37-12_ 阶段过滤查询.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单38-1: Vitest 配置",
+    "lang": "tsx",
+    "chapter_file": "chapter-038.md",
+    "line": 39,
+    "extracted_file": "src\\代码清单38-1_ Vitest 配置.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单38-2: 测试 setup 文件",
+    "lang": "tsx",
+    "chapter_file": "chapter-038.md",
+    "line": 88,
+    "extracted_file": "src\\代码清单38-2_ 测试 setup 文件.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单38-3: 流程引擎 Reducer 测试",
+    "lang": "tsx",
+    "chapter_file": "chapter-038.md",
+    "line": 136,
+    "extracted_file": "src\\代码清单38-3_ 流程引擎 Reducer 测试.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单38-4: useFetch Hook 测试",
+    "lang": "tsx",
+    "chapter_file": "chapter-038.md",
+    "line": 288,
+    "extracted_file": "src\\代码清单38-4_ useFetch Hook 测试.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单38-5: 构建相关脚本",
+    "lang": "tsx",
+    "chapter_file": "chapter-038.md",
+    "line": 447,
+    "extracted_file": "src\\代码清单38-5_ 构建相关脚本.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单38-7: 多阶段构建 Dockerfile",
+    "lang": "tsx",
+    "chapter_file": "chapter-038.md",
+    "line": 494,
+    "extracted_file": "src\\代码清单38-7_ 多阶段构建 Dockerfile.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单38-6: Nginx SPA 配置",
+    "lang": "tsx",
+    "chapter_file": "chapter-038.md",
+    "line": 535,
+    "extracted_file": "src\\代码清单38-6_ Nginx SPA 配置.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单38-8: CI/CD 工作流",
+    "lang": "tsx",
+    "chapter_file": "chapter-038.md",
+    "line": 606,
+    "extracted_file": "src\\代码清单38-8_ CI_CD 工作流.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单39-1: 租户配置类型定义",
+    "lang": "tsx",
+    "chapter_file": "chapter-039.md",
+    "line": 52,
+    "extracted_file": "src\\代码清单39-1_ 租户配置类型定义.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单39-2: 多租户路由配置",
+    "lang": "tsx",
+    "chapter_file": "chapter-039.md",
+    "line": 105,
+    "extracted_file": "src\\代码清单39-2_ 多租户路由配置.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单39-3: TenantContext 与 TenantProvider",
+    "lang": "tsx",
+    "chapter_file": "chapter-039.md",
+    "line": 151,
+    "extracted_file": "src\\代码清单39-3_ TenantContext 与 TenantProvider.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单39-4: TenantLayout 实现",
+    "lang": "tsx",
+    "chapter_file": "chapter-039.md",
+    "line": 195,
+    "extracted_file": "src\\代码清单39-4_ TenantLayout 实现.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单39-5: 租户级 Store 设计",
+    "lang": "tsx",
+    "chapter_file": "chapter-039.md",
+    "line": 280,
+    "extracted_file": "src\\代码清单39-5_ 租户级 Store 设计.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单39-6: 租户主题系统",
+    "lang": "tsx",
+    "chapter_file": "chapter-039.md",
+    "line": 376,
+    "extracted_file": "src\\代码清单39-6_ 租户主题系统.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单39-7: 在组件中消费租户主题变量",
+    "lang": "tsx",
+    "chapter_file": "chapter-039.md",
+    "line": 412,
+    "extracted_file": "src\\代码清单39-7_ 在组件中消费租户主题变量.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单39-8: 租户切换器组件",
+    "lang": "tsx",
+    "chapter_file": "chapter-039.md",
+    "line": 462,
+    "extracted_file": "src\\代码清单39-8_ 租户切换器组件.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单40-1: SSO 认证跳转与 state 生成",
+    "lang": "tsx",
+    "chapter_file": "chapter-040.md",
+    "line": 35,
+    "extracted_file": "src\\代码清单40-1_ SSO 认证跳转与 state 生成.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单40-1a: state 编码思路（仅演示 Unicode/Base64，非仓库实现）",
+    "lang": "tsx",
+    "chapter_file": "chapter-040.md",
+    "line": 88,
+    "extracted_file": "src\\代码清单40-1a_ state 编码思路（仅演示 Unicode_Base64，非仓库实现）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单40-2: SSO 回调页面组件",
+    "lang": "tsx",
+    "chapter_file": "chapter-040.md",
+    "line": 113,
+    "extracted_file": "src\\代码清单40-2_ SSO 回调页面组件.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单40-3: SaaS 统一认证 AuthStore",
+    "lang": "tsx",
+    "chapter_file": "chapter-040.md",
+    "line": 185,
+    "extracted_file": "src\\代码清单40-3_ SaaS 统一认证 AuthStore.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单40-4: OAuth2.0 第三方登录类型与配置",
+    "lang": "tsx",
+    "chapter_file": "chapter-040.md",
+    "line": 315,
+    "extracted_file": "src\\代码清单40-4_ OAuth2.0 第三方登录类型与配置.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单40-5: OAuth2.0 登录跳转与回调 API",
+    "lang": "tsx",
+    "chapter_file": "chapter-040.md",
+    "line": 368,
+    "extracted_file": "src\\代码清单40-5_ OAuth2.0 登录跳转与回调 API.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单40-6: 第三方登录按钮组件",
+    "lang": "tsx",
+    "chapter_file": "chapter-040.md",
+    "line": 441,
+    "extracted_file": "src\\代码清单40-6_ 第三方登录按钮组件.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单40-7: RBAC 权限 Store",
+    "lang": "tsx",
+    "chapter_file": "chapter-040.md",
+    "line": 522,
+    "extracted_file": "src\\代码清单40-7_ RBAC 权限 Store.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单40-8: 应用启动时初始化权限（组件层触发 fetchPermissions）",
+    "lang": "tsx",
+    "chapter_file": "chapter-040.md",
+    "line": 595,
+    "extracted_file": "src\\代码清单40-8_ 应用启动时初始化权限（组件层触发 fetchPermissions）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单40-9: PermissionGuard 权限守卫组件",
+    "lang": "tsx",
+    "chapter_file": "chapter-040.md",
+    "line": 645,
+    "extracted_file": "src\\代码清单40-9_ PermissionGuard 权限守卫组件.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单41-1: 组织架构树类型定义与递归组件",
+    "lang": "tsx",
+    "chapter_file": "chapter-041.md",
+    "line": 19,
+    "extracted_file": "src\\代码清单41-1_ 组织架构树类型定义与递归组件.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单41-2: 用户管理页面组件",
+    "lang": "tsx",
+    "chapter_file": "chapter-041.md",
+    "line": 165,
+    "extracted_file": "src\\代码清单41-2_ 用户管理页面组件.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单41-3: 审计日志类型定义与列表组件",
+    "lang": "tsx",
+    "chapter_file": "chapter-041.md",
+    "line": 410,
+    "extracted_file": "src\\代码清单41-3_ 审计日志类型定义与列表组件.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单41-4: 审计日志列表页面组件",
+    "lang": "tsx",
+    "chapter_file": "chapter-041.md",
+    "line": 470,
+    "extracted_file": "src\\代码清单41-4_ 审计日志列表页面组件.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单41-5: 虚拟滚动列表组件",
+    "lang": "tsx",
+    "chapter_file": "chapter-041.md",
+    "line": 690,
+    "extracted_file": "src\\代码清单41-5_ 虚拟滚动列表组件.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单42-1: 前端 Dockerfile 与 Nginx 配置",
+    "lang": "dockerfile",
+    "chapter_file": "chapter-042.md",
+    "line": 19,
+    "extracted_file": "src\\代码清单42-1_ 前端 Dockerfile 与 Nginx 配置.dockerfile",
+    "source": null
+  },
+  {
+    "title": "代码清单42-2: Nginx 全栈反向代理配置",
+    "lang": "nginx",
+    "chapter_file": "chapter-042.md",
+    "line": 49,
+    "extracted_file": "src\\代码清单42-2_ Nginx 全栈反向代理配置.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单42-3: Docker Compose 全栈编排配置",
+    "lang": "yaml",
+    "chapter_file": "chapter-042.md",
+    "line": 103,
+    "extracted_file": "src\\代码清单42-3_ Docker Compose 全栈编排配置.yml",
+    "source": null
+  },
+  {
+    "title": "代码清单42-4: Sentry 错误监控初始化（仓库 v1.2-001 真实实现）",
+    "lang": "tsx",
+    "chapter_file": "chapter-042.md",
+    "line": 174,
+    "extracted_file": "src\\代码清单42-4_ Sentry 错误监控初始化（仓库 v1.2-001 真实实现）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单42-4a: 监控聚合入口与 main.tsx 接入",
+    "lang": "tsx",
+    "chapter_file": "chapter-042.md",
+    "line": 225,
+    "extracted_file": "src\\代码清单42-4a_ 监控聚合入口与 main.tsx 接入.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单42-4b: beforeSend 富化错误事件（教学演示，非仓库现有实现）",
+    "lang": "tsx",
+    "chapter_file": "chapter-042.md",
+    "line": 254,
+    "extracted_file": "src\\代码清单42-4b_ beforeSend 富化错误事件（教学演示，非仓库现有实现）.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单42-4c: 生产级 ErrorBoundary 配置",
+    "lang": "tsx",
+    "chapter_file": "chapter-042.md",
+    "line": 307,
+    "extracted_file": "src\\代码清单42-4c_ 生产级 ErrorBoundary 配置.txt",
+    "source": null
+  },
+  {
+    "title": "代码清单42-5: Web Vitals 性能监控（仓库 v1.2-001 真实实现）",
+    "lang": "tsx",
+    "chapter_file": "chapter-042.md",
+    "line": 362,
+    "extracted_file": "src\\代码清单42-5_ Web Vitals 性能监控（仓库 v1.2-001 真实实现）.txt",
+    "source": null
+  }
+]

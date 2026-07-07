@@ -1,0 +1,94 @@
+// src/types/api.ts（节选）
+// source="code/lab-management-system/src/types/api.ts"
+
+/** 合同状态 */
+export type ContractStatus = 'active' | 'archived'
+
+/** 合同 */
+export interface Contract {
+  id: string
+  contractCode: string        // 合同编号（业务主键）
+  clientUnit: string          // 委托单位
+  projectName: string         // 工程名称
+  projectLocation?: string    // 工程地点
+  constructionUnit: string    // 施工单位
+  witnessUnit: string         // 见证单位
+  witness: string             // 见证人
+  witnessPhone?: string       // 见证人电话
+  contactPerson?: string      // 联系人
+  contactPhone?: string       // 联系电话
+  entrustedDate?: string      // 合同日期
+  status: ContractStatus
+  createdAt: string
+  updatedAt: string
+}
+
+/** 接样单流程阶段 */
+export type FlowStage =
+  | 'receiving'          // 接样
+  | 'task_assignment'    // 任务安排
+  | 'data_entry'         // 数据录入
+  | 'review'             // 审核
+  | 'approval'           // 批准
+  | 'issuance'           // 发放
+  | 'archived'           // 归档
+
+/** 接样单（含报告字段，与 report 表合并） */
+export interface SampleReceipt {
+  id: string
+  contractId: string           // 所属合同
+  receiptCode: string          // 接样单编号
+  categoryCode: string         // 报告类别——决定 Sample 扩展字段、报告模板、汇总口径
+  receivedDate: string
+  receivedBy: string
+  sampleSource: string         // "施工送检" | "现场抽样" | "监督抽查"
+  testCategory: string         // "委托检验" | "见证取样" | "监督抽查"
+  testEnvironment?: string
+  mainEquipment?: string
+  remark?: string
+  // ----- 流程管线 -----
+  flowStatus: FlowStage        // 当前流程阶段
+  flowHistory: FlowHistoryEntry[]  // 完整流转记录
+  /** 最近一次提交的操作人（撤回权限校验：仅提交人可撤回） */
+  lastSubmittedBy: string | null
+  /** 任务安排：检测人员 / 计划检测日期 */
+  assigneeId?: string
+  assigneeName?: string
+  plannedTestDate?: string
+  // ----- 合并自报告表 -----
+  reportCode?: string
+  reportDate?: string
+  conclusion?: string
+  result?: 'pass' | 'fail' | ''
+  issuedAt?: string | null
+  createdAt: string
+  updatedAt: string
+}
+
+/** 样品（归属接样单 receiptId；合同经接样单间接得到） */
+export interface Sample {
+  id: string
+  receiptId: string
+  sampleCode: string           // 样品编号（创建后不可变更）
+  sampleName?: string
+  /** 型号：热轧带肋 / P·O 42.5 / C30 / 中砂 / 直螺纹套筒 / 闪光对焊 */
+  model?: string
+  /** 规格（尺寸/粒径/直径）：Φ22 / 150×150×150mm / 5-25mm；无尺寸的类别留空 */
+  specification?: string
+  /** 等级：接头Ⅰ/Ⅱ/Ⅲ级、砂石Ⅰ/Ⅱ/Ⅲ类；型号已含等级的类别留空 */
+  grade?: string
+  /** 牌号：HRB400 等 */
+  brand?: string
+  /** 生产厂家 */
+  manufacturer?: string
+  /** 结构部位 */
+  structuralPart?: string
+  /** 代表数量 */
+  representQuantity?: string
+  sampleQuantity?: string
+  /** 按报告类别 extFields 定义的扩展属性 */
+  ext: Record<string, string>
+  remark?: string
+  createdAt: string
+  updatedAt: string
+}

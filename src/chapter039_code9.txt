@@ -1,3 +1,0 @@
-<button className="bg-tenant-primary hover:bg-tenant-primary-hover text-white">
-  保存
-</button>

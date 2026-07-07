@@ -1,3 +1,0 @@
-const memoizedCallback = useCallback(() => {
-  // 函数体
-}, [dependencies]);

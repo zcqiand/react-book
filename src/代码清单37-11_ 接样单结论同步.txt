@@ -1,0 +1,25 @@
+// msw/db.ts 摘录
+// source="code/lab-management-system/msw/db.ts"
+
+/** 检测项变化后同步接样单整体结论 */
+export function syncReceiptResult(receiptId: string) {
+  const receipt = receiptTable.findById(receiptId);
+  if (!receipt) return;
+  const sampleIds = samplesOfReceipt(receiptId).map((s) => s.id);
+  const items = testItemTable.all().filter((i) => sampleIds.includes(i.sampleId));
+
+  if (items.length === 0) {
+    receiptTable.update(receiptId, { result: '', conclusion: '' } as never);
+    return;
+  }
+  const allPassed = items.every((i) => i.passed);
+  const failedCodes = [...new Set(items.filter((i) => !i.passed).map((i) => i.parameterCode))];
+  receiptTable.update(receiptId, {
+    result: allPassed ? 'pass' : 'fail',
+    conclusion: allPassed
+      ? '所检项目均符合相应标准的技术要求。'
+      : `以下检测项不符合技术要求：${failedCodes.join('、')}。`,
+    reportCode: receipt.reportCode ?? `R-${receipt.receiptCode}`,
+    reportDate: receipt.reportDate ?? new Date().toISOString().slice(0, 10),
+  } as never);
+}

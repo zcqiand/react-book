@@ -45,6 +45,10 @@ export async function handleTokenRefresh(): Promise<string> {
     );
 
     const newToken = response.data.accessToken;
+    //  安全提示：localStorage 可被同源 JS 读取，存在 XSS 攻击面。
+    // 企业级推荐：使用 httpOnly + Secure + SameSite=Strict Cookie
+    // 由后端 Set-Cookie 自动管理，前端无需手动存储。
+    // 本书示例用 localStorage 是为了演示完整流程，**生产环境强烈建议改用 httpOnly Cookie**。
     localStorage.setItem('access_token', newToken);
 
     processQueue(null, newToken);

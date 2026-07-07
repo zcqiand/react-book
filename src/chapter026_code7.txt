@@ -1,5 +1,0 @@
-dist/assets/HomePage-3a2b.js      0.45 kB │ gzip: 0.28 kB
-dist/assets/UserPage-7c1d.js      2.10 kB │ gzip: 1.02 kB
-dist/assets/AnalyticsPage-f9e4.js  198 kB │ gzip: 62 kB
-dist/assets/SettingsPage-b5a2.js   1.30 kB │ gzip: 0.65 kB
-dist/assets/index-a1b2.js          12 kB  │ gzip: 4.2 kB
