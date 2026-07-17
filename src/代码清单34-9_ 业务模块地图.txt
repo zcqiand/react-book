@@ -1,0 +1,11 @@
+M01 基础数据
+├── /login        → Login（JWT 登录）
+├── /org          → OrgInfoForm（机构信息维护）
+├── /roles        → RoleList（角色列表）
+├── /users        → UserList（用户列表）
+└── 路由守卫       → RequireAuth（router.tsx 根级 wrap）
+
+M02 合同         → /contracts → ContractList
+M03 业务流程     → /receipts  → ReceiptList
+M04 报告类别     → /categories → ReportCategoryList
+M05 汇总         → /dashboard → SummaryPage

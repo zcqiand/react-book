@@ -1,0 +1,5 @@
+/* src/index.css */
+@import "tailwindcss";
+
+/* ❶ 把 dark: 变体的触发条件改为「元素或其祖先具有 .dark 类」 */
+@custom-variant dark (&:where(.dark, .dark *));
