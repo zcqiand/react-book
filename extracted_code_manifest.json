@@ -131,7 +131,7 @@
     "title": "代码清单4-2: 反例——class导致报错及修复",
     "lang": "tsx",
     "chapter_file": "chapter-004.md",
-    "line": 55,
+    "line": 57,
     "extracted_file": "src\\代码清单4-2_ 反例——class导致报错及修复.tsx",
     "source": null
   },
@@ -139,7 +139,7 @@
     "title": "代码清单4-3（续）: 修复后的正确写法",
     "lang": "tsx",
     "chapter_file": "chapter-004.md",
-    "line": 73,
+    "line": 75,
     "extracted_file": "src\\代码清单4-3（续）_ 修复后的正确写法.tsx",
     "source": null
   },
@@ -147,7 +147,7 @@
     "title": "代码清单4-4: 最简函数组件",
     "lang": "tsx",
     "chapter_file": "chapter-004.md",
-    "line": 95,
+    "line": 97,
     "extracted_file": "src\\代码清单4-4_ 最简函数组件.tsx",
     "source": null
   },
@@ -155,7 +155,7 @@
     "title": "代码清单4-5: 多组件组合——Header/Content/Footer",
     "lang": "tsx",
     "chapter_file": "chapter-004.md",
-    "line": 114,
+    "line": 116,
     "extracted_file": "src\\代码清单4-5_ 多组件组合——Header_Content_Footer.tsx",
     "source": null
   },
@@ -163,7 +163,7 @@
     "title": "代码清单4-6: 花括号内的JavaScript表达式",
     "lang": "tsx",
     "chapter_file": "chapter-004.md",
-    "line": 160,
+    "line": 162,
     "extracted_file": "src\\代码清单4-6_ 花括号内的JavaScript表达式.tsx",
     "source": null
   },
@@ -171,7 +171,7 @@
     "title": "代码清单4-7: Fragment解决多根元素",
     "lang": "tsx",
     "chapter_file": "chapter-004.md",
-    "line": 188,
+    "line": 190,
     "extracted_file": "src\\代码清单4-7_ Fragment解决多根元素.tsx",
     "source": null
   },
@@ -571,7 +571,7 @@
     "title": "代码清单9-4: 用 map 渲染用户列表",
     "lang": "tsx",
     "chapter_file": "chapter-009.md",
-    "line": 162,
+    "line": 164,
     "extracted_file": "src\\代码清单9-4_ 用 map 渲染用户列表.tsx",
     "source": null
   },
@@ -579,7 +579,7 @@
     "title": "代码清单9-5: 反例——用 index 作为 key 导致 checkbox 状态错乱",
     "lang": "tsx",
     "chapter_file": "chapter-009.md",
-    "line": 223,
+    "line": 225,
     "extracted_file": "src\\代码清单9-5_ 反例——用 index 作为 key 导致 checkbox 状态错乱.tsx",
     "source": null
   },
@@ -587,7 +587,7 @@
     "title": "代码清单9-6: 用唯一 id 作为 key——正确做法",
     "lang": "tsx",
     "chapter_file": "chapter-009.md",
-    "line": 285,
+    "line": 287,
     "extracted_file": "src\\代码清单9-6_ 用唯一 id 作为 key——正确做法.tsx",
     "source": null
   },
@@ -595,7 +595,7 @@
     "title": "代码清单9-7: 组合示例——搜索过滤 + 空状态提示",
     "lang": "tsx",
     "chapter_file": "chapter-009.md",
-    "line": 346,
+    "line": 348,
     "extracted_file": "src\\代码清单9-7_ 组合示例——搜索过滤 + 空状态提示.tsx",
     "source": null
   },
@@ -603,7 +603,7 @@
     "title": "代码清单9-8: 反例——key 使用随机值导致性能问题",
     "lang": "tsx",
     "chapter_file": "chapter-009.md",
-    "line": 471,
+    "line": 473,
     "extracted_file": "src\\代码清单9-8_ 反例——key 使用随机值导致性能问题.tsx",
     "source": null
   },
@@ -611,7 +611,7 @@
     "title": "代码清单9-9: 反例——在 map 中修改原数组",
     "lang": "tsx",
     "chapter_file": "chapter-009.md",
-    "line": 495,
+    "line": 497,
     "extracted_file": "src\\代码清单9-9_ 反例——在 map 中修改原数组.tsx",
     "source": null
   },
@@ -619,7 +619,7 @@
     "title": "代码清单9-10: 正例——返回新数组，不修改原数组",
     "lang": "tsx",
     "chapter_file": "chapter-009.md",
-    "line": 513,
+    "line": 515,
     "extracted_file": "src\\代码清单9-10_ 正例——返回新数组，不修改原数组.tsx",
     "source": null
   },
@@ -627,7 +627,7 @@
     "title": "代码清单9-11: 任务管理组件——综合练习",
     "lang": "tsx",
     "chapter_file": "chapter-009.md",
-    "line": 547,
+    "line": 549,
     "extracted_file": "src\\代码清单9-11_ 任务管理组件——综合练习.tsx",
     "source": null
   },
@@ -635,7 +635,7 @@
     "title": "代码清单9-12: App组件挂载TaskManager",
     "lang": "tsx",
     "chapter_file": "chapter-009.md",
-    "line": 700,
+    "line": 702,
     "extracted_file": "src\\代码清单9-12_ App组件挂载TaskManager.tsx",
     "source": null
   },
@@ -755,7 +755,7 @@
     "title": "代码清单11-4: useEffect数据获取完整模式",
     "lang": "tsx",
     "chapter_file": "chapter-011.md",
-    "line": 168,
+    "line": 170,
     "extracted_file": "src\\代码清单11-4_ useEffect数据获取完整模式.tsx",
     "source": null
   },
@@ -763,7 +763,7 @@
     "title": "代码清单11-5: 事件订阅与清理函数配对",
     "lang": "tsx",
     "chapter_file": "chapter-011.md",
-    "line": 255,
+    "line": 257,
     "extracted_file": "src\\代码清单11-5_ 事件订阅与清理函数配对.tsx",
     "source": null
   },
@@ -771,7 +771,7 @@
     "title": "代码清单11-6: 定时器与清理函数配对",
     "lang": "tsx",
     "chapter_file": "chapter-011.md",
-    "line": 303,
+    "line": 305,
     "extracted_file": "src\\代码清单11-6_ 定时器与清理函数配对.tsx",
     "source": null
   },
@@ -779,7 +779,7 @@
     "title": "代码清单11-7: 闭包陷阱反例——定时器中读取旧state值",
     "lang": "tsx",
     "chapter_file": "chapter-011.md",
-    "line": 353,
+    "line": 355,
     "extracted_file": "src\\代码清单11-7_ 闭包陷阱反例——定时器中读取旧state值.tsx",
     "source": null
   },
@@ -787,7 +787,7 @@
     "title": "代码清单11-8: 闭包陷阱反例——事件回调中读取旧props",
     "lang": "tsx",
     "chapter_file": "chapter-011.md",
-    "line": 383,
+    "line": 385,
     "extracted_file": "src\\代码清单11-8_ 闭包陷阱反例——事件回调中读取旧props.tsx",
     "source": null
   },
@@ -795,7 +795,7 @@
     "title": "代码清单11-9: 闭包陷阱修复——函数式更新",
     "lang": "tsx",
     "chapter_file": "chapter-011.md",
-    "line": 422,
+    "line": 424,
     "extracted_file": "src\\代码清单11-9_ 闭包陷阱修复——函数式更新.tsx",
     "source": null
   },
@@ -803,7 +803,7 @@
     "title": "代码清单11-10: 闭包陷阱修复——正确填写依赖数组",
     "lang": "tsx",
     "chapter_file": "chapter-011.md",
-    "line": 448,
+    "line": 450,
     "extracted_file": "src\\代码清单11-10_ 闭包陷阱修复——正确填写依赖数组.tsx",
     "source": null
   },
@@ -811,7 +811,7 @@
     "title": "代码清单11-11: 闭包陷阱反例——对象依赖导致频繁执行",
     "lang": "tsx",
     "chapter_file": "chapter-011.md",
-    "line": 483,
+    "line": 485,
     "extracted_file": "src\\代码清单11-11_ 闭包陷阱反例——对象依赖导致频繁执行.tsx",
     "source": null
   },
@@ -819,7 +819,7 @@
     "title": "代码清单11-12: 闭包陷阱修复——提取具体依赖",
     "lang": "tsx",
     "chapter_file": "chapter-011.md",
-    "line": 513,
+    "line": 515,
     "extracted_file": "src\\代码清单11-12_ 闭包陷阱修复——提取具体依赖.tsx",
     "source": null
   },
@@ -827,7 +827,7 @@
     "title": "代码清单11-13: 无限循环反例——effect中更新了依赖项",
     "lang": "tsx",
     "chapter_file": "chapter-011.md",
-    "line": 550,
+    "line": 552,
     "extracted_file": "src\\代码清单11-13_ 无限循环反例——effect中更新了依赖项.tsx",
     "source": null
   },
@@ -835,7 +835,7 @@
     "title": "代码清单11-14: 无限循环修复——使用函数式更新",
     "lang": "tsx",
     "chapter_file": "chapter-011.md",
-    "line": 584,
+    "line": 586,
     "extracted_file": "src\\代码清单11-14_ 无限循环修复——使用函数式更新.tsx",
     "source": null
   },
@@ -843,7 +843,7 @@
     "title": "代码清单11-15: 实时防抖搜索组件",
     "lang": "tsx",
     "chapter_file": "chapter-011.md",
-    "line": 633,
+    "line": 637,
     "extracted_file": "src\\代码清单11-15_ 实时防抖搜索组件.tsx",
     "source": null
   },
@@ -851,7 +851,7 @@
     "title": "代码清单11-16（续）: App组件挂载DebouncedSearch",
     "lang": "tsx",
     "chapter_file": "chapter-011.md",
-    "line": 710,
+    "line": 714,
     "extracted_file": "src\\代码清单11-16（续）_ App组件挂载DebouncedSearch.tsx",
     "source": null
   },
@@ -867,7 +867,7 @@
     "title": "代码清单12-2: useRef获取DOM元素并聚焦",
     "lang": "tsx",
     "chapter_file": "chapter-012.md",
-    "line": 73,
+    "line": 75,
     "extracted_file": "src\\代码清单12-2_ useRef获取DOM元素并聚焦.tsx",
     "source": null
   },
@@ -875,7 +875,7 @@
     "title": "代码清单12-3: 反例——effect中读取DOM尺寸过晚",
     "lang": "tsx",
     "chapter_file": "chapter-012.md",
-    "line": 105,
+    "line": 107,
     "extracted_file": "src\\代码清单12-3_ 反例——effect中读取DOM尺寸过晚.tsx",
     "source": null
   },
@@ -883,7 +883,7 @@
     "title": "代码清单12-4: 正例——用useRef获取DOM并测量尺寸",
     "lang": "tsx",
     "chapter_file": "chapter-012.md",
-    "line": 128,
+    "line": 130,
     "extracted_file": "src\\代码清单12-4_ 正例——用useRef获取DOM并测量尺寸.tsx",
     "source": null
   },
@@ -891,7 +891,7 @@
     "title": "代码清单12-5: 页面加载时自动聚焦搜索框",
     "lang": "tsx",
     "chapter_file": "chapter-012.md",
-    "line": 162,
+    "line": 164,
     "extracted_file": "src\\代码清单12-5_ 页面加载时自动聚焦搜索框.tsx",
     "source": null
   },
@@ -899,7 +899,7 @@
     "title": "代码清单12-6: 用useRef存储定时器ID并在卸载时清理",
     "lang": "tsx",
     "chapter_file": "chapter-012.md",
-    "line": 204,
+    "line": 206,
     "extracted_file": "src\\代码清单12-6_ 用useRef存储定时器ID并在卸载时清理.tsx",
     "source": null
   },
@@ -907,7 +907,7 @@
     "title": "代码清单12-7: 用useRef追踪上一次渲染的值",
     "lang": "tsx",
     "chapter_file": "chapter-012.md",
-    "line": 256,
+    "line": 258,
     "extracted_file": "src\\代码清单12-7_ 用useRef追踪上一次渲染的值.tsx",
     "source": null
   },
@@ -915,7 +915,7 @@
     "title": "代码清单12-8: state与ref完整对比实验",
     "lang": "tsx",
     "chapter_file": "chapter-012.md",
-    "line": 297,
+    "line": 299,
     "extracted_file": "src\\代码清单12-8_ state与ref完整对比实验.tsx",
     "source": null
   },
@@ -923,7 +923,7 @@
     "title": "代码清单12-9: 闭包陷阱反例——effect中读到过期的状态",
     "lang": "tsx",
     "chapter_file": "chapter-012.md",
-    "line": 379,
+    "line": 381,
     "extracted_file": "src\\代码清单12-9_ 闭包陷阱反例——effect中读到过期的状态.tsx",
     "source": null
   },
@@ -931,7 +931,7 @@
     "title": "代码清单12-10: 用useRef解决闭包陷阱",
     "lang": "tsx",
     "chapter_file": "chapter-012.md",
-    "line": 410,
+    "line": 412,
     "extracted_file": "src\\代码清单12-10_ 用useRef解决闭包陷阱.tsx",
     "source": null
   },
@@ -939,7 +939,7 @@
     "title": "代码清单12-11: 用函数式更新替代ref方案",
     "lang": "tsx",
     "chapter_file": "chapter-012.md",
-    "line": 458,
+    "line": 460,
     "extracted_file": "src\\代码清单12-11_ 用函数式更新替代ref方案.tsx",
     "source": null
   },
@@ -947,7 +947,7 @@
     "title": "代码清单12-12: 综合练习——自动聚焦搜索框with防抖",
     "lang": "tsx",
     "chapter_file": "chapter-012.md",
-    "line": 493,
+    "line": 495,
     "extracted_file": "src\\代码清单12-12_ 综合练习——自动聚焦搜索框with防抖.tsx",
     "source": null
   },
@@ -1283,7 +1283,7 @@
     "title": "代码清单16-2: 四种常见事件类型标注",
     "lang": "tsx",
     "chapter_file": "chapter-016.md",
-    "line": 121,
+    "line": 123,
     "extracted_file": "src\\代码清单16-2_ 四种常见事件类型标注.tsx",
     "source": null
   },
@@ -1291,7 +1291,7 @@
     "title": "代码清单16-3: satisfies运算符的实际应用",
     "lang": "tsx",
     "chapter_file": "chapter-016.md",
-    "line": 187,
+    "line": 189,
     "extracted_file": "src\\代码清单16-3_ satisfies运算符的实际应用.tsx",
     "source": null
   },
@@ -1299,7 +1299,7 @@
     "title": "代码清单16-4: 自定义Hook的完整类型标注",
     "lang": "tsx",
     "chapter_file": "chapter-016.md",
-    "line": 251,
+    "line": 253,
     "extracted_file": "src\\代码清单16-4_ 自定义Hook的完整类型标注.tsx",
     "source": null
   },
@@ -1307,7 +1307,7 @@
     "title": "代码清单16-5: any导致的运行时错误与正确做法",
     "lang": "tsx",
     "chapter_file": "chapter-016.md",
-    "line": 340,
+    "line": 342,
     "extracted_file": "src\\代码清单16-5_ any导致的运行时错误与正确做法.tsx",
     "source": null
   },
@@ -1315,7 +1315,7 @@
     "title": "代码清单16-6: 消除any的三种常用替代方案",
     "lang": "tsx",
     "chapter_file": "chapter-016.md",
-    "line": 423,
+    "line": 425,
     "extracted_file": "src\\代码清单16-6_ 消除any的三种常用替代方案.tsx",
     "source": null
   },
@@ -1323,7 +1323,7 @@
     "title": "代码清单16-7: 完整类型标注的用户卡片组件",
     "lang": "tsx",
     "chapter_file": "chapter-016.md",
-    "line": 457,
+    "line": 459,
     "extracted_file": "src\\代码清单16-7_ 完整类型标注的用户卡片组件.tsx",
     "source": null
   },
@@ -1331,7 +1331,7 @@
     "title": "代码清单16-8: 待办列表类型定义",
     "lang": "tsx",
     "chapter_file": "chapter-016.md",
-    "line": 571,
+    "line": 573,
     "extracted_file": "src\\代码清单16-8_ 待办列表类型定义.tsx",
     "source": null
   },
@@ -1339,7 +1339,7 @@
     "title": "代码清单16-9: 带完整类型标注的待办列表组件",
     "lang": "tsx",
     "chapter_file": "chapter-016.md",
-    "line": 600,
+    "line": 602,
     "extracted_file": "src\\代码清单16-9_ 带完整类型标注的待办列表组件.tsx",
     "source": null
   },
@@ -1355,7 +1355,7 @@
     "title": "代码清单17-2: UserDashboard 臃肿组件拆分为容器与展示",
     "lang": "tsx",
     "chapter_file": "chapter-017.md",
-    "line": 89,
+    "line": 91,
     "extracted_file": "src\\代码清单17-2_ UserDashboard 臃肿组件拆分为容器与展示.tsx",
     "source": null
   },
@@ -1363,7 +1363,7 @@
     "title": "代码清单17-3: 容器/展示分离实战——带搜索过滤的用户列表",
     "lang": "tsx",
     "chapter_file": "chapter-017.md",
-    "line": 177,
+    "line": 179,
     "extracted_file": "src\\代码清单17-3_ 容器_展示分离实战——带搜索过滤的用户列表.tsx",
     "source": null
   },
@@ -1371,7 +1371,7 @@
     "title": "代码清单17-4: 使用children和具名插槽的Layout组件",
     "lang": "tsx",
     "chapter_file": "chapter-017.md",
-    "line": 266,
+    "line": 268,
     "extracted_file": "src\\代码清单17-4_ 使用children和具名插槽的Layout组件.tsx",
     "source": null
   },
@@ -1379,7 +1379,7 @@
     "title": "代码清单17-5: 组合模式实战——灵活的Card组件",
     "lang": "tsx",
     "chapter_file": "chapter-017.md",
-    "line": 307,
+    "line": 309,
     "extracted_file": "src\\代码清单17-5_ 组合模式实战——灵活的Card组件.tsx",
     "source": null
   },
@@ -1387,7 +1387,7 @@
     "title": "代码清单17-6: Render Props模式——MouseTracker组件",
     "lang": "tsx",
     "chapter_file": "chapter-017.md",
-    "line": 365,
+    "line": 367,
     "extracted_file": "src\\代码清单17-6_ Render Props模式——MouseTracker组件.tsx",
     "source": null
   },
@@ -1395,7 +1395,7 @@
     "title": "代码清单17-7: 组合模式 vs Render Props 对比",
     "lang": "tsx",
     "chapter_file": "chapter-017.md",
-    "line": 434,
+    "line": 436,
     "extracted_file": "src\\代码清单17-7_ 组合模式 vs Render Props 对比.tsx",
     "source": null
   },
@@ -1403,7 +1403,7 @@
     "title": "代码清单17-8（完整版）: 过度拆分的 WelcomeMessage 与正确做法",
     "lang": "tsx",
     "chapter_file": "chapter-017.md",
-    "line": 509,
+    "line": 511,
     "extracted_file": "src\\代码清单17-8（完整版）_ 过度拆分的 WelcomeMessage 与正确做法.tsx",
     "source": null
   },
@@ -1635,7 +1635,7 @@
     "title": "代码清单21-9: React Query Provider 配置",
     "lang": "tsx",
     "chapter_file": "chapter-021.md",
-    "line": 868,
+    "line": 870,
     "extracted_file": "src\\代码清单21-9_ React Query Provider 配置.tsx",
     "source": null
   },
@@ -1683,7 +1683,7 @@
     "title": "代码清单22-6: 反例——Context 管理高频输入状态导致性能问题",
     "lang": "tsx",
     "chapter_file": "chapter-022.md",
-    "line": 655,
+    "line": 657,
     "extracted_file": "src\\代码清单22-6_ 反例——Context 管理高频输入状态导致性能问题.tsx",
     "source": null
   },
@@ -2171,7 +2171,7 @@
     "title": "代码清单29-3: Server Component 中错误使用 useState",
     "lang": "tsx",
     "chapter_file": "chapter-029.md",
-    "line": 157,
+    "line": 159,
     "extracted_file": "src\\代码清单29-3_ Server Component 中错误使用 useState.tsx",
     "source": null
   },
@@ -2179,7 +2179,7 @@
     "title": "代码清单29-4: 用 'use client' 标记 Client Component",
     "lang": "tsx",
     "chapter_file": "chapter-029.md",
-    "line": 201,
+    "line": 203,
     "extracted_file": "src\\代码清单29-4_ 用 'use client' 标记 Client Component.tsx",
     "source": null
   },
@@ -2187,7 +2187,7 @@
     "title": "代码清单29-5: Server/Client 混合组件树——页面入口",
     "lang": "tsx",
     "chapter_file": "chapter-029.md",
-    "line": 306,
+    "line": 308,
     "extracted_file": "src\\代码清单29-5_ Server_Client 混合组件树——页面入口.tsx",
     "source": null
   },
@@ -2195,7 +2195,7 @@
     "title": "代码清单29-6: SearchBar Client Component",
     "lang": "tsx",
     "chapter_file": "chapter-029.md",
-    "line": 340,
+    "line": 342,
     "extracted_file": "src\\代码清单29-6_ SearchBar Client Component.tsx",
     "source": null
   },
@@ -2203,7 +2203,7 @@
     "title": "代码清单29-7: Server 向 Client 传递可序列化数据",
     "lang": "tsx",
     "chapter_file": "chapter-029.md",
-    "line": 368,
+    "line": 370,
     "extracted_file": "src\\代码清单29-7_ Server 向 Client 传递可序列化数据.tsx",
     "source": null
   },
@@ -2211,7 +2211,7 @@
     "title": "代码清单29-8: Server Component 中渲染 Client Component",
     "lang": "tsx",
     "chapter_file": "chapter-029.md",
-    "line": 406,
+    "line": 408,
     "extracted_file": "src\\代码清单29-8_ Server Component 中渲染 Client Component.tsx",
     "source": null
   },
@@ -2219,7 +2219,7 @@
     "title": "代码清单29-9: 避免传递不可序列化的数据",
     "lang": "tsx",
     "chapter_file": "chapter-029.md",
-    "line": 443,
+    "line": 445,
     "extracted_file": "src\\代码清单29-9_ 避免传递不可序列化的数据.tsx",
     "source": null
   },
@@ -2227,7 +2227,7 @@
     "title": "代码清单29-10: Server/Client 协作完整示例——页面入口",
     "lang": "tsx",
     "chapter_file": "chapter-029.md",
-    "line": 458,
+    "line": 460,
     "extracted_file": "src\\代码清单29-10_ Server_Client 协作完整示例——页面入口.tsx",
     "source": null
   },
@@ -2235,7 +2235,7 @@
     "title": "代码清单29-11: Server/Client 协作完整示例——Client 组件",
     "lang": "tsx",
     "chapter_file": "chapter-029.md",
-    "line": 487,
+    "line": 489,
     "extracted_file": "src\\代码清单29-11_ Server_Client 协作完整示例——Client 组件.tsx",
     "source": null
   },
@@ -2251,7 +2251,7 @@
     "title": "代码清单30-2: SSR 页面：实时获取用户列表",
     "lang": "tsx",
     "chapter_file": "chapter-030.md",
-    "line": 113,
+    "line": 114,
     "extracted_file": "src\\代码清单30-2_ SSR 页面：实时获取用户列表.tsx",
     "source": null
   },
@@ -2259,7 +2259,7 @@
     "title": "代码清单30-3: SSG 页面：构建时预渲染用户详情",
     "lang": "tsx",
     "chapter_file": "chapter-030.md",
-    "line": 162,
+    "line": 163,
     "extracted_file": "src\\代码清单30-3_ SSG 页面：构建时预渲染用户详情.tsx",
     "source": null
   },
@@ -2267,7 +2267,7 @@
     "title": "代码清单30-4: ISR 页面：定时更新商品详情",
     "lang": "tsx",
     "chapter_file": "chapter-030.md",
-    "line": 217,
+    "line": 218,
     "extracted_file": "src\\代码清单30-4_ ISR 页面：定时更新商品详情.tsx",
     "source": null
   },
@@ -2275,7 +2275,7 @@
     "title": "代码清单30-5: CSR 页面：纯客户端交互仪表盘",
     "lang": "tsx",
     "chapter_file": "chapter-030.md",
-    "line": 272,
+    "line": 273,
     "extracted_file": "src\\代码清单30-5_ CSR 页面：纯客户端交互仪表盘.tsx",
     "source": null
   },
@@ -2283,7 +2283,7 @@
     "title": "代码清单30-6: Server Component 中的请求去重",
     "lang": "tsx",
     "chapter_file": "chapter-030.md",
-    "line": 337,
+    "line": 338,
     "extracted_file": "src\\代码清单30-6_ Server Component 中的请求去重.tsx",
     "source": null
   },
@@ -2291,7 +2291,7 @@
     "title": "代码清单30-7: 同一页面混合缓存策略",
     "lang": "tsx",
     "chapter_file": "chapter-030.md",
-    "line": 371,
+    "line": 372,
     "extracted_file": "src\\代码清单30-7_ 同一页面混合缓存策略.tsx",
     "source": null
   },
@@ -2299,7 +2299,7 @@
     "title": "代码清单30-8: 混合渲染策略的应用结构",
     "lang": "tsx",
     "chapter_file": "chapter-030.md",
-    "line": 446,
+    "line": 449,
     "extracted_file": "src\\代码清单30-8_ 混合渲染策略的应用结构.tsx",
     "source": null
   },
@@ -2307,7 +2307,7 @@
     "title": "代码清单30-9: 在 Server Component 中误用 useState 的报错",
     "lang": "tsx",
     "chapter_file": "chapter-030.md",
-    "line": 513,
+    "line": 516,
     "extracted_file": "src\\代码清单30-9_ 在 Server Component 中误用 useState 的报错.tsx",
     "source": null
   },
@@ -2315,7 +2315,7 @@
     "title": "代码清单30-10: 第一个 Server Action",
     "lang": "tsx",
     "chapter_file": "chapter-030.md",
-    "line": 548,
+    "line": 551,
     "extracted_file": "src\\代码清单30-10_ 第一个 Server Action.tsx",
     "source": null
   },
@@ -2323,7 +2323,7 @@
     "title": "代码清单30-11: 在 Server Component 中调用 Server Action",
     "lang": "tsx",
     "chapter_file": "chapter-030.md",
-    "line": 563,
+    "line": 566,
     "extracted_file": "src\\代码清单30-11_ 在 Server Component 中调用 Server Action.tsx",
     "source": null
   },
@@ -2331,7 +2331,7 @@
     "title": "代码清单30-12: 渐进增强——表单在 JS 禁用时仍可工作",
     "lang": "tsx",
     "chapter_file": "chapter-030.md",
-    "line": 577,
+    "line": 580,
     "extracted_file": "src\\代码清单30-12_ 渐进增强——表单在 JS 禁用时仍可工作.tsx",
     "source": null
   },
@@ -2339,7 +2339,7 @@
     "title": "代码清单30-13: useActionState + Server Action",
     "lang": "tsx",
     "chapter_file": "chapter-030.md",
-    "line": 592,
+    "line": 595,
     "extracted_file": "src\\代码清单30-13_ useActionState + Server Action.tsx",
     "source": null
   },
@@ -2651,7 +2651,7 @@
     "title": "代码清单36-1: 列表页通用骨架示意",
     "lang": "text",
     "chapter_file": "chapter-036.md",
-    "line": 37,
+    "line": 39,
     "extracted_file": "src\\代码清单36-1_ 列表页通用骨架示意.txt",
     "source": null
   },
@@ -2659,7 +2659,7 @@
     "title": "代码清单36-2: 合同列表统一拉取模式",
     "lang": "tsx",
     "chapter_file": "chapter-036.md",
-    "line": 84,
+    "line": 86,
     "extracted_file": "src\\代码清单36-2_ 合同列表统一拉取模式.tsx",
     "source": "code/lab-management-system/src/features/contracts/ContractList.tsx"
   },
@@ -2667,7 +2667,7 @@
     "title": "代码清单36-3: 合同 FormModal 双模式",
     "lang": "tsx",
     "chapter_file": "chapter-036.md",
-    "line": 132,
+    "line": 134,
     "extracted_file": "src\\代码清单36-3_ 合同 FormModal 双模式.tsx",
     "source": "code/lab-management-system/src/features/contracts/ContractList.tsx"
   },
@@ -2675,7 +2675,7 @@
     "title": "代码清单36-4: 合同删除与重新拉取",
     "lang": "tsx",
     "chapter_file": "chapter-036.md",
-    "line": 171,
+    "line": 173,
     "extracted_file": "src\\代码清单36-4_ 合同删除与重新拉取.tsx",
     "source": "code/lab-management-system/src/features/contracts/ContractList.tsx"
   },
@@ -2683,7 +2683,7 @@
     "title": "代码清单36-5: 接样单三态过滤器",
     "lang": "tsx",
     "chapter_file": "chapter-036.md",
-    "line": 196,
+    "line": 198,
     "extracted_file": "src\\代码清单36-5_ 接样单三态过滤器.tsx",
     "source": "code/lab-management-system/src/features/receipts/ReceiptList.tsx"
   },
@@ -2691,7 +2691,7 @@
     "title": "代码清单36-6: 接样单详情页聚合布局",
     "lang": "tsx",
     "chapter_file": "chapter-036.md",
-    "line": 240,
+    "line": 242,
     "extracted_file": "src\\代码清单36-6_ 接样单详情页聚合布局.tsx",
     "source": "code/lab-management-system/src/features/receipts/ReceiptDetailPage.tsx"
   },
@@ -2699,7 +2699,7 @@
     "title": "代码清单36-7: 报告类别列表与表单状态",
     "lang": "tsx",
     "chapter_file": "chapter-036.md",
-    "line": 299,
+    "line": 301,
     "extracted_file": "src\\代码清单36-7_ 报告类别列表与表单状态.tsx",
     "source": "code/lab-management-system/src/features/categories/ReportCategoryList.tsx"
   },
@@ -2707,7 +2707,7 @@
     "title": "代码清单36-8: ReportCategory 的 extFields 定义",
     "lang": "ts",
     "chapter_file": "chapter-036.md",
-    "line": 320,
+    "line": 322,
     "extracted_file": "src\\代码清单36-8_ ReportCategory 的 extFields 定义.ts",
     "source": "code/lab-management-system/src/features/categories/ReportCategoryList.tsx"
   },
@@ -2715,7 +2715,7 @@
     "title": "代码清单36-9: 报告模板按类别过滤",
     "lang": "tsx",
     "chapter_file": "chapter-036.md",
-    "line": 355,
+    "line": 357,
     "extracted_file": "src\\代码清单36-9_ 报告模板按类别过滤.tsx",
     "source": "code/lab-management-system/src/features/templates/ReportTemplateList.tsx"
   },
@@ -2723,7 +2723,7 @@
     "title": "代码清单36-10: 检测标准列表 fetch",
     "lang": "tsx",
     "chapter_file": "chapter-036.md",
-    "line": 375,
+    "line": 377,
     "extracted_file": "src\\代码清单36-10_ 检测标准列表 fetch.tsx",
     "source": "code/lab-management-system/src/features/codes/TestStandardList.tsx"
   },
@@ -2731,7 +2731,7 @@
     "title": "代码清单36-11: 标准-参数关联多选表单",
     "lang": "tsx",
     "chapter_file": "chapter-036.md",
-    "line": 383,
+    "line": 385,
     "extracted_file": "src\\代码清单36-11_ 标准-参数关联多选表单.tsx",
     "source": "code/lab-management-system/src/features/codes/TestStandardFormModal.tsx"
   },
@@ -2739,7 +2739,7 @@
     "title": "代码清单36-12: 检测参数按类别标签",
     "lang": "tsx",
     "chapter_file": "chapter-036.md",
-    "line": 410,
+    "line": 412,
     "extracted_file": "src\\代码清单36-12_ 检测参数按类别标签.tsx",
     "source": "code/lab-management-system/src/features/codes/TestParameterList.tsx"
   },
@@ -2747,7 +2747,7 @@
     "title": "代码清单36-13: 技术要求多列宽表",
     "lang": "tsx",
     "chapter_file": "chapter-036.md",
-    "line": 441,
+    "line": 445,
     "extracted_file": "src\\代码清单36-13_ 技术要求多列宽表.tsx",
     "source": "code/lab-management-system/src/features/codes/TechnicalRequirementList.tsx"
   },
@@ -2755,7 +2755,7 @@
     "title": "代码清单36-14: 四种字典共用 CategoryDictList",
     "lang": "tsx",
     "chapter_file": "chapter-036.md",
-    "line": 461,
+    "line": 465,
     "extracted_file": "src\\代码清单36-14_ 四种字典共用 CategoryDictList.tsx",
     "source": "code/lab-management-system/src/features/dicts/CategoryDictList.tsx"
   },
@@ -2763,7 +2763,7 @@
     "title": "代码清单37-1: 任务分配页状态结构",
     "lang": "tsx",
     "chapter_file": "chapter-037.md",
-    "line": 38,
+    "line": 40,
     "extracted_file": "src\\代码清单37-1_ 任务分配页状态结构.tsx",
     "source": "code/lab-management-system/src/features/task-assignment/TaskAssignmentPage.tsx"
   },
@@ -2771,7 +2771,7 @@
     "title": "代码清单37-2: 数据录入页状态结构",
     "lang": "tsx",
     "chapter_file": "chapter-037.md",
-    "line": 79,
+    "line": 81,
     "extracted_file": "src\\代码清单37-2_ 数据录入页状态结构.tsx",
     "source": "code/lab-management-system/src/features/data-entry/DataEntryPage.tsx"
   },
@@ -2779,7 +2779,7 @@
     "title": "代码清单37-3: 自动评定逻辑",
     "lang": "tsx",
     "chapter_file": "chapter-037.md",
-    "line": 107,
+    "line": 109,
     "extracted_file": "src\\代码清单37-3_ 自动评定逻辑.tsx",
     "source": "code/lab-management-system/src/features/data-entry/DataEntryPage.tsx"
   },
@@ -2787,7 +2787,7 @@
     "title": "代码清单37-4: 人工改判状态写入",
     "lang": "tsx",
     "chapter_file": "chapter-037.md",
-    "line": 137,
+    "line": 139,
     "extracted_file": "src\\代码清单37-4_ 人工改判状态写入.tsx",
     "source": "code/lab-management-system/src/features/data-entry/DataEntryPage.tsx"
   },
@@ -2795,7 +2795,7 @@
     "title": "代码清单37-5: 报告审核页与可撤回",
     "lang": "tsx",
     "chapter_file": "chapter-037.md",
-    "line": 163,
+    "line": 165,
     "extracted_file": "src\\代码清单37-5_ 报告审核页与可撤回.tsx",
     "source": "code/lab-management-system/src/features/reports/ReportReviewPage.tsx"
   },
@@ -2803,7 +2803,7 @@
     "title": "代码清单37-6: 报告批准页动作",
     "lang": "tsx",
     "chapter_file": "chapter-037.md",
-    "line": 205,
+    "line": 207,
     "extracted_file": "src\\代码清单37-6_ 报告批准页动作.tsx",
     "source": "code/lab-management-system/src/features/reports/ReportApprovePage.tsx"
   },
@@ -2811,7 +2811,7 @@
     "title": "代码清单37-7: 报告发放页签发时间写入",
     "lang": "tsx",
     "chapter_file": "chapter-037.md",
-    "line": 253,
+    "line": 255,
     "extracted_file": "src\\代码清单37-7_ 报告发放页签发时间写入.tsx",
     "source": "code/lab-management-system/src/features/reports/ReportIssuePage.tsx"
   },
@@ -2819,7 +2819,7 @@
     "title": "代码清单37-8: 报告归档页标记写入",
     "lang": "tsx",
     "chapter_file": "chapter-037.md",
-    "line": 300,
+    "line": 302,
     "extracted_file": "src\\代码清单37-8_ 报告归档页标记写入.tsx",
     "source": "code/lab-management-system/src/features/reports/ReportArchivePage.tsx"
   },
@@ -2827,7 +2827,7 @@
     "title": "代码清单37-9: 汇总页聚合统计",
     "lang": "tsx",
     "chapter_file": "chapter-037.md",
-    "line": 337,
+    "line": 339,
     "extracted_file": "src\\代码清单37-9_ 汇总页聚合统计.tsx",
     "source": "code/lab-management-system/src/features/summary/SummaryPage.tsx"
   },
@@ -2947,7 +2947,7 @@
     "title": "代码清单40-2: 登录入口页",
     "lang": "tsx",
     "chapter_file": "chapter-040.md",
-    "line": 122,
+    "line": 124,
     "extracted_file": "src\\代码清单40-2_ 登录入口页.tsx",
     "source": "code/saas-identity-platform/src/pages/Login.tsx"
   },
@@ -2955,7 +2955,7 @@
     "title": "代码清单40-3: 角色列表页",
     "lang": "tsx",
     "chapter_file": "chapter-040.md",
-    "line": 197,
+    "line": 199,
     "extracted_file": "src\\代码清单40-3_ 角色列表页.tsx",
     "source": "code/saas-identity-platform/src/features/rbac/RoleList.tsx"
   },
@@ -2963,7 +2963,7 @@
     "title": "代码清单40-4: 角色表单校验",
     "lang": "tsx",
     "chapter_file": "chapter-040.md",
-    "line": 344,
+    "line": 348,
     "extracted_file": "src\\代码清单40-4_ 角色表单校验.tsx",
     "source": "code/saas-identity-platform/src/features/rbac/RoleFormModal.tsx"
   },
@@ -2971,7 +2971,7 @@
     "title": "代码清单40-5: 角色菜单权限绑定",
     "lang": "tsx",
     "chapter_file": "chapter-040.md",
-    "line": 485,
+    "line": 489,
     "extracted_file": "src\\代码清单40-5_ 角色菜单权限绑定.tsx",
     "source": "code/saas-identity-platform/src/features/rbac/MenuPermissions.tsx"
   },
@@ -2979,7 +2979,7 @@
     "title": "代码清单40-6: 权限组管理",
     "lang": "tsx",
     "chapter_file": "chapter-040.md",
-    "line": 629,
+    "line": 633,
     "extracted_file": "src\\代码清单40-6_ 权限组管理.tsx",
     "source": "code/saas-identity-platform/src/features/permissionGroups/PermissionGroupList.tsx"
   },
@@ -2987,7 +2987,7 @@
     "title": "代码清单40-7: 用户组管理",
     "lang": "tsx",
     "chapter_file": "chapter-040.md",
-    "line": 784,
+    "line": 788,
     "extracted_file": "src\\代码清单40-7_ 用户组管理.tsx",
     "source": "code/saas-identity-platform/src/features/userGroups/UserGroupList.tsx"
   },
@@ -3051,7 +3051,7 @@
     "title": "代码清单42-1: 登录安全策略页",
     "lang": "tsx",
     "chapter_file": "chapter-042.md",
-    "line": 45,
+    "line": 48,
     "extracted_file": "src\\代码清单42-1_ 登录安全策略页.tsx",
     "source": "code/saas-identity-platform/src/pages/LoginSecurity.tsx"
   },
@@ -3059,7 +3059,7 @@
     "title": "代码清单42-2: 密码策略字段布局",
     "lang": "tsx",
     "chapter_file": "chapter-042.md",
-    "line": 67,
+    "line": 70,
     "extracted_file": "src\\代码清单42-2_ 密码策略字段布局.tsx",
     "source": "code/saas-identity-platform/src/pages/PasswordPolicy.tsx"
   },
@@ -3067,7 +3067,7 @@
     "title": "代码清单42-3: 通知配置入口扫描",
     "lang": "tsx",
     "chapter_file": "chapter-042.md",
-    "line": 93,
+    "line": 96,
     "extracted_file": "src\\代码清单42-3_ 通知配置入口扫描.tsx",
     "source": "code/saas-identity-platform/src/pages/NotificationConfig.tsx"
   },
@@ -3075,7 +3075,7 @@
     "title": "代码清单42-4: 风险评分阈值滑块",
     "lang": "tsx",
     "chapter_file": "chapter-042.md",
-    "line": 107,
+    "line": 110,
     "extracted_file": "src\\代码清单42-4_ 风险评分阈值滑块.tsx",
     "source": "code/saas-identity-platform/src/pages/RiskControl.tsx"
   },
@@ -3083,7 +3083,7 @@
     "title": "代码清单42-5: 平台配置只读页",
     "lang": "tsx",
     "chapter_file": "chapter-042.md",
-    "line": 130,
+    "line": 133,
     "extracted_file": "src\\代码清单42-5_ 平台配置只读页.tsx",
     "source": "code/saas-identity-platform/src/pages/PlatformConfig.tsx"
   },
@@ -3091,7 +3091,7 @@
     "title": "代码清单42-6: Nginx SPA fallback",
     "lang": "nginx",
     "chapter_file": "chapter-042.md",
-    "line": 179,
+    "line": 184,
     "extracted_file": "src\\代码清单42-6_ Nginx SPA fallback.conf",
     "source": "code/saas-identity-platform/deploy/nginx.conf"
   },
@@ -3099,7 +3099,7 @@
     "title": "代码清单42-7: Nginx API 反向代理",
     "lang": "nginx",
     "chapter_file": "chapter-042.md",
-    "line": 188,
+    "line": 193,
     "extracted_file": "src\\代码清单42-7_ Nginx API 反向代理.conf",
     "source": "code/saas-identity-platform/deploy/nginx.conf"
   }

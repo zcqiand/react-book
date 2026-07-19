@@ -90,6 +90,6 @@ python .claude/scripts/extract_code.py output/xr-know-001
 
 ---
 
-**最后更新**: 2026年07月17日
+**最后更新**: 2026年07月19日
 **书籍版本**: React 19.x + 5.x
 **代码来源**: [../../output/xr-know-001/chapters](../../output/xr-know-001/chapters)
