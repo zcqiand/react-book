@@ -2520,587 +2520,339 @@
     "source": null
   },
   {
-    "title": "代码清单34-1: tsconfig 严格模式配置",
-    "lang": "tsx",
-    "chapter_file": "chapter-034.md",
-    "line": 39,
-    "extracted_file": "src\\代码清单34-1_ tsconfig 严格模式配置.tsx",
-    "source": null
-  },
-  {
-    "title": "代码清单34-2: 路由守卫配置",
-    "lang": "tsx",
-    "chapter_file": "chapter-034.md",
-    "line": 73,
-    "extracted_file": "src\\代码清单34-2_ 路由守卫配置.tsx",
-    "source": "code/lab-management-system/src/app/router.tsx"
-  },
-  {
-    "title": "代码清单34-3: JWT 登录入口",
-    "lang": "tsx",
-    "chapter_file": "chapter-034.md",
-    "line": 117,
-    "extracted_file": "src\\代码清单34-3_ JWT 登录入口.tsx",
-    "source": "code/lab-management-system/src/features/auth/Login.tsx"
-  },
-  {
-    "title": "代码清单34-4: 合同列表占位页",
-    "lang": "tsx",
-    "chapter_file": "chapter-034.md",
-    "line": 181,
-    "extracted_file": "src\\代码清单34-4_ 合同列表占位页.tsx",
-    "source": "code/lab-management-system/src/features/contracts/ContractList.tsx"
-  },
-  {
-    "title": "代码清单34-5: 接样单列表占位页",
-    "lang": "tsx",
-    "chapter_file": "chapter-034.md",
-    "line": 205,
-    "extracted_file": "src\\代码清单34-5_ 接样单列表占位页.tsx",
-    "source": "code/lab-management-system/src/features/receipts/ReceiptList.tsx"
-  },
-  {
-    "title": "代码清单34-6: 报告类别列表占位页",
-    "lang": "tsx",
-    "chapter_file": "chapter-034.md",
-    "line": 226,
-    "extracted_file": "src\\代码清单34-6_ 报告类别列表占位页.tsx",
-    "source": "code/lab-management-system/src/features/categories/ReportCategoryList.tsx"
-  },
-  {
-    "title": "代码清单34-7: 汇总表占位页",
-    "lang": "tsx",
-    "chapter_file": "chapter-034.md",
-    "line": 247,
-    "extracted_file": "src\\代码清单34-7_ 汇总表占位页.tsx",
-    "source": "code/lab-management-system/src/features/summary/SummaryPage.tsx"
-  },
-  {
-    "title": "代码清单34-8: 机构信息维护",
-    "lang": "tsx",
-    "chapter_file": "chapter-034.md",
-    "line": 270,
-    "extracted_file": "src\\代码清单34-8_ 机构信息维护.tsx",
-    "source": "code/lab-management-system/src/features/org/OrgInfoForm.tsx"
-  },
-  {
-    "title": "代码清单34-9: 业务模块地图",
-    "lang": "text",
-    "chapter_file": "chapter-034.md",
-    "line": 311,
-    "extracted_file": "src\\代码清单34-9_ 业务模块地图.txt",
-    "source": null
-  },
-  {
-    "title": "代码清单35-1: JWT 登录提交",
-    "lang": "tsx",
-    "chapter_file": "chapter-035.md",
-    "line": 25,
-    "extracted_file": "src\\代码清单35-1_ JWT 登录提交.tsx",
-    "source": "code/lab-management-system/src/features/auth/Login.tsx"
-  },
-  {
-    "title": "代码清单35-2: 路由守卫与角色位",
-    "lang": "tsx",
-    "chapter_file": "chapter-035.md",
-    "line": 59,
-    "extracted_file": "src\\代码清单35-2_ 路由守卫与角色位.tsx",
-    "source": "code/lab-management-system/src/app/router.tsx"
-  },
-  {
-    "title": "代码清单35-3: 角色-权限勾选区",
-    "lang": "tsx",
-    "chapter_file": "chapter-035.md",
-    "line": 95,
-    "extracted_file": "src\\代码清单35-3_ 角色-权限勾选区.tsx",
-    "source": "code/lab-management-system/src/features/roles/RoleList.tsx"
-  },
-  {
-    "title": "代码清单35-4: 角色列表骨架",
-    "lang": "tsx",
-    "chapter_file": "chapter-035.md",
-    "line": 121,
-    "extracted_file": "src\\代码清单35-4_ 角色列表骨架.tsx",
-    "source": "code/lab-management-system/src/features/roles/RoleList.tsx"
-  },
-  {
-    "title": "代码清单35-5: 用户列表与角色绑定",
-    "lang": "tsx",
-    "chapter_file": "chapter-035.md",
-    "line": 144,
-    "extracted_file": "src\\代码清单35-5_ 用户列表与角色绑定.tsx",
-    "source": "code/lab-management-system/src/features/users/UserList.tsx"
-  },
-  {
-    "title": "代码清单35-6: HasPermission 三态分支",
-    "lang": "tsx",
-    "chapter_file": "chapter-035.md",
-    "line": 170,
-    "extracted_file": "src\\代码清单35-6_ HasPermission 三态分支.tsx",
-    "source": "code/lab-management-system/src/features/auth/hasPermission.tsx"
-  },
-  {
-    "title": "代码清单35-7: 按钮级权限用法",
-    "lang": "tsx",
-    "chapter_file": "chapter-035.md",
-    "line": 188,
-    "extracted_file": "src\\代码清单35-7_ 按钮级权限用法.tsx",
-    "source": "code/lab-management-system/src/features/auth/hasPermission.tsx"
-  },
-  {
-    "title": "代码清单36-1: 列表页通用骨架示意",
-    "lang": "text",
-    "chapter_file": "chapter-036.md",
-    "line": 39,
-    "extracted_file": "src\\代码清单36-1_ 列表页通用骨架示意.txt",
-    "source": null
-  },
-  {
-    "title": "代码清单36-2: 合同列表统一拉取模式",
-    "lang": "tsx",
-    "chapter_file": "chapter-036.md",
-    "line": 86,
-    "extracted_file": "src\\代码清单36-2_ 合同列表统一拉取模式.tsx",
-    "source": "code/lab-management-system/src/features/contracts/ContractList.tsx"
-  },
-  {
-    "title": "代码清单36-3: 合同 FormModal 双模式",
-    "lang": "tsx",
-    "chapter_file": "chapter-036.md",
-    "line": 134,
-    "extracted_file": "src\\代码清单36-3_ 合同 FormModal 双模式.tsx",
-    "source": "code/lab-management-system/src/features/contracts/ContractList.tsx"
-  },
-  {
-    "title": "代码清单36-4: 合同删除与重新拉取",
-    "lang": "tsx",
-    "chapter_file": "chapter-036.md",
-    "line": 173,
-    "extracted_file": "src\\代码清单36-4_ 合同删除与重新拉取.tsx",
-    "source": "code/lab-management-system/src/features/contracts/ContractList.tsx"
-  },
-  {
-    "title": "代码清单36-5: 接样单三态过滤器",
-    "lang": "tsx",
-    "chapter_file": "chapter-036.md",
-    "line": 198,
-    "extracted_file": "src\\代码清单36-5_ 接样单三态过滤器.tsx",
-    "source": "code/lab-management-system/src/features/receipts/ReceiptList.tsx"
-  },
-  {
-    "title": "代码清单36-6: 接样单详情页聚合布局",
-    "lang": "tsx",
-    "chapter_file": "chapter-036.md",
-    "line": 242,
-    "extracted_file": "src\\代码清单36-6_ 接样单详情页聚合布局.tsx",
-    "source": "code/lab-management-system/src/features/receipts/ReceiptDetailPage.tsx"
-  },
-  {
-    "title": "代码清单36-7: 报告类别列表与表单状态",
-    "lang": "tsx",
-    "chapter_file": "chapter-036.md",
-    "line": 301,
-    "extracted_file": "src\\代码清单36-7_ 报告类别列表与表单状态.tsx",
-    "source": "code/lab-management-system/src/features/categories/ReportCategoryList.tsx"
-  },
-  {
-    "title": "代码清单36-8: ReportCategory 的 extFields 定义",
+    "title": "代码清单34-1: env.ts 集中读取环境变量",
     "lang": "ts",
-    "chapter_file": "chapter-036.md",
-    "line": 322,
-    "extracted_file": "src\\代码清单36-8_ ReportCategory 的 extFields 定义.ts",
-    "source": "code/lab-management-system/src/features/categories/ReportCategoryList.tsx"
+    "chapter_file": "chapter-034.md",
+    "line": 67,
+    "extracted_file": "src\\代码清单34-1_ env.ts 集中读取环境变量.ts",
+    "source": "code/lab-management-system-react/src/lib/env.ts"
   },
   {
-    "title": "代码清单36-9: 报告模板按类别过滤",
+    "title": "代码清单34-2: 认证状态真相——模块级 store",
     "lang": "tsx",
-    "chapter_file": "chapter-036.md",
-    "line": 357,
-    "extracted_file": "src\\代码清单36-9_ 报告模板按类别过滤.tsx",
-    "source": "code/lab-management-system/src/features/templates/ReportTemplateList.tsx"
-  },
-  {
-    "title": "代码清单36-10: 检测标准列表 fetch",
-    "lang": "tsx",
-    "chapter_file": "chapter-036.md",
-    "line": 377,
-    "extracted_file": "src\\代码清单36-10_ 检测标准列表 fetch.tsx",
-    "source": "code/lab-management-system/src/features/codes/TestStandardList.tsx"
-  },
-  {
-    "title": "代码清单36-11: 标准-参数关联多选表单",
-    "lang": "tsx",
-    "chapter_file": "chapter-036.md",
-    "line": 385,
-    "extracted_file": "src\\代码清单36-11_ 标准-参数关联多选表单.tsx",
-    "source": "code/lab-management-system/src/features/codes/TestStandardFormModal.tsx"
-  },
-  {
-    "title": "代码清单36-12: 检测参数按类别标签",
-    "lang": "tsx",
-    "chapter_file": "chapter-036.md",
-    "line": 412,
-    "extracted_file": "src\\代码清单36-12_ 检测参数按类别标签.tsx",
-    "source": "code/lab-management-system/src/features/codes/TestParameterList.tsx"
-  },
-  {
-    "title": "代码清单36-13: 技术要求多列宽表",
-    "lang": "tsx",
-    "chapter_file": "chapter-036.md",
-    "line": 445,
-    "extracted_file": "src\\代码清单36-13_ 技术要求多列宽表.tsx",
-    "source": "code/lab-management-system/src/features/codes/TechnicalRequirementList.tsx"
-  },
-  {
-    "title": "代码清单36-14: 四种字典共用 CategoryDictList",
-    "lang": "tsx",
-    "chapter_file": "chapter-036.md",
-    "line": 465,
-    "extracted_file": "src\\代码清单36-14_ 四种字典共用 CategoryDictList.tsx",
-    "source": "code/lab-management-system/src/features/dicts/CategoryDictList.tsx"
-  },
-  {
-    "title": "代码清单37-1: 任务分配页状态结构",
-    "lang": "tsx",
-    "chapter_file": "chapter-037.md",
-    "line": 40,
-    "extracted_file": "src\\代码清单37-1_ 任务分配页状态结构.tsx",
-    "source": "code/lab-management-system/src/features/task-assignment/TaskAssignmentPage.tsx"
-  },
-  {
-    "title": "代码清单37-2: 数据录入页状态结构",
-    "lang": "tsx",
-    "chapter_file": "chapter-037.md",
-    "line": 81,
-    "extracted_file": "src\\代码清单37-2_ 数据录入页状态结构.tsx",
-    "source": "code/lab-management-system/src/features/data-entry/DataEntryPage.tsx"
-  },
-  {
-    "title": "代码清单37-3: 自动评定逻辑",
-    "lang": "tsx",
-    "chapter_file": "chapter-037.md",
-    "line": 109,
-    "extracted_file": "src\\代码清单37-3_ 自动评定逻辑.tsx",
-    "source": "code/lab-management-system/src/features/data-entry/DataEntryPage.tsx"
-  },
-  {
-    "title": "代码清单37-4: 人工改判状态写入",
-    "lang": "tsx",
-    "chapter_file": "chapter-037.md",
-    "line": 139,
-    "extracted_file": "src\\代码清单37-4_ 人工改判状态写入.tsx",
-    "source": "code/lab-management-system/src/features/data-entry/DataEntryPage.tsx"
-  },
-  {
-    "title": "代码清单37-5: 报告审核页与可撤回",
-    "lang": "tsx",
-    "chapter_file": "chapter-037.md",
-    "line": 165,
-    "extracted_file": "src\\代码清单37-5_ 报告审核页与可撤回.tsx",
-    "source": "code/lab-management-system/src/features/reports/ReportReviewPage.tsx"
-  },
-  {
-    "title": "代码清单37-6: 报告批准页动作",
-    "lang": "tsx",
-    "chapter_file": "chapter-037.md",
-    "line": 207,
-    "extracted_file": "src\\代码清单37-6_ 报告批准页动作.tsx",
-    "source": "code/lab-management-system/src/features/reports/ReportApprovePage.tsx"
-  },
-  {
-    "title": "代码清单37-7: 报告发放页签发时间写入",
-    "lang": "tsx",
-    "chapter_file": "chapter-037.md",
-    "line": 255,
-    "extracted_file": "src\\代码清单37-7_ 报告发放页签发时间写入.tsx",
-    "source": "code/lab-management-system/src/features/reports/ReportIssuePage.tsx"
-  },
-  {
-    "title": "代码清单37-8: 报告归档页标记写入",
-    "lang": "tsx",
-    "chapter_file": "chapter-037.md",
-    "line": 302,
-    "extracted_file": "src\\代码清单37-8_ 报告归档页标记写入.tsx",
-    "source": "code/lab-management-system/src/features/reports/ReportArchivePage.tsx"
-  },
-  {
-    "title": "代码清单37-9: 汇总页聚合统计",
-    "lang": "tsx",
-    "chapter_file": "chapter-037.md",
-    "line": 339,
-    "extracted_file": "src\\代码清单37-9_ 汇总页聚合统计.tsx",
-    "source": "code/lab-management-system/src/features/summary/SummaryPage.tsx"
-  },
-  {
-    "title": "代码清单38-1: 合同列表组件测试",
-    "lang": "tsx",
-    "chapter_file": "chapter-038.md",
-    "line": 31,
-    "extracted_file": "src\\代码清单38-1_ 合同列表组件测试.tsx",
-    "source": "code/lab-management-system/src/features/contracts/ContractList.tsx"
-  },
-  {
-    "title": "代码清单38-2: 接样单列表三态过滤测试",
-    "lang": "tsx",
-    "chapter_file": "chapter-038.md",
-    "line": 70,
-    "extracted_file": "src\\代码清单38-2_ 接样单列表三态过滤测试.tsx",
-    "source": "code/lab-management-system/src/features/receipts/ReceiptList.tsx"
-  },
-  {
-    "title": "代码清单38-3: 数据录入页自动评定测试",
-    "lang": "tsx",
-    "chapter_file": "chapter-038.md",
+    "chapter_file": "chapter-034.md",
     "line": 108,
-    "extracted_file": "src\\代码清单38-3_ 数据录入页自动评定测试.tsx",
-    "source": "code/lab-management-system/src/features/data-entry/DataEntryPage.tsx"
+    "extracted_file": "src\\代码清单34-2_ 认证状态真相——模块级 store.tsx",
+    "source": "code/lab-management-system-react/src/state/auth-context.tsx"
   },
   {
-    "title": "代码清单38-4: 报告审核页权限可见性测试",
+    "title": "代码清单34-3: Context 视图层——AuthProvider 与 useAuth",
     "lang": "tsx",
-    "chapter_file": "chapter-038.md",
-    "line": 148,
-    "extracted_file": "src\\代码清单38-4_ 报告审核页权限可见性测试.tsx",
-    "source": "code/lab-management-system/src/features/reports/ReportReviewPage.tsx"
+    "chapter_file": "chapter-034.md",
+    "line": 134,
+    "extracted_file": "src\\代码清单34-3_ Context 视图层——AuthProvider 与 useAuth.tsx",
+    "source": "code/lab-management-system-react/src/state/auth-context.tsx"
   },
   {
-    "title": "代码清单38-5: 报告批准页批量操作测试",
+    "title": "代码清单34-4: 路由守卫 useRequireAuth",
+    "lang": "ts",
+    "chapter_file": "chapter-034.md",
+    "line": 182,
+    "extracted_file": "src\\代码清单34-4_ 路由守卫 useRequireAuth.ts",
+    "source": "code/lab-management-system-react/src/state/require-auth.ts"
+  },
+  {
+    "title": "代码清单34-5: 动态菜单数据获取 useBackendMenus",
     "lang": "tsx",
-    "chapter_file": "chapter-038.md",
-    "line": 191,
-    "extracted_file": "src\\代码清单38-5_ 报告批准页批量操作测试.tsx",
-    "source": "code/lab-management-system/src/features/reports/ReportApprovePage.tsx"
+    "chapter_file": "chapter-034.md",
+    "line": 229,
+    "extracted_file": "src\\代码清单34-5_ 动态菜单数据获取 useBackendMenus.tsx",
+    "source": "code/lab-management-system-react/src/components/app/sidebar-nav.tsx"
   },
   {
-    "title": "代码清单38-6: 报告发放页发放流程测试",
+    "title": "代码清单34-6: 布局壳 AppShell——守卫提升、Outlet 与登出",
     "lang": "tsx",
-    "chapter_file": "chapter-038.md",
-    "line": 227,
-    "extracted_file": "src\\代码清单38-6_ 报告发放页发放流程测试.tsx",
-    "source": "code/lab-management-system/src/features/reports/ReportIssuePage.tsx"
+    "chapter_file": "chapter-034.md",
+    "line": 289,
+    "extracted_file": "src\\代码清单34-6_ 布局壳 AppShell——守卫提升、Outlet 与登出.tsx",
+    "source": "code/lab-management-system-react/src/components/app/app-shell.tsx"
   },
   {
-    "title": "代码清单38-7: 报告归档页归档操作测试",
+    "title": "代码清单34-7: 路由表——公开路由与受保护路由分区",
     "lang": "tsx",
-    "chapter_file": "chapter-038.md",
-    "line": 269,
-    "extracted_file": "src\\代码清单38-7_ 报告归档页归档操作测试.tsx",
-    "source": "code/lab-management-system/src/features/reports/ReportArchivePage.tsx"
+    "chapter_file": "chapter-034.md",
+    "line": 365,
+    "extracted_file": "src\\代码清单34-7_ 路由表——公开路由与受保护路由分区.tsx",
+    "source": "code/lab-management-system-react/src/App.tsx"
   },
   {
-    "title": "代码清单38-8: 合同到归档端到端流程集成测试",
+    "title": "代码清单35-1: ContractsList——CRUD 骨架：Mode 状态机与手写刷新",
     "lang": "tsx",
-    "chapter_file": "chapter-038.md",
-    "line": 311,
-    "extracted_file": "src\\代码清单38-8_ 合同到归档端到端流程集成测试.tsx",
-    "source": "code/lab-management-system/src/features/contracts/ContractList.tsx, code/lab-management-system/src/features/receipts/ReceiptList.tsx, code/lab-management-system/src/features/data-entry/DataEntryPage.tsx, code/lab-management-system/src/features/reports/ReportReviewPage.tsx, code/lab-management-system/src/features/reports/ReportApprovePage.tsx, code/lab-management-system/src/features/reports/ReportIssuePage.tsx, code/lab-management-system/src/features/reports/ReportArchivePage.tsx"
+    "chapter_file": "chapter-035.md",
+    "line": 27,
+    "extracted_file": "src\\代码清单35-1_ ContractsList——CRUD 骨架：Mode 状态机与手写刷新.tsx",
+    "source": "code/lab-management-system-react/src/features/contracts/ContractsList.tsx"
   },
   {
-    "title": "代码清单39-1: 租户布局与切换",
+    "title": "代码清单35-2: ReceiptsList——三态流程过滤与 act 提交",
+    "lang": "tsx",
+    "chapter_file": "chapter-035.md",
+    "line": 149,
+    "extracted_file": "src\\代码清单35-2_ ReceiptsList——三态流程过滤与 act 提交.tsx",
+    "source": "code/lab-management-system-react/src/features/receipts/ReceiptsList.tsx"
+  },
+  {
+    "title": "代码清单35-3: useMutation 接线示例——act 提交与缓存失效(教学演示,非仓内既有接线)",
+    "lang": "tsx",
+    "chapter_file": "chapter-035.md",
+    "line": 238,
+    "extracted_file": "src\\代码清单35-3_ useMutation 接线示例——act 提交与缓存失效(教学演示,非仓内既有接线).tsx",
+    "source": null
+  },
+  {
+    "title": "代码清单35-4: SampleExtFieldsModal——数据驱动的扩展属性补录",
+    "lang": "tsx",
+    "chapter_file": "chapter-035.md",
+    "line": 252,
+    "extracted_file": "src\\代码清单35-4_ SampleExtFieldsModal——数据驱动的扩展属性补录.tsx",
+    "source": "code/lab-management-system-react/src/features/data-entry/SampleExtFieldsModal.tsx"
+  },
+  {
+    "title": "代码清单35-5: ReceiptDetail——详情字段墙与流程历史时间线",
+    "lang": "tsx",
+    "chapter_file": "chapter-035.md",
+    "line": 351,
+    "extracted_file": "src\\代码清单35-5_ ReceiptDetail——详情字段墙与流程历史时间线.tsx",
+    "source": "code/lab-management-system-react/src/features/receipts/ReceiptDetail.tsx"
+  },
+  {
+    "title": "代码清单35-6: CategoryDictList——endpoint/title/dataFn 参数化的泛型码表页",
+    "lang": "tsx",
+    "chapter_file": "chapter-035.md",
+    "line": 451,
+    "extracted_file": "src\\代码清单35-6_ CategoryDictList——endpoint_title_dataFn 参数化的泛型码表页.tsx",
+    "source": "code/lab-management-system-react/src/features/dicts/CategoryDictList.tsx"
+  },
+  {
+    "title": "代码清单36-1: InspectionCapabilityList——头注释与查找表家族：一个组件的参数化底座",
+    "lang": "tsx",
+    "chapter_file": "chapter-036.md",
+    "line": 21,
+    "extracted_file": "src\\代码清单36-1_ InspectionCapabilityList——头注释与查找表家族：一个组件的参数化底座.tsx",
+    "source": "code/lab-management-system-react/src/features/inspection-capability/InspectionCapabilityList.tsx"
+  },
+  {
+    "title": "代码清单36-2: InspectionCapabilityList——parameters 分支：三维筛选的客户端交集",
+    "lang": "tsx",
+    "chapter_file": "chapter-036.md",
+    "line": 94,
+    "extracted_file": "src\\代码清单36-2_ InspectionCapabilityList——parameters 分支：三维筛选的客户端交集.tsx",
+    "source": "code/lab-management-system-react/src/features/inspection-capability/InspectionCapabilityList.tsx"
+  },
+  {
+    "title": "代码清单36-5: CalculationMethodList——两段复合主键（摘录）",
+    "lang": "tsx",
+    "chapter_file": "chapter-036.md",
+    "line": 151,
+    "extracted_file": "src\\代码清单36-5_ CalculationMethodList——两段复合主键（摘录）.tsx",
+    "source": "code/lab-management-system-react/src/features/inspection-capability/CalculationMethodList.tsx"
+  },
+  {
+    "title": "代码清单36-6: TechnicalRequirementList——三段组合键与引用保护文案（摘录）",
+    "lang": "tsx",
+    "chapter_file": "chapter-036.md",
+    "line": 205,
+    "extracted_file": "src\\代码清单36-6_ TechnicalRequirementList——三段组合键与引用保护文案（摘录）.tsx",
+    "source": "code/lab-management-system-react/src/features/inspection-capability/TechnicalRequirementList.tsx"
+  },
+  {
+    "title": "代码清单36-4: ParameterStandardLinkDialog——toggle 即时保存：Set 先行增删与 busyCode 禁用",
+    "lang": "tsx",
+    "chapter_file": "chapter-036.md",
+    "line": 247,
+    "extracted_file": "src\\代码清单36-4_ ParameterStandardLinkDialog——toggle 即时保存：Set 先行增删与 busyCode 禁用.tsx",
+    "source": "code/lab-management-system-react/src/features/inspection-capability/ParameterStandardLinkDialog.tsx"
+  },
+  {
+    "title": "代码清单36-3: InspectionCapabilityList——引用保护删除：confirmDelete 与确认弹窗",
+    "lang": "tsx",
+    "chapter_file": "chapter-036.md",
+    "line": 333,
+    "extracted_file": "src\\代码清单36-3_ InspectionCapabilityList——引用保护删除：confirmDelete 与确认弹窗.tsx",
+    "source": "code/lab-management-system-react/src/features/inspection-capability/InspectionCapabilityList.tsx"
+  },
+  {
+    "title": "代码清单37-1: TaskAssignmentList——队列过滤、PUT 专用端点与三连（摘录）",
+    "lang": "tsx",
+    "chapter_file": "chapter-037.md",
+    "line": 33,
+    "extracted_file": "src\\代码清单37-1_ TaskAssignmentList——队列过滤、PUT 专用端点与三连（摘录）.tsx",
+    "source": "code/lab-management-system-react/src/features/task-assignment/TaskAssignmentList.tsx"
+  },
+  {
+    "title": "代码清单37-2: DataEntryPage——EntryModal：并发拉取、模型解析与检测记录保存（摘录）",
+    "lang": "tsx",
+    "chapter_file": "chapter-037.md",
+    "line": 95,
+    "extracted_file": "src\\代码清单37-2_ DataEntryPage——EntryModal：并发拉取、模型解析与检测记录保存（摘录）.tsx",
+    "source": "code/lab-management-system-react/src/features/data-entry/DataEntryPage.tsx"
+  },
+  {
+    "title": "代码清单37-3: SoilCompactionDegreeCard——自动评定：逐行计算与整卡收口（摘录）",
+    "lang": "tsx",
+    "chapter_file": "chapter-037.md",
+    "line": 183,
+    "extracted_file": "src\\代码清单37-3_ SoilCompactionDegreeCard——自动评定：逐行计算与整卡收口（摘录）.tsx",
+    "source": "code/lab-management-system-react/src/features/data-entry/models/SoilCompactionDegreeCard.tsx"
+  },
+  {
+    "title": "代码清单37-4: ReportReviewPage——17 行的页面包装",
+    "lang": "tsx",
+    "chapter_file": "chapter-037.md",
+    "line": 239,
+    "extracted_file": "src\\代码清单37-4_ ReportReviewPage——17 行的页面包装.tsx",
+    "source": "code/lab-management-system-react/src/pages/ReportReviewPage.tsx"
+  },
+  {
+    "title": "代码清单37-5: ReportPhasePage——STAGE_ACT 查找表、批量提交与退回（摘录）",
+    "lang": "tsx",
+    "chapter_file": "chapter-037.md",
+    "line": 261,
+    "extracted_file": "src\\代码清单37-5_ ReportPhasePage——STAGE_ACT 查找表、批量提交与退回（摘录）.tsx",
+    "source": "code/lab-management-system-react/src/features/reports/ReportPhasePage.tsx"
+  },
+  {
+    "title": "代码清单37-6: SummaryList——独立的 STATUS_LABEL 翻译表与双 Badge 渲染（摘录）",
+    "lang": "tsx",
+    "chapter_file": "chapter-037.md",
+    "line": 354,
+    "extracted_file": "src\\代码清单37-6_ SummaryList——独立的 STATUS_LABEL 翻译表与双 Badge 渲染（摘录）.tsx",
+    "source": "code/lab-management-system-react/src/features/summary/SummaryList.tsx"
+  },
+  {
+    "title": "代码清单39-1: main.tsx——QueryClientProvider 第一次真正包住组件树",
     "lang": "tsx",
     "chapter_file": "chapter-039.md",
     "line": 29,
-    "extracted_file": "src\\代码清单39-1_ 租户布局与切换.tsx",
-    "source": "code/saas-identity-platform/src/features/tenant/TenantLayout.tsx"
+    "extracted_file": "src\\代码清单39-1_ main.tsx——QueryClientProvider 第一次真正包住组件树.tsx",
+    "source": "code/saas-identity-platform-react/src/main.tsx"
   },
   {
-    "title": "代码清单39-2: 平台租户列表",
+    "title": "代码清单39-2: TenantListPage——第一处生产级 useQuery 与三个 useMutation",
     "lang": "tsx",
     "chapter_file": "chapter-039.md",
-    "line": 90,
-    "extracted_file": "src\\代码清单39-2_ 平台租户列表.tsx",
-    "source": "code/saas-identity-platform/src/features/tenant/TenantList.tsx"
+    "line": 66,
+    "extracted_file": "src\\代码清单39-2_ TenantListPage——第一处生产级 useQuery 与三个 useMutation.tsx",
+    "source": "code/saas-identity-platform-react/src/pages/TenantListPage.tsx"
   },
   {
-    "title": "代码清单39-3: 租户表单弹窗",
+    "title": "代码清单39-3: TenantApplicationsListPage——tenantId 进 queryKey，缓存按租户分片",
+    "lang": "tsx",
+    "chapter_file": "chapter-039.md",
+    "line": 113,
+    "extracted_file": "src\\代码清单39-3_ TenantApplicationsListPage——tenantId 进 queryKey，缓存按租户分片.tsx",
+    "source": "code/saas-identity-platform-react/src/pages/TenantApplicationsListPage.tsx"
+  },
+  {
+    "title": "代码清单39-4: tenant-switcher——切换即换发",
     "lang": "tsx",
     "chapter_file": "chapter-039.md",
     "line": 164,
-    "extracted_file": "src\\代码清单39-3_ 租户表单弹窗.tsx",
-    "source": "code/saas-identity-platform/src/features/tenant/TenantFormModal.tsx"
+    "extracted_file": "src\\代码清单39-4_ tenant-switcher——切换即换发.tsx",
+    "source": "code/saas-identity-platform-react/src/components/tenant-switcher.tsx"
   },
   {
-    "title": "代码清单39-4: 租户详情与编辑",
-    "lang": "tsx",
-    "chapter_file": "chapter-039.md",
-    "line": 227,
-    "extracted_file": "src\\代码清单39-4_ 租户详情与编辑.tsx",
-    "source": "code/saas-identity-platform/src/pages/TenantDetail.tsx"
-  },
-  {
-    "title": "代码清单39-5: 租户切换组件",
-    "lang": "tsx",
-    "chapter_file": "chapter-039.md",
-    "line": 297,
-    "extracted_file": "src\\代码清单39-5_ 租户切换组件.tsx",
-    "source": "code/saas-identity-platform/src/features/tenant/TenantSwitcher.tsx"
-  },
-  {
-    "title": "代码清单40-1: SSO 回调处理",
+    "title": "代码清单40-1: LoginPage——登录主链路：mutation 提交、token 校验、写会话、423 锁定",
     "lang": "tsx",
     "chapter_file": "chapter-040.md",
-    "line": 21,
-    "extracted_file": "src\\代码清单40-1_ SSO 回调处理.tsx",
-    "source": "code/saas-identity-platform/src/features/sso/SsoCallback.tsx"
-  },
-  {
-    "title": "代码清单40-2: 登录入口页",
-    "lang": "tsx",
-    "chapter_file": "chapter-040.md",
-    "line": 124,
-    "extracted_file": "src\\代码清单40-2_ 登录入口页.tsx",
-    "source": "code/saas-identity-platform/src/pages/Login.tsx"
-  },
-  {
-    "title": "代码清单40-3: 角色列表页",
-    "lang": "tsx",
-    "chapter_file": "chapter-040.md",
-    "line": 199,
-    "extracted_file": "src\\代码清单40-3_ 角色列表页.tsx",
-    "source": "code/saas-identity-platform/src/features/rbac/RoleList.tsx"
-  },
-  {
-    "title": "代码清单40-4: 角色表单校验",
-    "lang": "tsx",
-    "chapter_file": "chapter-040.md",
-    "line": 348,
-    "extracted_file": "src\\代码清单40-4_ 角色表单校验.tsx",
-    "source": "code/saas-identity-platform/src/features/rbac/RoleFormModal.tsx"
-  },
-  {
-    "title": "代码清单40-5: 角色菜单权限绑定",
-    "lang": "tsx",
-    "chapter_file": "chapter-040.md",
-    "line": 489,
-    "extracted_file": "src\\代码清单40-5_ 角色菜单权限绑定.tsx",
-    "source": "code/saas-identity-platform/src/features/rbac/MenuPermissions.tsx"
-  },
-  {
-    "title": "代码清单40-6: 权限组管理",
-    "lang": "tsx",
-    "chapter_file": "chapter-040.md",
-    "line": 633,
-    "extracted_file": "src\\代码清单40-6_ 权限组管理.tsx",
-    "source": "code/saas-identity-platform/src/features/permissionGroups/PermissionGroupList.tsx"
-  },
-  {
-    "title": "代码清单40-7: 用户组管理",
-    "lang": "tsx",
-    "chapter_file": "chapter-040.md",
-    "line": 788,
-    "extracted_file": "src\\代码清单40-7_ 用户组管理.tsx",
-    "source": "code/saas-identity-platform/src/features/userGroups/UserGroupList.tsx"
-  },
-  {
-    "title": "代码清单41-1: 组织树 CRUD",
-    "lang": "tsx",
-    "chapter_file": "chapter-041.md",
     "line": 15,
-    "extracted_file": "src\\代码清单41-1_ 组织树 CRUD.tsx",
-    "source": "code/saas-identity-platform/src/features/orgs/OrgTree.tsx"
+    "extracted_file": "src\\代码清单40-1_ LoginPage——登录主链路：mutation 提交、token 校验、写会话、423 锁定.tsx",
+    "source": "code/saas-identity-platform-react/src/pages/LoginPage.tsx"
   },
   {
-    "title": "代码清单41-2: 组织节点表单弹窗",
+    "title": "代码清单40-2: tenant-context——会话的落盘、写入与清理",
+    "lang": "tsx",
+    "chapter_file": "chapter-040.md",
+    "line": 71,
+    "extracted_file": "src\\代码清单40-2_ tenant-context——会话的落盘、写入与清理.tsx",
+    "source": "code/saas-identity-platform-react/src/state/tenant-context.tsx"
+  },
+  {
+    "title": "代码清单40-3: LoginPage——OAuth 授权码流的前端两腿",
+    "lang": "tsx",
+    "chapter_file": "chapter-040.md",
+    "line": 137,
+    "extracted_file": "src\\代码清单40-3_ LoginPage——OAuth 授权码流的前端两腿.tsx",
+    "source": "code/saas-identity-platform-react/src/pages/LoginPage.tsx"
+  },
+  {
+    "title": "代码清单40-4: RoleListPage——角色的 CRUD 与菜单授权入口",
+    "lang": "tsx",
+    "chapter_file": "chapter-040.md",
+    "line": 225,
+    "extracted_file": "src\\代码清单40-4_ RoleListPage——角色的 CRUD 与菜单授权入口.tsx",
+    "source": "code/saas-identity-platform-react/src/pages/RoleListPage.tsx"
+  },
+  {
+    "title": "代码清单40-5: RoleMenuGrantPage——granted Set 与整批覆盖式保存",
+    "lang": "tsx",
+    "chapter_file": "chapter-040.md",
+    "line": 260,
+    "extracted_file": "src\\代码清单40-5_ RoleMenuGrantPage——granted Set 与整批覆盖式保存.tsx",
+    "source": "code/saas-identity-platform-react/src/pages/RoleMenuGrantPage.tsx"
+  },
+  {
+    "title": "代码清单40-6: MenuTreePage——扁平数据自构树与第三套 status",
+    "lang": "tsx",
+    "chapter_file": "chapter-040.md",
+    "line": 322,
+    "extracted_file": "src\\代码清单40-6_ MenuTreePage——扁平数据自构树与第三套 status.tsx",
+    "source": "code/saas-identity-platform-react/src/pages/MenuTreePage.tsx"
+  },
+  {
+    "title": "代码清单40-7: nav-items——静态 6 项清单（动态导航未接线的仓内自证）",
+    "lang": "tsx",
+    "chapter_file": "chapter-040.md",
+    "line": 392,
+    "extracted_file": "src\\代码清单40-7_ nav-items——静态 6 项清单（动态导航未接线的仓内自证）.tsx",
+    "source": "code/saas-identity-platform-react/src/components/app/nav-items.tsx"
+  },
+  {
+    "title": "代码清单40-8: app-shell——tenantForNav 占位符替换与登出",
+    "lang": "tsx",
+    "chapter_file": "chapter-040.md",
+    "line": 464,
+    "extracted_file": "src\\代码清单40-8_ app-shell——tenantForNav 占位符替换与登出.tsx",
+    "source": "code/saas-identity-platform-react/src/components/app/app-shell.tsx"
+  },
+  {
+    "title": "代码清单41-1: UserListPage——member 与 user 双形态归一",
     "lang": "tsx",
     "chapter_file": "chapter-041.md",
-    "line": 59,
-    "extracted_file": "src\\代码清单41-2_ 组织节点表单弹窗.tsx",
-    "source": "code/saas-identity-platform/src/features/orgs/OrgNodeFormModal.tsx"
+    "line": 17,
+    "extracted_file": "src\\代码清单41-1_ UserListPage——member 与 user 双形态归一.tsx",
+    "source": "code/saas-identity-platform-react/src/pages/UserListPage.tsx"
   },
   {
-    "title": "代码清单41-3: 用户查询与分页",
+    "title": "代码清单41-2: UserListPage——创建二步绑定与整批角色分配",
     "lang": "tsx",
     "chapter_file": "chapter-041.md",
-    "line": 107,
-    "extracted_file": "src\\代码清单41-3_ 用户查询与分页.tsx",
-    "source": "code/saas-identity-platform/src/features/users/UserList.tsx"
+    "line": 79,
+    "extracted_file": "src\\代码清单41-2_ UserListPage——创建二步绑定与整批角色分配.tsx",
+    "source": "code/saas-identity-platform-react/src/pages/UserListPage.tsx"
   },
   {
-    "title": "代码清单41-4: 按钮级权限控制",
+    "title": "代码清单41-3: admin-clients——应用注册的契约端点",
     "lang": "tsx",
     "chapter_file": "chapter-041.md",
-    "line": 147,
-    "extracted_file": "src\\代码清单41-4_ 按钮级权限控制.tsx",
-    "source": "code/saas-identity-platform/src/features/users/UserList.tsx"
+    "line": 142,
+    "extracted_file": "src\\代码清单41-3_ admin-clients——应用注册的契约端点.tsx",
+    "source": "code/saas-identity-platform-react/src/api/endpoints/admin-clients/admin-clients.ts"
   },
   {
-    "title": "代码清单41-5: 岗位表单弹窗",
+    "title": "代码清单41-4: AppListPage——toClientInput、启停 mutation 与状态徽标",
     "lang": "tsx",
     "chapter_file": "chapter-041.md",
-    "line": 177,
-    "extracted_file": "src\\代码清单41-5_ 岗位表单弹窗.tsx",
-    "source": "code/saas-identity-platform/src/features/positions/PositionList.tsx"
+    "line": 153,
+    "extracted_file": "src\\代码清单41-4_ AppListPage——toClientInput、启停 mutation 与状态徽标.tsx",
+    "source": "code/saas-identity-platform-react/src/pages/AppListPage.tsx"
   },
   {
-    "title": "代码清单41-6: 审计日志 Tab 分流",
+    "title": "代码清单41-5: TenantApplicationsListPage——订阅弹窗与取消订阅级联",
     "lang": "tsx",
     "chapter_file": "chapter-041.md",
-    "line": 239,
-    "extracted_file": "src\\代码清单41-6_ 审计日志 Tab 分流.tsx",
-    "source": "code/saas-identity-platform/src/features/audit/AuditLogList.tsx"
-  },
-  {
-    "title": "代码清单41-7: 审计日志导出 CSV",
-    "lang": "tsx",
-    "chapter_file": "chapter-041.md",
-    "line": 280,
-    "extracted_file": "src\\代码清单41-7_ 审计日志导出 CSV.tsx",
-    "source": "code/saas-identity-platform/src/features/audit/AuditLogList.tsx"
-  },
-  {
-    "title": "代码清单42-1: 登录安全策略页",
-    "lang": "tsx",
-    "chapter_file": "chapter-042.md",
-    "line": 48,
-    "extracted_file": "src\\代码清单42-1_ 登录安全策略页.tsx",
-    "source": "code/saas-identity-platform/src/pages/LoginSecurity.tsx"
-  },
-  {
-    "title": "代码清单42-2: 密码策略字段布局",
-    "lang": "tsx",
-    "chapter_file": "chapter-042.md",
-    "line": 70,
-    "extracted_file": "src\\代码清单42-2_ 密码策略字段布局.tsx",
-    "source": "code/saas-identity-platform/src/pages/PasswordPolicy.tsx"
-  },
-  {
-    "title": "代码清单42-3: 通知配置入口扫描",
-    "lang": "tsx",
-    "chapter_file": "chapter-042.md",
-    "line": 96,
-    "extracted_file": "src\\代码清单42-3_ 通知配置入口扫描.tsx",
-    "source": "code/saas-identity-platform/src/pages/NotificationConfig.tsx"
-  },
-  {
-    "title": "代码清单42-4: 风险评分阈值滑块",
-    "lang": "tsx",
-    "chapter_file": "chapter-042.md",
-    "line": 110,
-    "extracted_file": "src\\代码清单42-4_ 风险评分阈值滑块.tsx",
-    "source": "code/saas-identity-platform/src/pages/RiskControl.tsx"
-  },
-  {
-    "title": "代码清单42-5: 平台配置只读页",
-    "lang": "tsx",
-    "chapter_file": "chapter-042.md",
-    "line": 133,
-    "extracted_file": "src\\代码清单42-5_ 平台配置只读页.tsx",
-    "source": "code/saas-identity-platform/src/pages/PlatformConfig.tsx"
-  },
-  {
-    "title": "代码清单42-6: Nginx SPA fallback",
-    "lang": "nginx",
-    "chapter_file": "chapter-042.md",
-    "line": 184,
-    "extracted_file": "src\\代码清单42-6_ Nginx SPA fallback.conf",
-    "source": "code/saas-identity-platform/deploy/nginx.conf"
-  },
-  {
-    "title": "代码清单42-7: Nginx API 反向代理",
-    "lang": "nginx",
-    "chapter_file": "chapter-042.md",
-    "line": 193,
-    "extracted_file": "src\\代码清单42-7_ Nginx API 反向代理.conf",
-    "source": "code/saas-identity-platform/deploy/nginx.conf"
+    "line": 210,
+    "extracted_file": "src\\代码清单41-5_ TenantApplicationsListPage——订阅弹窗与取消订阅级联.tsx",
+    "source": "code/saas-identity-platform-react/src/pages/TenantApplicationsListPage.tsx"
   }
 ]

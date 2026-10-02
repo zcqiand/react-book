@@ -1,95 +1,51 @@
 # React从入门到项目实践 - 代码清单
 
-> **本书配套代码示例库** — 从章节中提取的完整可运行代码片段索引
-
 ## 关于本书
 
-React 是当下最主流的前端框架之一,本书基于 React 19.x + 5.x + React Router 7.x + useState/useReducer + Zustand 从零基础带到独立交付企业级项目。
+《React 从入门到项目实践》是一本基于 React 19 + TypeScript 的现代前端开发完全指南：从第一行代码出发，带你走到能独立交付企业级前端项目。全书技术栈锁定 React 19.x + TypeScript 5.x，路由用 React Router 7，状态管理讲透 Context + Zustand，样式用 Tailwind CSS 4，构建用 Vite，测试用 Vitest + React Testing Library，并覆盖 Server Components、Actions、use API、React Compiler 等 React 19 全新特性。
 
-本书的每一章都在前一章基础上加一层新能力,最终带你把零散的语法点串成可独立交付的项目工程。
+全书 42 章按四个学习弧线展开：基础篇建立「UI = f(state)」的组件化心智模型；进阶篇讲透 Hooks 核心（含 useEffect 闭包陷阱等分水岭内容）与 TypeScript 集成；综合能力篇攻克路由、状态选型、错误边界、性能优化与组件测试；项目实战篇完整交付两个企业级项目——建筑工程实验室管理系统与 SaaS 统一身份平台。每章都有可运行的交付成果，每个技术选型都附带适用场景与取舍分析。
+
+如果你有基础 HTML/CSS 和少量 JavaScript 经验，希望系统掌握 React 并最终独立交付企业级项目，这本书适合你：无论是准备进入或刚转入前端的求职者、工作中被要求补齐 React 的工程师、在 React 18 及更早版本项目里想升级到 React 19 的开发者，还是需要一个人完成从开发到部署全流程的独立开发者与小团队。
 
 ## 本书特点
 
-**第一,真实工程化体系。** 全书围绕一套可跑通的现代工程栈展开,不是孤立的 API 罗列,而是从构建、测试、部署到上线的完整链路。
+**第一，决策框架驱动。** 每个技术选型——useState / useReducer / Zustand、CSR / SSR / RSC、样式与测试方案——都给出「什么时候用、为什么」的判断标准，学完面对任何选型都有自己的依据，而不是死记最佳实践。
 
-**第二,决策框架驱动。** 每个技术选型都给「什么时候用 / 为什么」的判断标准,帮助读者在真实项目中做权衡,不是死记最佳实践。
+**第二，反例驱动教学。** 基础部分每章必有反例：先展示错误写法并运行报错，再标注关键行讲透为什么错，最后给出正确写法，帮读者在踩坑之前建立工程直觉。
 
-**第三,React 核心能力全覆盖。** 响应式系统、组件化、路由、状态管理、测试 等关键模块都有专题讲解。
+**第三，TypeScript First。** 从第 4 章起代码即使用 TypeScript 类型标注，第 16 章系统讲解泛型组件、satisfies 运算符等完整体系，类型思维贯穿全书而非附录式补充。
 
-**第四,反例驱动教学。** 基础部分先展示错误写法、再讲透为什么错,帮助读者建立工程直觉。
+**第四，两个企业级实战项目。** 卷四的两个案例与真实工作任务同量级——实验室管理系统覆盖检测流程引擎与测试交付，SaaS 统一身份平台覆盖多租户、RBAC 与 SSO——学完即拥有两份能写进简历的作品集。
 
-## 谁应该读这本书
+## 案例仓库
 
-如果你有少量编程经验,希望系统掌握 React 并最终能独立交付企业级项目,这本书适合你。你可能是：
+| 仓库名 | 说明 |
+| :--- | :--- |
+| [lab-management-system-react](https://github.com/zcqiand/lab-management-system-react) @ v0.3.29-20260924 | React 19.2 + TypeScript 5.7 + Vite 8.2 工程，React Router 7.9 路由，React Query 5 + Context 状态管理，orval 生成的 axios client（OpenAPI）数据层，shadcn/ui + Tailwind 4 语义 token 界面，Vitest 4 + RTL 测试，后端 env 驱动单 URL |
+| [saas-identity-platform-react](https://github.com/zcqiand/saas-identity-platform-react) @ v0.3.44-20260925 | React 19 + TypeScript 5.7 + Vite 6 工程，React Router 7 路由，React Query 5 + Context 状态管理，orval 生成的 axios client（OpenAPI）数据层，shadcn/ui + Tailwind 4 语义 token 界面，Vitest 2.1 + RTL 测试，MSW 2.7 接口 Mock |
 
-- 在互联网公司工作的工程师，希望建立完整的 React 19.x + 5.x 知识体系
-- 独立开发者或小团队成员，需要一个人完成从前端到部署的全流程
-- 从其它框架迁移过来的转型工程师
+> 配套案例仓库为独立可跑工程，已冻结 tag，含完整测试与 CI，clone 即跑。
 
 ## 代码清单说明
 
-本目录包含从书籍章节中提取的 **388** 个代码片段文件,涵盖 React 19.x + 5.x 全栈开发核心知识点。
+本书所有代码清单均收录于本目录，对应书稿中「代码清单 N-M」标题块。
 
-### 📊 代码统计
-
-- **总块数**: 388 个
-- **涉及章节**: 第 1-42 章（卷一至卷四）
-
-### 📋 按编程语言分类
-
-| 语言 | 块数 | 说明 |
-|------|------|------|
-| tsx | 334 | React 组件 |
-| typescript | 18 | 类型定义 |
-| ts | 13 | 类型定义 |
-| text | 7 | 输出/目录树/示意 |
-| bash | 4 | 命令/脚本 |
-| html | 3 | HTML |
-| json | 3 | 配置 |
-| nginx | 3 | Nginx 配置 |
-| css | 2 | 样式 |
-| javascript | 1 | JS 示例 |
-
-### 📂 章节覆盖
-
-- **第 1-9 章**: 基础篇——核心语法、心智模型、组件化起点
-- **第 10-18 章**: 进阶篇——高级 API、TypeScript 深入、组件通信
-- **第 19-28 章**: 综合能力篇——路由、状态、测试、生态工具链
-- **第 29-42 章**: 项目实战篇——企业级案例
-
-### 🗂️ 配套案例仓库
-
-本书配套案例均为**独立可运行**的完整项目，代码即书正文对应的真实实现（已 tag、全量测试真绿，clone 即跑）：
-
-| 案例 | 技术栈 | 仓库地址 |
-|------|--------|---------|
-| 检测管理系统 | React 19 / TypeScript 5 / Vite 6 / Router React Router 7 / State Zustand 5 / Styling Tailwind 4 / Testing Vitest 2 + RTL / Mock MSW 2 | [lab-management-system](https://github.com/zcqiand/lab-management-system) @ v2.0-004 |
-| SaaS 身份平台 | React 19 / TypeScript 5 / Vite 6 / Router React Router 7 / State Zustand 5 / Styling Tailwind 4 / Testing Vitest 2 + RTL / Mock MSW 2 / HTTP axios 1.x / VirtualList react-window 1.8 / Monitoring @sentry/react 8 + web-vitals 4 | [saas-identity-platform](https://github.com/zcqiand/saas-identity-platform) @ v1.3-003 |
-
-本目录（react-book）是**章节代码摘录的索引**；上面的案例仓才是**完整可跑工程**。读者想看真实实现请去案例仓。
-
-## 如何使用代码
-
-每个代码文件都是从对应章节提取的代码片段，文件名格式为 `代码清单{章号}-{序号}_{描述}.{扩展名}`。
-
-## 重新生成 src/
+### 运行环境
 
 ```bash
-python .claude/scripts/extract_code.py output/xr-know-001
+# 本仓代码清单为 .tsx/.ts 片段，需 Node.js 18+ 与 npm；建议放进 Vite 工程运行
+npm create vite@latest my-app -- --template react-ts
+cd my-app
+npm install
+# 将本仓 src/ 下对应的代码清单文件复制进 src/ 后，启动开发服务器查看效果
+npm run dev
 ```
 
-## 配套资源
+### 目录结构
 
-- **读者交流**: 1282301776@qq.com
-
-## ⚠️ 注意事项
-
-1. **代码版本**: 基于 React 19.xx，API 可能随版本更新
-2. **依赖安装**: 完整项目运行请参考各案例仓库的 README
-3. **安全审查**: 生产环境使用前请审查代码，特别是认证和权限部分
-
----
-
-**最后更新**: 2026年07月19日
-**书籍版本**: React 19.x + 5.x
-**代码来源**: [../../output/xr-know-001/chapters](../../output/xr-know-001/chapters)
+```
+src/
+├── 代码清单1-* … 代码清单41-*   # 第 1-41 章，共 357 个清单文件（命名「代码清单N-M_ 描述.扩展名」）
+└── extracted_code_manifest.json   # 全部清单索引（title/lang/chapter_file/line/extracted_file/source）
+```
