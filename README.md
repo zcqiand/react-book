@@ -1,5 +1,7 @@
 # React从入门到项目实践 - 代码清单
 
+简体中文 | [繁體中文](README.zh-TW.md) | [English](README.en.md) | [日本語](README.ja.md)
+
 ## 关于本书
 
 《React 从入门到项目实践》是一本基于 React 19 + TypeScript 的现代前端开发完全指南：从第一行代码出发，带你走到能独立交付企业级前端项目。全书技术栈锁定 React 19.x + TypeScript 5.x，路由用 React Router 7，状态管理讲透 Context + Zustand，样式用 Tailwind CSS 4，构建用 Vite，测试用 Vitest + React Testing Library，并覆盖 Server Components、Actions、use API、React Compiler 等 React 19 全新特性。
