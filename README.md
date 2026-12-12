@@ -1,53 +1,53 @@
-# React从入门到项目实践 - 代码清单
+# React: From Basics to Real-World Projects - Code Listings
 
-简体中文 | [繁體中文](README.zh-TW.md) | [English](README.en.md) | [日本語](README.ja.md)
+English | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | [日本語](README.ja.md)
 
-## 关于本书
+## About This Book
 
-《React 从入门到项目实践》是一本基于 React 19 + TypeScript 的现代前端开发完全指南：从第一行代码出发，带你走到能独立交付企业级前端项目。全书技术栈锁定 React 19.x + TypeScript 5.x，路由用 React Router 7，状态管理讲透 Context + Zustand，样式用 Tailwind CSS 4，构建用 Vite，测试用 Vitest + React Testing Library，并覆盖 Server Components、Actions、use API、React Compiler 等 React 19 全新特性。
+*React: From Basics to Real-World Projects* is a complete, modern guide to front-end development built on React 19 + TypeScript. Starting from the very first line of code, it takes you all the way to independently shipping enterprise-grade front-end projects. The technology stack is locked to React 19.x + TypeScript 5.x throughout, with React Router 7 for routing, a thorough treatment of Context + Zustand for state management, Tailwind CSS 4 for styling, Vite for builds, and Vitest + React Testing Library for testing — plus full coverage of React 19's new capabilities, including Server Components, Actions, the `use` API, and the React Compiler.
 
-全书 42 章按四个学习弧线展开：基础篇建立「UI = f(state)」的组件化心智模型；进阶篇讲透 Hooks 核心（含 useEffect 闭包陷阱等分水岭内容）与 TypeScript 集成；综合能力篇攻克路由、状态选型、错误边界、性能优化与组件测试；项目实战篇完整交付两个企业级项目——建筑工程实验室管理系统与 SaaS 多租户多应用身份平台。每章都有可运行的交付成果，每个技术选型都附带适用场景与取舍分析。
+The 42 chapters unfold along four learning arcs. The fundamentals arc builds the "UI = f(state)" component-based mental model. The intermediate arc covers the core Hooks in depth (including watershed topics such as the useEffect closure trap) and TypeScript integration. The comprehensive-skills arc tackles routing, state-management selection, error boundaries, performance optimization, and component testing. The project arc delivers two enterprise-grade projects end to end — a construction-engineering laboratory management system and a SaaS multi-tenant, multi-application identity platform. Every chapter produces runnable output, and every technology choice comes with a discussion of when it fits and what trade-offs it involves.
 
-如果你有基础 HTML/CSS 和少量 JavaScript 经验，希望系统掌握 React 并最终独立交付企业级项目，这本书适合你：无论是准备进入或刚转入前端的求职者、工作中被要求补齐 React 的工程师、在 React 18 及更早版本项目里想升级到 React 19 的开发者，还是需要一个人完成从开发到部署全流程的独立开发者与小团队。
+If you know basic HTML/CSS and a little JavaScript, and you want to master React systematically until you can deliver enterprise-grade projects on your own, this book is for you: job seekers preparing to enter or recently moved into front-end work, engineers asked to pick up React on the job, developers on React 18 or earlier codebases who want to upgrade to React 19, and independent developers or small teams who need to handle the entire development-to-deployment pipeline solo.
 
-## 本书特点
+## Highlights
 
-**第一，决策框架驱动。** 每个技术选型——useState / useReducer / Zustand、CSR / SSR / RSC、样式与测试方案——都给出「什么时候用、为什么」的判断标准，学完面对任何选型都有自己的依据，而不是死记最佳实践。
+**First, decision frameworks over recipes.** For every technology choice — useState / useReducer / Zustand, CSR / SSR / RSC, styling and testing approaches — the book gives you explicit criteria for "when to use it and why," so that once you finish, you can justify your own decisions on any selection instead of memorizing best practices.
 
-**第二，反例驱动教学。** 基础部分每章必有反例：先展示错误写法并运行报错，再标注关键行讲透为什么错，最后给出正确写法，帮读者在踩坑之前建立工程直觉。
+**Second, counterexample-driven teaching.** Every fundamentals chapter includes counterexamples: it first shows incorrect code and runs it to demonstrate the failure, then annotates the key lines to explain exactly why it is wrong, and finally presents the correct version — building engineering intuition before you step into the pit.
 
-**第三，TypeScript First。** 从第 4 章起代码即使用 TypeScript 类型标注，第 16 章系统讲解泛型组件、satisfies 运算符等完整体系，类型思维贯穿全书而非附录式补充。
+**Third, TypeScript First.** Code carries TypeScript type annotations from Chapter 4 onward, and Chapter 16 covers the complete type system — generic components, the `satisfies` operator, and more. Type-driven thinking runs through the entire book rather than appearing as an appendix-style add-on.
 
-**第四，两个企业级实战项目。** 卷四的两个案例与真实工作任务同量级——实验室管理系统覆盖检测流程引擎与测试交付，SaaS 多租户多应用身份平台覆盖多租户、RBAC 与 SSO——学完即拥有两份能写进简历的作品集。
+**Fourth, two enterprise-grade capstone projects.** The two case studies in Part 4 are on par with real-world work assignments — the laboratory management system covers an inspection workflow engine and test delivery, while the SaaS multi-tenant, multi-application identity platform covers multi-tenancy, RBAC, and SSO. When you finish, you will have two portfolio pieces you can put on your resume.
 
-## 案例仓库
+## Example Repositories
 
-| 仓库名 | 说明 |
+| Repository | Description |
 | :--- | :--- |
-| [lab-management-system-react](https://github.com/zcqiand/lab-management-system-react) @ v0.3.29-20260924 | React 19.2 + TypeScript 5.7 + Vite 8.2 工程，React Router 7.9 路由，React Query 5 + Context 状态管理，orval 生成的 axios client（OpenAPI）数据层，shadcn/ui + Tailwind 4 语义 token 界面，Vitest 4 + RTL 测试，后端 env 驱动单 URL |
-| [saas-identity-platform-react](https://github.com/zcqiand/saas-identity-platform-react) @ v0.3.44-20260925 | React 19 + TypeScript 5.7 + Vite 6 工程，React Router 7 路由，React Query 5 + Context 状态管理，orval 生成的 axios client（OpenAPI）数据层，shadcn/ui + Tailwind 4 语义 token 界面，Vitest 2.1 + RTL 测试，MSW 2.7 接口 Mock |
+| [lab-management-system-react](https://github.com/zcqiand/lab-management-system-react) @ v0.3.29-20260924 | A React 19.2 + TypeScript 5.7 + Vite 8.2 project with React Router 7.9 routing, React Query 5 + Context state management, an orval-generated axios client (OpenAPI) data layer, a shadcn/ui + Tailwind 4 semantic-token UI, Vitest 4 + RTL tests, and a single env-driven backend URL |
+| [saas-identity-platform-react](https://github.com/zcqiand/saas-identity-platform-react) @ v0.3.44-20260925 | A React 19 + TypeScript 5.7 + Vite 6 project with React Router 7 routing, React Query 5 + Context state management, an orval-generated axios client (OpenAPI) data layer, a shadcn/ui + Tailwind 4 semantic-token UI, Vitest 2.1 + RTL tests, and MSW 2.7 for API mocking |
 
-> 配套案例仓库为独立可跑工程，已冻结 tag，含完整测试与 CI，clone 即跑。
+> The companion example repositories are standalone, runnable projects with frozen tags, complete test suites, and CI — clone and run.
 
-## 代码清单说明
+## About the Code Listings
 
-本书所有代码清单均收录于本目录，对应书稿中「代码清单 N-M」标题块。
+All code listings from the book are collected in this directory, matching the "Code Listing N-M" titled blocks in the manuscript.
 
-### 运行环境
+### Running Environment
 
 ```bash
-# 本仓代码清单为 .tsx/.ts 片段，需 Node.js 18+ 与 npm；建议放进 Vite 工程运行
+# The code listings in this repository are .tsx/.ts snippets and require Node.js 18+ and npm; it is recommended to run them inside a Vite project
 npm create vite@latest my-app -- --template react-ts
 cd my-app
 npm install
-# 将本仓 src/ 下对应的代码清单文件复制进 src/ 后，启动开发服务器查看效果
+# Copy the corresponding listing files from this repository's src/ into src/, then start the dev server to see the results
 npm run dev
 ```
 
-### 目录结构
+### Directory Structure
 
 ```
 src/
-├── 代码清单1-* … 代码清单41-*   # 第 1-41 章，共 357 个清单文件（命名「代码清单N-M_ 描述.扩展名」）
-└── extracted_code_manifest.json   # 全部清单索引（title/lang/chapter_file/line/extracted_file/source）
+├── 代码清单1-* … 代码清单41-*   # Chapters 1-41, 357 listing files in total (named "代码清单N-M_ 描述.扩展名")
+└── extracted_code_manifest.json   # Index of all listings (title/lang/chapter_file/line/extracted_file/source)
 ```
