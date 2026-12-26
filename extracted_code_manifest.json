@@ -88,22 +88,6 @@
     "source": null
   },
   {
-    "title": "代码清单3-1: 使用 Vite 创建 React + TypeScript 项目的完整过程",
-    "lang": "text",
-    "chapter_file": "chapter-003.md",
-    "line": 57,
-    "extracted_file": "src\\代码清单3-1_ 使用 Vite 创建 React + TypeScript 项目的完整过程.txt",
-    "source": null
-  },
-  {
-    "title": "代码清单3-2: npm run dev 启动后的终端输出",
-    "lang": "text",
-    "chapter_file": "chapter-003.md",
-    "line": 116,
-    "extracted_file": "src\\代码清单3-2_ npm run dev 启动后的终端输出.txt",
-    "source": null
-  },
-  {
     "title": "代码清单3-3: vite.config.ts 配置文件",
     "lang": "typescript",
     "chapter_file": "chapter-003.md",
@@ -131,7 +115,7 @@
     "title": "代码清单4-2: 反例——class导致报错及修复",
     "lang": "tsx",
     "chapter_file": "chapter-004.md",
-    "line": 57,
+    "line": 55,
     "extracted_file": "src\\代码清单4-2_ 反例——class导致报错及修复.tsx",
     "source": null
   },
@@ -139,7 +123,7 @@
     "title": "代码清单4-3（续）: 修复后的正确写法",
     "lang": "tsx",
     "chapter_file": "chapter-004.md",
-    "line": 75,
+    "line": 73,
     "extracted_file": "src\\代码清单4-3（续）_ 修复后的正确写法.tsx",
     "source": null
   },
@@ -147,7 +131,7 @@
     "title": "代码清单4-4: 最简函数组件",
     "lang": "tsx",
     "chapter_file": "chapter-004.md",
-    "line": 97,
+    "line": 95,
     "extracted_file": "src\\代码清单4-4_ 最简函数组件.tsx",
     "source": null
   },
@@ -155,7 +139,7 @@
     "title": "代码清单4-5: 多组件组合——Header/Content/Footer",
     "lang": "tsx",
     "chapter_file": "chapter-004.md",
-    "line": 116,
+    "line": 114,
     "extracted_file": "src\\代码清单4-5_ 多组件组合——Header_Content_Footer.tsx",
     "source": null
   },
@@ -163,7 +147,7 @@
     "title": "代码清单4-6: 花括号内的JavaScript表达式",
     "lang": "tsx",
     "chapter_file": "chapter-004.md",
-    "line": 162,
+    "line": 160,
     "extracted_file": "src\\代码清单4-6_ 花括号内的JavaScript表达式.tsx",
     "source": null
   },
@@ -171,24 +155,8 @@
     "title": "代码清单4-7: Fragment解决多根元素",
     "lang": "tsx",
     "chapter_file": "chapter-004.md",
-    "line": 190,
+    "line": 188,
     "extracted_file": "src\\代码清单4-7_ Fragment解决多根元素.tsx",
-    "source": null
-  },
-  {
-    "title": "代码清单5-1: 推荐的 src 目录结构",
-    "lang": "text",
-    "chapter_file": "chapter-005.md",
-    "line": 85,
-    "extracted_file": "src\\代码清单5-1_ 推荐的 src 目录结构.txt",
-    "source": null
-  },
-  {
-    "title": "代码清单5-2: package.json 中开发者需要关注的部分",
-    "lang": "text",
-    "chapter_file": "chapter-005.md",
-    "line": 193,
-    "extracted_file": "src\\代码清单5-2_ package.json 中开发者需要关注的部分.txt",
     "source": null
   },
   {
@@ -2171,7 +2139,7 @@
     "title": "代码清单29-3: Server Component 中错误使用 useState",
     "lang": "tsx",
     "chapter_file": "chapter-029.md",
-    "line": 159,
+    "line": 157,
     "extracted_file": "src\\代码清单29-3_ Server Component 中错误使用 useState.tsx",
     "source": null
   },
@@ -2179,7 +2147,7 @@
     "title": "代码清单29-4: 用 'use client' 标记 Client Component",
     "lang": "tsx",
     "chapter_file": "chapter-029.md",
-    "line": 203,
+    "line": 201,
     "extracted_file": "src\\代码清单29-4_ 用 'use client' 标记 Client Component.tsx",
     "source": null
   },
@@ -2187,7 +2155,7 @@
     "title": "代码清单29-5: Server/Client 混合组件树——页面入口",
     "lang": "tsx",
     "chapter_file": "chapter-029.md",
-    "line": 308,
+    "line": 306,
     "extracted_file": "src\\代码清单29-5_ Server_Client 混合组件树——页面入口.tsx",
     "source": null
   },
@@ -2195,7 +2163,7 @@
     "title": "代码清单29-6: SearchBar Client Component",
     "lang": "tsx",
     "chapter_file": "chapter-029.md",
-    "line": 342,
+    "line": 340,
     "extracted_file": "src\\代码清单29-6_ SearchBar Client Component.tsx",
     "source": null
   },
@@ -2203,7 +2171,7 @@
     "title": "代码清单29-7: Server 向 Client 传递可序列化数据",
     "lang": "tsx",
     "chapter_file": "chapter-029.md",
-    "line": 370,
+    "line": 368,
     "extracted_file": "src\\代码清单29-7_ Server 向 Client 传递可序列化数据.tsx",
     "source": null
   },
@@ -2211,7 +2179,7 @@
     "title": "代码清单29-8: Server Component 中渲染 Client Component",
     "lang": "tsx",
     "chapter_file": "chapter-029.md",
-    "line": 408,
+    "line": 406,
     "extracted_file": "src\\代码清单29-8_ Server Component 中渲染 Client Component.tsx",
     "source": null
   },
@@ -2219,7 +2187,7 @@
     "title": "代码清单29-9: 避免传递不可序列化的数据",
     "lang": "tsx",
     "chapter_file": "chapter-029.md",
-    "line": 445,
+    "line": 443,
     "extracted_file": "src\\代码清单29-9_ 避免传递不可序列化的数据.tsx",
     "source": null
   },
@@ -2227,7 +2195,7 @@
     "title": "代码清单29-10: Server/Client 协作完整示例——页面入口",
     "lang": "tsx",
     "chapter_file": "chapter-029.md",
-    "line": 460,
+    "line": 458,
     "extracted_file": "src\\代码清单29-10_ Server_Client 协作完整示例——页面入口.tsx",
     "source": null
   },
@@ -2235,7 +2203,7 @@
     "title": "代码清单29-11: Server/Client 协作完整示例——Client 组件",
     "lang": "tsx",
     "chapter_file": "chapter-029.md",
-    "line": 489,
+    "line": 487,
     "extracted_file": "src\\代码清单29-11_ Server_Client 协作完整示例——Client 组件.tsx",
     "source": null
   },
@@ -2251,7 +2219,7 @@
     "title": "代码清单30-2: SSR 页面：实时获取用户列表",
     "lang": "tsx",
     "chapter_file": "chapter-030.md",
-    "line": 114,
+    "line": 113,
     "extracted_file": "src\\代码清单30-2_ SSR 页面：实时获取用户列表.tsx",
     "source": null
   },
@@ -2259,7 +2227,7 @@
     "title": "代码清单30-3: SSG 页面：构建时预渲染用户详情",
     "lang": "tsx",
     "chapter_file": "chapter-030.md",
-    "line": 163,
+    "line": 162,
     "extracted_file": "src\\代码清单30-3_ SSG 页面：构建时预渲染用户详情.tsx",
     "source": null
   },
@@ -2267,7 +2235,7 @@
     "title": "代码清单30-4: ISR 页面：定时更新商品详情",
     "lang": "tsx",
     "chapter_file": "chapter-030.md",
-    "line": 218,
+    "line": 217,
     "extracted_file": "src\\代码清单30-4_ ISR 页面：定时更新商品详情.tsx",
     "source": null
   },
@@ -2275,7 +2243,7 @@
     "title": "代码清单30-5: CSR 页面：纯客户端交互仪表盘",
     "lang": "tsx",
     "chapter_file": "chapter-030.md",
-    "line": 273,
+    "line": 272,
     "extracted_file": "src\\代码清单30-5_ CSR 页面：纯客户端交互仪表盘.tsx",
     "source": null
   },
@@ -2283,7 +2251,7 @@
     "title": "代码清单30-6: Server Component 中的请求去重",
     "lang": "tsx",
     "chapter_file": "chapter-030.md",
-    "line": 338,
+    "line": 337,
     "extracted_file": "src\\代码清单30-6_ Server Component 中的请求去重.tsx",
     "source": null
   },
@@ -2291,7 +2259,7 @@
     "title": "代码清单30-7: 同一页面混合缓存策略",
     "lang": "tsx",
     "chapter_file": "chapter-030.md",
-    "line": 372,
+    "line": 371,
     "extracted_file": "src\\代码清单30-7_ 同一页面混合缓存策略.tsx",
     "source": null
   },
@@ -2299,7 +2267,7 @@
     "title": "代码清单30-8: 混合渲染策略的应用结构",
     "lang": "tsx",
     "chapter_file": "chapter-030.md",
-    "line": 449,
+    "line": 446,
     "extracted_file": "src\\代码清单30-8_ 混合渲染策略的应用结构.tsx",
     "source": null
   },
@@ -2307,7 +2275,7 @@
     "title": "代码清单30-9: 在 Server Component 中误用 useState 的报错",
     "lang": "tsx",
     "chapter_file": "chapter-030.md",
-    "line": 516,
+    "line": 513,
     "extracted_file": "src\\代码清单30-9_ 在 Server Component 中误用 useState 的报错.tsx",
     "source": null
   },
@@ -2315,7 +2283,7 @@
     "title": "代码清单30-10: 第一个 Server Action",
     "lang": "tsx",
     "chapter_file": "chapter-030.md",
-    "line": 551,
+    "line": 548,
     "extracted_file": "src\\代码清单30-10_ 第一个 Server Action.tsx",
     "source": null
   },
@@ -2323,7 +2291,7 @@
     "title": "代码清单30-11: 在 Server Component 中调用 Server Action",
     "lang": "tsx",
     "chapter_file": "chapter-030.md",
-    "line": 566,
+    "line": 563,
     "extracted_file": "src\\代码清单30-11_ 在 Server Component 中调用 Server Action.tsx",
     "source": null
   },
@@ -2331,7 +2299,7 @@
     "title": "代码清单30-12: 渐进增强——表单在 JS 禁用时仍可工作",
     "lang": "tsx",
     "chapter_file": "chapter-030.md",
-    "line": 580,
+    "line": 577,
     "extracted_file": "src\\代码清单30-12_ 渐进增强——表单在 JS 禁用时仍可工作.tsx",
     "source": null
   },
@@ -2339,7 +2307,7 @@
     "title": "代码清单30-13: useActionState + Server Action",
     "lang": "tsx",
     "chapter_file": "chapter-030.md",
-    "line": 595,
+    "line": 592,
     "extracted_file": "src\\代码清单30-13_ useActionState + Server Action.tsx",
     "source": null
   },
@@ -2349,14 +2317,6 @@
     "chapter_file": "chapter-031.md",
     "line": 48,
     "extracted_file": "src\\代码清单31-1_ Vite 生产构建配置.ts",
-    "source": null
-  },
-  {
-    "title": "代码清单31-2: 环境变量文件",
-    "lang": "text",
-    "chapter_file": "chapter-031.md",
-    "line": 129,
-    "extracted_file": "src\\代码清单31-2_ 环境变量文件.txt",
     "source": null
   },
   {

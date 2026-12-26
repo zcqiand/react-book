@@ -48,6 +48,6 @@ npm run dev
 
 ```
 src/
-├── 代码清单1-* … 代码清单41-*   # Kapitel 1-41, insgesamt 357 Listing-Dateien (benannt als „代码清单N-M_ 描述.扩展名“)
+├── 代码清单1-* … 代码清单41-*   # Kapitel 1-41, insgesamt 352 Listing-Dateien (benannt als „代码清单N-M_ 描述.扩展名“)
 └── extracted_code_manifest.json   # Index aller Listings (title/lang/chapter_file/line/extracted_file/source)
 ```
