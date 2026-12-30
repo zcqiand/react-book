@@ -1,5 +1,15 @@
 # React: From Basics to Real-World Projects - Code Listings
 
+## 📖 Buy the Book · 购买本书
+
+This repository is the companion code for the book. All editions & purchase links: **[https://author.xiangru.uk/books/react](https://author.xiangru.uk/books/react)**
+
+- Kindle (English): https://www.amazon.com/dp/B0HS1FHJ64
+- Kindle (日本語): https://www.amazon.co.jp/dp/B0HS1247NS
+- Kindle（繁體中文）: https://www.amazon.com/dp/B0H5DGZM5B
+- Paperback (English): https://www.amazon.com/dp/B0HR6C3FP6
+- Paperback (日本語): https://www.amazon.co.jp/dp/B0HRB53866
+
 English | [日本語](README.ja.md) | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | [Deutsch](README.de.md) | [Español](README.es.md)
 
 ## About This Book
